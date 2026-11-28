@@ -1,3 +1,51 @@
-# Feature flags
+# Inventario de banderas
 
-El inventario detallado se mantiene en `data/flags.json` y `docs/flags-inventory.md`; no se infieren banderas ausentes del texto.
+Las banderas siguientes fueron extraídas literalmente de los documentos fuente Markdown; no se agregaron banderas inferidas.
+
+- `-disable-access-control` — SE-0386, SE-0458
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0386-package-access-modifier.md
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0458-strict-memory-safety.md
+- `-disable-dynamic-actor-isolation` — SE-0423
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0423-dynamic-actor-isolation.md
+- `-disable-reflection-metadata` — SE-0379
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0379-opt-in-reflection-metadata.md
+- `-enable-abi-stability` — SE-0260
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0260-library-evolution.md
+- `-enable-actor-data-race-checks` — SE-0423
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0423-dynamic-actor-isolation.md
+- `-enable-bare-regex-syntax` — SE-0362
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0362-piecemeal-future-features.md
+- `-enable-bare-slash-regex` — SE-0354, SE-0362
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0354-regex-literals.md
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0362-piecemeal-future-features.md
+- `-enable-experimental-bound-generic-extensions` — SE-0361
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0361-bound-generic-extensions.md
+- `-enable-experimental-concurrency` — SE-0336, SE-0344
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0336-distributed-actor-isolation.md
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0344-distributed-actor-runtime.md
+- `-enable-experimental-distributed` — SE-0336, SE-0344
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0336-distributed-actor-isolation.md
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0344-distributed-actor-runtime.md
+- `-enable-full-reflection-metadata` — SE-0379
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0379-opt-in-reflection-metadata.md
+- `-enable-infer-default-arguments` — SE-0005
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0005-objective-c-name-translation.md
+- `-enable-library-evolution` — SE-0260, SE-0487, SE-0490
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0260-library-evolution.md
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0487-extensible-enums.md
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0490-environment-constrained-shared-libraries.md
+- `-enable-omit-needless-words` — SE-0005
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0005-objective-c-name-translation.md
+- `-enable-parameterized-existential-types` — SE-0353
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0353-constrained-existential-types.md
+- `-enable-resilience` — SE-0260
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0260-library-evolution.md
+- `-enable-stable-abi` — SE-0260
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0260-library-evolution.md
+- `-enable-testing` — SE-0455
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0455-swiftpm-testable-build-setting.md
+- `-enable-upcoming-feature` — SE-0362
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0362-piecemeal-future-features.md
+- `StrictMemorySafety` — SE-0458, SE-0478
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0458-strict-memory-safety.md
+  - Fuente: https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0478-default-isolation-typealias.md

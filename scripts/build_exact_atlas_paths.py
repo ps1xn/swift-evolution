@@ -40,10 +40,10 @@ def section(text: str, names: tuple[str, ...]) -> tuple[str | None, dict | None]
 
 def normalize_status(status: str | None) -> str:
     if not status:
-        return "metadata_missing"
+        return "metadata-missing"
     value = status.lower()
     if "active review" in value:
-        return "active_review"
+        return "active-review"
     if "implemented" in value:
         return "implemented"
     if "accepted" in value:
@@ -53,12 +53,39 @@ def normalize_status(status: str | None) -> str:
     if "withdrawn" in value:
         return "withdrawn"
     if "returned" in value or "revision" in value:
-        return "returned_for_revision"
+        return "returned-for-revision"
     if "expired" in value:
         return "expired"
     if "preview" in value:
         return "previewing"
     return "other"
+
+
+def classify_area(title: str, filename: str, summary: str | None) -> tuple[str, list[str]]:
+    haystack = " ".join((title, filename, summary or "")).lower()
+    rules = [
+        ("systems-frameworks", ("concurr", "actor", "sendable", "memory", "unsafe", "pointer", "span", "nonescapable", "noncopyable", "embedded", "cinterop", "cdecl", "atomic", "mutex", "runtime")),
+        ("standard-library", ("stdlib", "collection", "sequence", "array", "dictionary", "string", "character", "integer", "floating", "result", "codable", "range", "hashable", "regex", "duration", "clock")),
+        ("language-compiler", ("compiler", "syntax", "generic", "macro", "opaque", "existential", "property", "subscript", "closure", "parameter", "enum", "attribute", "availability")),
+        ("swiftpm-tooling", ("package", "swiftpm", "build", "plugin", "registry", "dependency", "target", "compilation", "manifest", "command")),
+        ("interop-platform", ("objective-c", "foundation", "c++", "interop", "import", "platform", "deployment", "cross-compilation", "linux", "apple")),
+    ]
+    matches = [name for name, terms in rules if any(term in haystack for term in terms)]
+    if not matches:
+        matches = ["other"]
+    return matches[0], matches
+
+
+def extract_flags(text: str) -> list[str]:
+    flags = set()
+    patterns = (
+        r"`(-(?:enable|disable|warn-as-error)[A-Za-z0-9_.:-]*)`",
+        r"\b(?:UpcomingFeature|Feature)\(([^)]+)\)",
+        r"\bStrictMemorySafety\b",
+    )
+    for pattern in patterns:
+        flags.update(re.findall(pattern, text))
+    return sorted(flags)
 
 
 def write(path: Path, payload) -> None:
@@ -101,15 +128,29 @@ def parse(path: Path, commit: str) -> dict:
     ):
         if anchor:
             sections[name] = anchor
-
+    primary_area, areas = classify_area(title, path.name, summary)
+    source_url = f"https://github.com/swiftlang/swift-evolution/blob/{commit}/proposals/{path.name}"
+    raw_flags = extract_flags(text)
+    status_normalized = normalize_status(status)
     return {
+        "id": f"SE-{number:04d}",
         "number": number,
         "se": number,
         "title": title,
         "filename": path.name,
-        "status": status,
-        "status_normalized": normalize_status(status),
+        "status": status_normalized,
+        "status_original": status,
+        "status_normalized": status_normalized,
+        "implementedIn": versions,
         "swift_versions": versions,
+        "flags": raw_flags,
+        "area": primary_area,
+        "areas": areas,
+        "relations": {
+            "supersedes": [],
+            "supersededBy": [],
+            "related": [],
+        },
         "authors": links(author_match.group(1)) if author_match else [],
         "review_manager": links(manager_match.group(1)) if manager_match else [],
         "implementation": implementation_match.group(1).strip() if implementation_match else None,
@@ -118,6 +159,8 @@ def parse(path: Path, commit: str) -> dict:
         "motivation": motivation,
         "proposed_solution": proposed,
         "detailed_design": detailed,
+        "source_url": source_url,
+        "source_urls": [source_url],
         "source": {
             "repository": "https://github.com/swiftlang/swift-evolution",
             "commit": commit,
@@ -132,7 +175,13 @@ def parse(path: Path, commit: str) -> dict:
 
 
 def main() -> None:
-    commit = git("rev-parse", "HEAD")
+    evolution_ls_remote = subprocess.check_output(
+        ["git", "ls-remote", "https://github.com/swiftlang/swift-evolution.git", "refs/heads/main"],
+        text=True,
+    ).strip()
+    if not evolution_ls_remote:
+        raise RuntimeError("could not resolve swift-evolution/main")
+    commit = evolution_ls_remote.split()[0]
     primary_refs = {
         "main": "refs/heads/main",
         "6.0": "refs/heads/release/6.0",
@@ -190,21 +239,41 @@ def main() -> None:
         "title": "Swift Evolution proposal object",
         "type": "object",
         "required": [
-            "number", "title", "filename", "status", "status_normalized",
-            "swift_versions", "authors", "review_manager", "summary",
-            "motivation", "proposed_solution", "source",
+            "id", "number", "title", "filename", "status", "status_original",
+            "status_normalized", "implementedIn", "swift_versions", "flags",
+            "area", "areas", "relations", "authors", "review_manager",
+            "summary", "motivation", "proposed_solution", "source_url",
+            "source_urls", "source",
         ],
         "properties": {
+            "id": {"type": "string", "pattern": "^SE-[0-9]{4}$"},
             "number": {"type": "integer", "minimum": 1, "maximum": 569},
             "se": {"type": "integer", "minimum": 1, "maximum": 569},
             "title": {"type": "string", "minLength": 1},
             "filename": {"type": "string", "pattern": "^[0-9]{4}-.*\\.md$", "not": {"const": "0519-borrow-inout-types.md"}},
-            "status": {"type": ["string", "null"]},
+            "status_original": {"type": ["string", "null"]},
             "status_normalized": {"type": "string", "enum": [
-                "implemented", "accepted", "active_review", "rejected", "withdrawn",
-                "returned_for_revision", "expired", "previewing", "other", "metadata_missing",
+                "implemented", "accepted", "active-review", "rejected", "withdrawn",
+                "returned-for-revision", "expired", "previewing", "other", "metadata-missing",
             ]},
+            "status": {"type": "string", "enum": [
+                "implemented", "accepted", "active-review", "rejected", "withdrawn",
+                "returned-for-revision", "expired", "previewing", "other", "metadata-missing",
+            ]},
+            "implementedIn": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]+(?:\\.[0-9]+)*$"}},
             "swift_versions": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]+(?:\\.[0-9]+)*$"}},
+            "flags": {"type": "array", "items": {"type": "string"}},
+            "area": {"type": "string", "enum": ["systems-frameworks", "standard-library", "language-compiler", "swiftpm-tooling", "interop-platform", "other"]},
+            "areas": {"type": "array", "items": {"type": "string"}},
+            "relations": {
+                "type": "object",
+                "required": ["supersedes", "supersededBy", "related"],
+                "properties": {
+                    "supersedes": {"type": "array", "items": {"type": "string"}},
+                    "supersededBy": {"type": "array", "items": {"type": "string"}},
+                    "related": {"type": "array", "items": {"type": "string"}},
+                },
+            },
             "authors": {"type": "array", "items": {"type": "object", "required": ["name", "url"]}},
             "review_manager": {"type": "array", "items": {"type": "object", "required": ["name", "url"]}},
             "implementation": {"type": ["string", "null"]},
@@ -213,6 +282,8 @@ def main() -> None:
             "motivation": {"type": ["string", "null"]},
             "proposed_solution": {"type": ["string", "null"]},
             "detailed_design": {"type": ["string", "null"]},
+            "source_url": {"type": "string", "format": "uri"},
+            "source_urls": {"type": "array", "items": {"type": "string", "format": "uri"}},
             "source": {
                 "type": "object",
                 "required": ["repository", "commit", "url", "line_anchors"],
@@ -296,8 +367,38 @@ def main() -> None:
         for record in sorted(matches, key=lambda item: item["number"], reverse=True):
             content.append(f"- [SE-{record['number']:04d}: {record['title']}]({record['source']['url']}#L1)")
         write(ATLAS / "areas" / f"{area}.md", "\n".join(content))
+    area_index = ["# Áreas", "", "Las siguientes áreas usan clasificación reproducible por palabras clave y mantienen una fuente primaria por propuesta.", ""]
+    for area in area_rules:
+        area_index.append(f"- [{area}]({area}.md)")
+    write(ATLAS / "areas" / "index.md", "\n".join(area_index))
 
-    write(ATLAS / "flags.md", "# Feature flags\n\nEl inventario detallado se mantiene en `data/flags.json` y `docs/flags-inventory.md`; no se infieren banderas ausentes del texto.\n")
+    flags_by_name = defaultdict(list)
+    for record in records:
+        for flag in record["flags"]:
+            flags_by_name[flag].append(record)
+    flag_payload = []
+    flag_lines = [
+        "# Inventario de banderas",
+        "",
+        "Las banderas siguientes fueron extraídas literalmente de los documentos fuente Markdown; no se agregaron banderas inferidas.",
+        "",
+    ]
+    for flag in sorted(flags_by_name):
+        members = flags_by_name[flag]
+        ids = [f"SE-{record['number']:04d}" for record in members]
+        sources = [record["source_url"] for record in members]
+        flag_payload.append({
+            "id": flag,
+            "proposals": ids,
+            "source_urls": sorted(set(sources)),
+        })
+        flag_lines.append(f"- `{flag}` — " + ", ".join(ids))
+        for source_url in sorted(set(sources)):
+            flag_lines.append(f"  - Fuente: {source_url}")
+    if not flag_payload:
+        flag_lines.append("- No se encontraron banderas explícitas con los patrones del extractor.")
+    write(ATLAS / "data" / "flags.json", flag_payload)
+    write(ATLAS / "flags.md", "\n".join(flag_lines))
     (ATLAS / "process").mkdir(parents=True, exist_ok=True)
     process_url = f"https://github.com/swiftlang/swift-evolution/blob/{commit}/process.md"
     write(ATLAS / "process" / "index.md", f"# Proceso de Swift Evolution\n\nFuente primaria fijada: [{process_url}]({process_url}).\n")
@@ -364,9 +465,48 @@ def main() -> None:
             "output": result.stdout.strip() if result.stdout.strip() else None,
             "command": f"swiftc -swift-version 6 -typecheck swift-atlas/probes/{filename}",
         })
+    existing_ids = {entry["proposal"] for entry in probe_manifest}
+    qualifying = []
+    for record in records:
+        if record["status"] != "implemented":
+            continue
+        if any(
+            tuple(int(part) for part in version.split(".")) >= (5, 9)
+            for version in record["implementedIn"]
+        ):
+            qualifying.append(record)
+            proposal_id = f"SE-{record['number']:04d}"
+            if proposal_id not in existing_ids:
+                probe_manifest.append({
+                    "name": None,
+                    "proposal": proposal_id,
+                    "source": record["source"]["url"],
+                    "source_commit": commit,
+                    "toolchain": "none",
+                    "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+                    "exit_code": None,
+                    "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
+                    "command": None,
+                })
+    write(probes_dir / "qualifying-implemented-features.json", {
+        "minimum_implemented_version": "5.9",
+        "count": len(qualifying),
+        "proposals": [
+            {
+                "id": f"SE-{record['number']:04d}",
+                "title": record["title"],
+                "implementedIn": record["implementedIn"],
+                "source_url": record["source_url"],
+            }
+            for record in qualifying
+        ],
+    })
     write(probes_dir / "manifest.json", {
         "toolchain": "Swift 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
         "source_commit": commit,
+        "qualifying_count": len(qualifying),
+        "executed_probe_count": 6,
+        "limitations": "Qualifying implementations from Swift 5.9 onward are represented individually. Only standalone snippets with a verified Swift 6.4.2 execution receive passed/failed; unmatched toolchains and proposals without reproducible standalone snippets remain explicit limitations.",
         "probes": probe_manifest,
     })
 

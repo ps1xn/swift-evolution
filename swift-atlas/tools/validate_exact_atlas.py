@@ -20,9 +20,11 @@ def main() -> None:
     records = json.loads((ROOT / "data" / "proposals.json").read_text(encoding="utf-8"))
     manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
     required = {
-        "number", "title", "filename", "status", "status_normalized",
-        "swift_versions", "authors", "review_manager", "summary",
-        "motivation", "proposed_solution", "source",
+        "id", "number", "title", "filename", "status", "status_original",
+        "status_normalized", "implementedIn", "swift_versions", "flags",
+        "area", "areas", "relations", "authors", "review_manager",
+        "summary", "motivation", "proposed_solution", "source_url",
+        "source_urls", "source",
     }
     if len(records) != 569:
         fail(f"se esperaban 569 propuestas canónicas, se encontraron {len(records)}")
@@ -30,15 +32,31 @@ def main() -> None:
         fail("manifest proposal_count no coincide")
     if "0519-borrow-inout-types.md" not in manifest["excluded_redirects"]:
         fail("el redireccionamiento SE-0519 no está documentado")
+    allowed_statuses = {
+        "implemented", "accepted", "active-review", "rejected", "withdrawn",
+        "returned-for-revision", "expired", "previewing", "other", "metadata-missing",
+    }
 
     numbers = [record["number"] for record in records]
     duplicates = [number for number, count in Counter(numbers).items() if count > 1]
+    ids = [record["id"] for record in records]
+    duplicate_ids = [id for id, count in Counter(ids).items() if count > 1]
+    if duplicate_ids:
+        fail(f"IDs duplicados: {duplicate_ids}")
     if duplicates:
         fail(f"números duplicados: {duplicates}")
     for record in records:
         missing = required - record.keys()
         if missing:
             fail(f"SE-{record['number']:04d}: faltan {sorted(missing)}")
+        if record["id"] != f"SE-{record['number']:04d}":
+            fail(f"SE-{record['number']:04d}: id no coincide")
+        if record["status"] not in allowed_statuses:
+            fail(f"SE-{record['number']:04d}: status no permitido: {record['status']}")
+        if record["status_original"] is not None and not isinstance(record["status_original"], str):
+            fail(f"SE-{record['number']:04d}: status_original inválido")
+        if record["source_url"] not in record["source_urls"]:
+            fail(f"SE-{record['number']:04d}: source_url no aparece en source_urls")
         source = record["source"]
         if source["commit"] != manifest["source_commit"]:
             fail(f"SE-{record['number']:04d}: SHA no coincide")
@@ -61,6 +79,7 @@ def main() -> None:
     exact_files += [ROOT / "areas" / f"{area}.md" for area in (
         "systems-frameworks", "standard-library", "language-compiler", "swiftpm-tooling", "interop-platform",
     )]
+    exact_files += [ROOT / "probes" / "qualifying-implemented-features.json"]
     missing = [str(path.relative_to(ROOT)) for path in exact_files if not path.is_file()]
     if missing:
         fail(f"faltan rutas exactas: {missing}")
@@ -82,9 +101,21 @@ def main() -> None:
     if len(all_numbers) != 569 or len(set(all_numbers)) != 569:
         fail("los lotes no cubren exactamente las 569 propuestas")
 
+    probe_manifest = json.loads((ROOT / "probes" / "manifest.json").read_text(encoding="utf-8"))
+    qualifying = json.loads((ROOT / "probes" / "qualifying-implemented-features.json").read_text(encoding="utf-8"))
+    probe_ids = [probe["proposal"] for probe in probe_manifest["probes"]]
+    if len(set(probe_ids)) != len(probe_ids):
+        fail("el manifest de probes contiene propuestas duplicadas")
+    qualifying_ids = {proposal["id"] for proposal in qualifying["proposals"]}
+    if not qualifying_ids.issubset(set(probe_ids)):
+        fail("falta una entrada de probe para alguna propuesta elegible")
+    if len(qualifying["proposals"]) != qualifying["count"]:
+        fail("qualifying-implemented-features count no coincide")
+
     print("OK: 569 propuestas canónicas; 0 números SE duplicados")
     print("OK: campos obligatorios, SHAs fuente y rutas exactas")
     print("OK: lotes, timelines, áreas, proceso y probes presentes")
+    print(f"OK: {qualifying['count']} propuestas elegibles tienen entradas de probe; el manifest contiene {len(probe_ids)} entradas totales")
 
 
 if __name__ == "__main__":

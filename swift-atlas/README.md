@@ -2,7 +2,7 @@
 
 Atlas reproducible del corpus local de Swift Evolution, generado desde el repositorio principal en el commit [`58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060`](https://github.com/swiftlang/swift-evolution/commit/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060).
 
-- Cobertura: **570 propuestas** en 12 lotes de hasta 50.
+- Cobertura: **569 propuestas canónicas** en 12 lotes de hasta 50.
 - Idioma: **es-MX**.
 - Datos: `data/proposals.json` y `data/batches/`.
 - Contrato: `schema/proposal.schema.json`.

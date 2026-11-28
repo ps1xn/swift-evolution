@@ -2,8 +2,8 @@
   "swift_evolution": {
     "repository": "https://github.com/swiftlang/swift-evolution",
     "branch": "main",
-    "commit": "93b3304009fd31e4919faada4289bec11a67095d",
-    "url": "https://github.com/swiftlang/swift-evolution/commit/93b3304009fd31e4919faada4289bec11a67095d"
+    "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+    "url": "https://github.com/swiftlang/swift-evolution/commit/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060"
   },
   "swift_compiler": {
     "main": {
