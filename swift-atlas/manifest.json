@@ -1,0 +1,42 @@
+{
+  "name": "Swift Evolution Atlas",
+  "language": "es-MX",
+  "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+  "proposal_count": 570,
+  "batch_count": 12,
+  "batches": [
+    "batch-001.json",
+    "batch-002.json",
+    "batch-003.json",
+    "batch-004.json",
+    "batch-005.json",
+    "batch-006.json",
+    "batch-007.json",
+    "batch-008.json",
+    "batch-009.json",
+    "batch-010.json",
+    "batch-011.json",
+    "batch-012.json"
+  ],
+  "generated_at": "2026-11-28T08:04:21.758921+00:00",
+  "probes": [
+    {
+      "name": "proposal-batch-integrity",
+      "path": "tools/probe_batches.py",
+      "claim": "570 batch records validated",
+      "run": true
+    },
+    {
+      "name": "stdlib-validator",
+      "path": "tools/validate_atlas.py",
+      "claim": "570 proposal records and source SHAs validated",
+      "run": true
+    },
+    {
+      "name": "swift-6-4-toolchain",
+      "path": "tools/probe_swift_6_4.swift",
+      "claim": "Swift 6.4.2 toolchain probe executed",
+      "run": true
+    }
+  ]
+}

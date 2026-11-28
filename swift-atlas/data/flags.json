@@ -1,0 +1,225 @@
+[
+  {
+    "identifier": "-disable-access-control",
+    "proposal_numbers": [
+      386,
+      458
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0386-package-access-modifier.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0458-strict-memory-safety.md"
+    ]
+  },
+  {
+    "identifier": "-disable-dynamic-actor-isolation",
+    "proposal_numbers": [
+      423
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0423-dynamic-actor-isolation.md"
+    ]
+  },
+  {
+    "identifier": "-disable-reflection-metadata",
+    "proposal_numbers": [
+      379
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0379-opt-in-reflection-metadata.md"
+    ]
+  },
+  {
+    "identifier": "-enable-abi-stability",
+    "proposal_numbers": [
+      260
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0260-library-evolution.md"
+    ]
+  },
+  {
+    "identifier": "-enable-actor-data-race-checks",
+    "proposal_numbers": [
+      423
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0423-dynamic-actor-isolation.md"
+    ]
+  },
+  {
+    "identifier": "-enable-bare-regex-syntax",
+    "proposal_numbers": [
+      362
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0362-piecemeal-future-features.md"
+    ]
+  },
+  {
+    "identifier": "-enable-bare-slash-regex",
+    "proposal_numbers": [
+      354,
+      362
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0354-regex-literals.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0362-piecemeal-future-features.md"
+    ]
+  },
+  {
+    "identifier": "-enable-experimental-bound-generic-extensions",
+    "proposal_numbers": [
+      361
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0361-bound-generic-extensions.md"
+    ]
+  },
+  {
+    "identifier": "-enable-experimental-concurrency",
+    "proposal_numbers": [
+      336,
+      344
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0336-distributed-actor-isolation.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0344-distributed-actor-runtime.md"
+    ]
+  },
+  {
+    "identifier": "-enable-experimental-distributed",
+    "proposal_numbers": [
+      336,
+      344
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0336-distributed-actor-isolation.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0344-distributed-actor-runtime.md"
+    ]
+  },
+  {
+    "identifier": "-enable-full-reflection-metadata",
+    "proposal_numbers": [
+      379
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0379-opt-in-reflection-metadata.md"
+    ]
+  },
+  {
+    "identifier": "-enable-infer-default-arguments",
+    "proposal_numbers": [
+      5
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0005-objective-c-name-translation.md"
+    ]
+  },
+  {
+    "identifier": "-enable-library-evolution",
+    "proposal_numbers": [
+      260,
+      487,
+      490
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0260-library-evolution.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0487-extensible-enums.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0490-environment-constrained-shared-libraries.md"
+    ]
+  },
+  {
+    "identifier": "-enable-omit-needless-words",
+    "proposal_numbers": [
+      5
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0005-objective-c-name-translation.md"
+    ]
+  },
+  {
+    "identifier": "-enable-parameterized-existential-types",
+    "proposal_numbers": [
+      353
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0353-constrained-existential-types.md"
+    ]
+  },
+  {
+    "identifier": "-enable-resilience",
+    "proposal_numbers": [
+      260
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0260-library-evolution.md"
+    ]
+  },
+  {
+    "identifier": "-enable-stable-abi",
+    "proposal_numbers": [
+      260
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0260-library-evolution.md"
+    ]
+  },
+  {
+    "identifier": "-enable-testing",
+    "proposal_numbers": [
+      455
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0455-swiftpm-testable-build-setting.md"
+    ]
+  },
+  {
+    "identifier": "-enable-upcoming-feature",
+    "proposal_numbers": [
+      362
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0362-piecemeal-future-features.md"
+    ]
+  },
+  {
+    "identifier": "Experimental",
+    "proposal_numbers": [
+      362,
+      432,
+      435,
+      450,
+      478,
+      479,
+      502,
+      518,
+      522,
+      531,
+      562
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0362-piecemeal-future-features.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0432-noncopyable-switch.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0435-swiftpm-per-target-swift-language-version-setting.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0450-swiftpm-package-traits.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0478-default-isolation-typealias.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0479-method-and-initializer-keypaths.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0502-exclude-private-from-memberwise-init.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0518-tilde-sendable.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0522-source-warning-control.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0531-literal-expressions.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0562-subscript-ownership-parameters.md"
+    ]
+  },
+  {
+    "identifier": "StrictMemorySafety",
+    "proposal_numbers": [
+      458,
+      478
+    ],
+    "source_urls": [
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0458-strict-memory-safety.md",
+      "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0478-default-isolation-typealias.md"
+    ]
+  }
+]

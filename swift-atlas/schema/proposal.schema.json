@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://swift.org/swift-evolution/atlas/proposal.schema.json",
+  "title": "Swift Evolution proposal record",
+  "type": "object",
+  "required": ["se", "title", "status", "status_normalized", "implemented_versions", "authors", "review_managers", "filename", "source"],
+  "properties": {
+    "se": {"type": "integer", "minimum": 1},
+    "title": {"type": "string", "minLength": 1},
+    "status": {"type": ["string", "null"]},
+    "status_normalized": {"type": "string", "enum": ["implemented", "accepted", "active_review", "rejected", "withdrawn", "returned_for_revision", "expired", "previewing", "other", "metadata_missing"]},
+    "implemented_versions": {"type": "array", "items": {"type": "string"}},
+    "authors": {"type": "array", "items": {"type": "object", "required": ["name", "url"], "properties": {"name": {"type": "string"}, "url": {"type": "string", "format": "uri"}}}},
+    "review_managers": {"type": "array", "items": {"type": "object", "required": ["name", "url"], "properties": {"name": {"type": "string"}, "url": {"type": "string", "format": "uri"}}}},
+    "implementation": {"type": ["string", "null"]},
+    "review": {"type": ["string", "null"]},
+    "summary": {"type": ["string", "null"]},
+    "motivation": {"type": ["string", "null"]},
+    "proposed_solution": {"type": ["string", "null"]},
+    "filename": {"type": "string", "pattern": "^[0-9]{4}-.*\\.md$"},
+    "source": {
+      "type": "object",
+      "required": ["url", "commit", "line_anchors"],
+      "properties": {
+        "url": {"type": "string", "format": "uri"},
+        "commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "line_anchors": {"type": "object", "required": ["title", "status", "sections"]}
+      }
+    }
+  },
+  "additionalProperties": true
+}
