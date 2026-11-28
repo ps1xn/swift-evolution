@@ -7,4 +7,4 @@
 - Datasets: generado.
 - Esquema y validadores: generado.
 - Dossiers, timelines, banderas y informe: generado.
-- Commits por lote: pendiente hasta completar el commit sequence.
+- Commits por lote: **12 commits creados**.

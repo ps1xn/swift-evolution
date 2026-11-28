@@ -7,5 +7,8 @@ xcuserdata
 # Finder metadata
 .DS_Store
 
+# Python cache files.
+__pycache__/
+
 # Built site content.
 /_site
