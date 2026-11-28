@@ -16,9 +16,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 3.1)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "3.1"
-      ],
+      "implementedIn": "Swift 3.1",
       "swift_versions": [
         "3.1"
       ],
@@ -109,9 +107,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 3.1)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "3.1"
-      ],
+      "implementedIn": "Swift 3.1",
       "swift_versions": [
         "3.1"
       ],
@@ -193,7 +189,7 @@
       "status": "rejected",
       "status_original": "**Rejected**",
       "status_normalized": "rejected",
-      "implementedIn": [],
+      "implementedIn": null,
       "swift_versions": [],
       "flags": [],
       "area": "interop-c",
@@ -270,9 +266,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -284,9 +278,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.0"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -356,9 +348,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 3.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "3.0"
-      ],
+      "implementedIn": "Swift 3.0",
       "swift_versions": [
         "3.0"
       ],
@@ -439,9 +429,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -528,24 +516,19 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.1)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.1"
-      ],
+      "implementedIn": "Swift 4.1",
       "swift_versions": [
         "4.1"
       ],
       "flags": [],
-      "area": "generics",
+      "area": "other",
       "areas": [
-        "generics",
-        "package-manager"
+        "other"
       ],
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.1"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -628,9 +611,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -708,7 +689,7 @@
       "status": "rejected",
       "status_original": "**Rejected**",
       "status_normalized": "rejected",
-      "implementedIn": [],
+      "implementedIn": null,
       "swift_versions": [],
       "flags": [],
       "area": "other",
@@ -784,9 +765,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -868,9 +847,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -967,9 +944,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -1047,9 +1022,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -1058,15 +1031,12 @@
       "areas": [
         "interop-c",
         "generics",
-        "stdlib",
-        "package-manager"
+        "stdlib"
       ],
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.0"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [
         "https://github.com/swiftlang/swift-evolution/blob/7513547ddac66b06770a1fd620aad915d75987ff/proposals/0163-string-revision-1.md",
         "https://forums.swift.org/t/accepted-se-0163-string-revision-collection-conformance-c-interop-transcoding/5716/2",
@@ -1149,9 +1119,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -1229,9 +1197,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -1244,9 +1210,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.0"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -1312,9 +1276,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -1326,9 +1288,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.0"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -1411,9 +1371,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -1425,9 +1383,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.0"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -1510,16 +1466,13 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
       "flags": [],
-      "area": "syntax",
+      "area": "stdlib",
       "areas": [
-        "syntax",
         "stdlib"
       ],
       "upcomingFeatureFlag": null,
@@ -1608,9 +1561,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -1700,16 +1651,14 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
       "flags": [],
-      "area": "stdlib",
+      "area": "other",
       "areas": [
-        "stdlib"
+        "other"
       ],
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
@@ -1784,9 +1733,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -1799,9 +1746,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.0"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -1867,24 +1812,19 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
       "flags": [],
-      "area": "syntax",
+      "area": "stdlib",
       "areas": [
-        "syntax",
         "stdlib"
       ],
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.0"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -1967,9 +1907,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -1981,9 +1919,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.0"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -2053,9 +1989,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.2"
-      ],
+      "implementedIn": "Swift 4.2",
       "swift_versions": [
         "4.2"
       ],
@@ -2137,9 +2071,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -2221,9 +2153,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -2231,9 +2161,7 @@
       "area": "ownership",
       "areas": [
         "ownership",
-        "memory-safety",
-        "stdlib",
-        "package-manager"
+        "memory-safety"
       ],
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
@@ -2308,10 +2236,10 @@
       "se": 177,
       "title": "Add clamp(to:) to the stdlib",
       "filename": "0177-add-clamped-to-method.md",
-      "status": "returned-for-revision",
+      "status": "returned",
       "status_original": "**Returned for revision**",
-      "status_normalized": "returned-for-revision",
-      "implementedIn": [],
+      "status_normalized": "returned",
+      "implementedIn": null,
       "swift_versions": [],
       "flags": [],
       "area": "stdlib",
@@ -2321,7 +2249,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -2386,9 +2314,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -2470,9 +2396,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -2550,9 +2474,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -2565,9 +2487,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.0"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [
         "https://github.com/swiftlang/swift-evolution/blob/72b8d90becd60b7cc7695607ae908ef251f1e966/proposals/0180-string-index-overhaul.md"
       ],
@@ -2639,9 +2559,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -2724,9 +2642,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -2818,9 +2734,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.0"
-      ],
+      "implementedIn": "Swift 4.0",
       "swift_versions": [
         "4.0"
       ],
@@ -2832,9 +2746,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.0"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -2900,9 +2812,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.1)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.1"
-      ],
+      "implementedIn": "Swift 4.1",
       "swift_versions": [
         "4.1"
       ],
@@ -2914,9 +2824,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.1"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -2986,9 +2894,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.1)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.1"
-      ],
+      "implementedIn": "Swift 4.1",
       "swift_versions": [
         "4.1"
       ],
@@ -3000,9 +2906,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.1"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -3068,9 +2972,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.1)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.1"
-      ],
+      "implementedIn": "Swift 4.1",
       "swift_versions": [
         "4.1"
       ],
@@ -3153,9 +3055,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.1)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.1"
-      ],
+      "implementedIn": "Swift 4.1",
       "swift_versions": [
         "4.1"
       ],
@@ -3167,9 +3067,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.1"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [
         "https://github.com/swiftlang/swift-evolution/blob/2d24b0ce9f138858b8341467170d6d8ba973827f/proposals/0187-introduce-filtermap.md"
       ],
@@ -3237,9 +3135,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.1)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.1"
-      ],
+      "implementedIn": "Swift 4.1",
       "swift_versions": [
         "4.1"
       ],
@@ -3252,9 +3148,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.1"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -3324,9 +3218,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.1)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.1"
-      ],
+      "implementedIn": "Swift 4.1",
       "swift_versions": [
         "4.1"
       ],
@@ -3405,17 +3297,14 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.1)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.1"
-      ],
+      "implementedIn": "Swift 4.1",
       "swift_versions": [
         "4.1"
       ],
       "flags": [],
       "area": "package-manager",
       "areas": [
-        "package-manager",
-        "testing"
+        "package-manager"
       ],
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
@@ -3499,9 +3388,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.1)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.1"
-      ],
+      "implementedIn": "Swift 4.1",
       "swift_versions": [
         "4.1"
       ],
@@ -3513,9 +3400,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.1"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -3581,9 +3466,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 5.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "5.0"
-      ],
+      "implementedIn": "Swift 5.0",
       "swift_versions": [
         "5.0"
       ],
@@ -3596,9 +3479,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "5.0"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [
         "https://github.com/swiftlang/swift-evolution/blob/a773d07ff4beab8b7855adf0ac56d1e13bb7b44c/proposals/0192-non-exhaustive-enums.md",
         "https://github.com/jrose-swiftlang/swift-evolution/blob/57dfa2408fe210ed1d5a1251f331045b988ee2f0/proposals/0192-non-exhaustive-enums.md",
@@ -3672,9 +3553,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.2"
-      ],
+      "implementedIn": "Swift 4.2",
       "swift_versions": [
         "4.2"
       ],
@@ -3686,9 +3565,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -3758,9 +3635,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.2"
-      ],
+      "implementedIn": "Swift 4.2",
       "swift_versions": [
         "4.2"
       ],
@@ -3772,9 +3647,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -3857,9 +3730,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.2"
-      ],
+      "implementedIn": "Swift 4.2",
       "swift_versions": [
         "4.2"
       ],
@@ -3872,9 +3743,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [
         "https://forums.swift.org/t/se-0195-introduce-user-defined-dynamic-member-lookup-types/8658/126",
         "https://forums.swift.org/t/se-0195-introduce-user-defined-dynamic-member-lookup-types/8658/160"
@@ -3939,9 +3808,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.2"
-      ],
+      "implementedIn": "Swift 4.2",
       "swift_versions": [
         "4.2"
       ],
@@ -4025,9 +3892,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.2"
-      ],
+      "implementedIn": "Swift 4.2",
       "swift_versions": [
         "4.2"
       ],
@@ -4039,9 +3904,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [
         "https://github.com/swiftlang/swift-evolution/blob/feec7890d6c193e9260ac9905456f25ef5656acd/proposals/0197-remove-where.md"
       ],
@@ -4115,9 +3978,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.1)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.1"
-      ],
+      "implementedIn": "Swift 4.1",
       "swift_versions": [
         "4.1"
       ],
@@ -4129,9 +3990,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "4.1"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -4184,9 +4043,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 4.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "4.2"
-      ],
+      "implementedIn": "Swift 4.2",
       "swift_versions": [
         "4.2"
       ],
@@ -4268,9 +4125,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 5.0)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "5.0"
-      ],
+      "implementedIn": "Swift 5.0",
       "swift_versions": [
         "5.0"
       ],

@@ -5,1542 +5,1542 @@
     {
       "id": "SE-0220",
       "title": "`count(where:)`",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0220-count-where.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/interop-c/SE-0220-count-where.swift",
+      "verified": false,
+      "fragment_kind": "source-derived-comment-excerpt",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0270",
       "title": "Add Collection Operations on Noncontiguous Elements",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0270-rangeset-and-collection-operations.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0270-add-collection-operations-on-noncontiguous-elements.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0301",
       "title": "Package Editor Commands",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0301-package-editing-commands.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0301-package-editor-commands.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0327",
       "title": "On Actors and Initialization",
-      "implementedIn": [
-        "5.10"
-      ],
+      "implementedIn": "Swift 5.10",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0327-actor-initializers.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0327-on-actors-and-initialization.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0364",
       "title": "Warning for Retroactive Conformances of External Types",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0364-retroactive-conformance-warning.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0364-warning-for-retroactive-conformances-of-external-types.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0366",
       "title": "`consume` operator to end the lifetime of a variable binding",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0366-move-function.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/ownership/SE-0366-consume-operator-to-end-the-lifetime-of-a-variable-binding.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0371",
       "title": "Isolated synchronous deinit",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0371-isolated-synchronous-deinit.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0371-isolated-synchronous-deinit.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0374",
       "title": "Add sleep(for:) to Clock",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0374-clock-sleep-for.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0374-add-sleep-for-to-clock.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0377",
       "title": "`borrowing` and `consuming` parameter ownership modifiers",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0377-parameter-ownership-modifiers.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/ownership/SE-0377-borrowing-and-consuming-parameter-ownership-modifiers.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0380",
       "title": "`if` and `switch` expressions",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0380-if-switch-expressions.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0380-if-and-switch-expressions.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0381",
       "title": "DiscardingTaskGroups",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0381-task-group-discard-results.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0381-discardingtaskgroups.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0382",
       "title": "Expression Macros",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0382-expression-macros.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0382-expression-macros.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0383",
       "title": "Deprecate @UIApplicationMain and @NSApplicationMain",
-      "implementedIn": [
-        "5.10"
-      ],
+      "implementedIn": "Swift 5.10",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0383-deprecate-uiapplicationmain-and-nsapplicationmain.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0383-deprecate-uiapplicationmain-and-nsapplicationmain.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0384",
       "title": "Importing Forward Declared Objective-C Interfaces and Protocols",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0384-importing-forward-declared-objc-interfaces-and-protocols.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/interop-c/SE-0384-importing-forward-declared-objective-c-interfaces-and-protocols.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0386",
       "title": "New access modifier: `package`",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0386-package-access-modifier.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0386-new-access-modifier-package.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0387",
       "title": "Swift SDKs for Cross-Compilation",
-      "implementedIn": [
-        "6.1"
-      ],
+      "implementedIn": "Swift 6.1",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0387-cross-compilation-destinations.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0387-swift-sdks-for-cross-compilation.swift",
+      "verified": false,
+      "fragment_kind": "source-derived-comment-excerpt",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0388",
       "title": "Convenience Async[Throwing]Stream.makeStream methods",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0388-async-stream-factory.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0388-convenience-async-throwing-stream-makestream-methods.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0389",
       "title": "Attached Macros",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0389-attached-macros.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0389-attached-macros.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0390",
       "title": "Noncopyable structs and enums",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0390-noncopyable-structs-and-enums.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/ownership/SE-0390-noncopyable-structs-and-enums.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0391",
       "title": "Package Registry Publish",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0391-package-registry-publish.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0391-package-registry-publish.swift",
+      "verified": false,
+      "fragment_kind": "source-derived-comment-excerpt",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0392",
       "title": "Custom Actor Executors",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0392-custom-actor-executors.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0392-custom-actor-executors.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0393",
       "title": "Value and Type Parameter Packs",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0393-parameter-packs.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/generics/SE-0393-value-and-type-parameter-packs.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0394",
       "title": "Package Manager Support for Custom Macros",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0394-swiftpm-expression-macros.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0394-package-manager-support-for-custom-macros.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0395",
       "title": "Observation",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0395-observability.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0395-observation.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0396",
       "title": "Conform `Never` to `Codable`",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0396-never-codable.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0396-conform-never-to-codable.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0397",
       "title": "Freestanding Declaration Macros",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0397-freestanding-declaration-macros.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/macros/SE-0397-freestanding-declaration-macros.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0398",
       "title": "Allow Generic Types to Abstract Over Packs",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0398-variadic-types.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/generics/SE-0398-allow-generic-types-to-abstract-over-packs.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0399",
       "title": "Tuple of value pack expansion",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0399-tuple-of-value-pack-expansion.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/generics/SE-0399-tuple-of-value-pack-expansion.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0400",
       "title": "Init Accessors",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0400-init-accessors.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0400-init-accessors.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0401",
       "title": "Remove Actor Isolation Inference caused by Property Wrappers",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0401-remove-property-wrapper-isolation.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0401-remove-actor-isolation-inference-caused-by-property-wrappers.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0402",
       "title": "Generalize `conformance` macros as `extension` macros",
-      "implementedIn": [
-        "5.9"
-      ],
+      "implementedIn": "Swift 5.9",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0402-extension-macros.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/macros/SE-0402-generalize-conformance-macros-as-extension-macros.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0404",
       "title": "Allow Protocols to be Nested in Non-Generic Contexts",
-      "implementedIn": [
-        "5.10"
-      ],
+      "implementedIn": "Swift 5.10",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0404-nested-protocols.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0404-allow-protocols-to-be-nested-in-non-generic-contexts.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0405",
       "title": "String Initializers with Encoding Validation",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0405-string-validating-initializers.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0405-string-initializers-with-encoding-validation.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0407",
       "title": "Member Macro Conformances",
-      "implementedIn": [
-        "5.9.2"
-      ],
+      "implementedIn": "Swift 5.9.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0407-member-macro-conformances.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/macros/SE-0407-member-macro-conformances.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0408",
       "title": "Pack Iteration",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0408-pack-iteration.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/generics/SE-0408-pack-iteration.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0409",
       "title": "Access-level modifiers on import declarations",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0409-access-level-on-imports.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0409-access-level-modifiers-on-import-declarations.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0410",
       "title": "Low-Level Atomic Operations ⚛︎",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0410-atomics.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/interop-cxx/SE-0410-low-level-atomic-operations.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0411",
       "title": "Isolated default value expressions",
-      "implementedIn": [
-        "5.10"
-      ],
+      "implementedIn": "Swift 5.10",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0411-isolated-default-values.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0411-isolated-default-value-expressions.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0412",
       "title": "Strict concurrency for global variables",
-      "implementedIn": [
-        "5.10"
-      ],
+      "implementedIn": "Swift 5.10",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0412-strict-concurrency-for-global-variables.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0412-strict-concurrency-for-global-variables.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0413",
       "title": "Typed throws",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0413-typed-throws.md",
-      "fragment": "swift-atlas/probes/se0413-typed-throws.swift",
+      "fragment": "probes/typed-throws/SE-0413-typed-throws.swift",
+      "verified": true,
+      "fragment_kind": "hand-authored-feature-probe",
       "fragment_status": "verified-passed"
     },
     {
       "id": "SE-0414",
       "title": "Region based Isolation",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0414-region-based-isolation.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0414-region-based-isolation.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0415",
       "title": "Function Body Macros",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0415-function-body-macros.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/macros/SE-0415-function-body-macros.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0416",
       "title": "Subtyping for keypath literals as functions",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0416-keypath-function-subtyping.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0416-subtyping-for-keypath-literals-as-functions.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0417",
       "title": "Task Executor Preference",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0417-task-executor-preference.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0417-task-executor-preference.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0418",
       "title": "Inferring `Sendable` for methods and key path literals",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0418-inferring-sendable-for-methods.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0418-inferring-sendable-for-methods-and-key-path-literals.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0419",
       "title": "Swift Backtrace API",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0419-backtrace-api.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0419-swift-backtrace-api.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0420",
       "title": "Inheritance of actor isolation",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0420-inheritance-of-actor-isolation.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0420-inheritance-of-actor-isolation.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0421",
       "title": "Generalize effect polymorphism for `AsyncSequence` and `AsyncIteratorProtocol`",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0421-generalize-async-sequence.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0421-generalize-effect-polymorphism-for-asyncsequence-and-asynciterat.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0422",
       "title": "Expression macro as caller-side default argument",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0422-caller-side-default-argument-macro-expression.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/macros/SE-0422-expression-macro-as-caller-side-default-argument.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0423",
       "title": "Dynamic actor isolation enforcement from non-strict-concurrency contexts",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0423-dynamic-actor-isolation.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0423-dynamic-actor-isolation-enforcement-from-non-strict-concurrency.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0424",
       "title": "Custom isolation checking for SerialExecutor",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0424-custom-isolation-checking-for-serialexecutor.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0424-custom-isolation-checking-for-serialexecutor.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0425",
       "title": "128-bit Integer Types",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0425-int128.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0425-128-bit-integer-types.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0426",
       "title": "BitwiseCopyable",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0426-bitwise-copyable.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/memory-safety/SE-0426-bitwisecopyable.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0427",
       "title": "Noncopyable Generics",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0427-noncopyable-generics.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0427-noncopyable-generics.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0428",
       "title": "Resolve DistributedActor protocols",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0428-resolve-distributed-actor-protocols.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0428-resolve-distributedactor-protocols.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0429",
       "title": "Partial consumption of noncopyable values",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0429-partial-consumption.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0429-partial-consumption-of-noncopyable-values.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0430",
       "title": "`sending` parameter and result values",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0430-transferring-parameters-and-results.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0430-sending-parameter-and-result-values.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0431",
       "title": "`@isolated(any)` Function Types",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0431-isolated-any-functions.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0431-isolated-any-function-types.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0432",
       "title": "Borrowing and consuming pattern matching for noncopyable types",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0432-noncopyable-switch.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/ownership/SE-0432-borrowing-and-consuming-pattern-matching-for-noncopyable-types.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0433",
       "title": "Synchronous Mutual Exclusion Lock 🔒",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0433-mutex.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0433-synchronous-mutual-exclusion-lock.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0434",
       "title": "Usability of global-actor-isolated types",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0434-global-actor-isolated-types-usability.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0434-usability-of-global-actor-isolated-types.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0435",
       "title": "Swift Language Version Per Target",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0435-swiftpm-per-target-swift-language-version-setting.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0435-swift-language-version-per-target.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0436",
       "title": "Objective-C implementations in Swift",
-      "implementedIn": [
-        "6.1"
-      ],
+      "implementedIn": "Swift 6.1",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0436-objc-implementation.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/interop-c/SE-0436-objective-c-implementations-in-swift.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0437",
       "title": "Noncopyable Standard Library Primitives",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0437-noncopyable-stdlib-primitives.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0437-noncopyable-standard-library-primitives.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0438",
       "title": "Metatype Keypaths",
-      "implementedIn": [
-        "6.1"
-      ],
+      "implementedIn": "Swift 6.1",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0438-metatype-keypath.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0438-metatype-keypaths.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0439",
       "title": "Allow trailing comma in comma-separated lists",
-      "implementedIn": [
-        "6.1"
-      ],
+      "implementedIn": "Swift 6.1",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0439-trailing-comma-lists.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0439-allow-trailing-comma-in-comma-separated-lists.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0440",
       "title": "DebugDescription Macro",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0440-debug-description-macro.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/macros/SE-0440-debugdescription-macro.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0441",
       "title": "Formalize ‘language mode’ terminology",
-      "implementedIn": [
-        "6.1"
-      ],
+      "implementedIn": "Swift 6.1",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0441-formalize-language-mode-terminology.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0441-formalize-language-mode-terminology.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0442",
       "title": "Allow TaskGroup's ChildTaskResult Type To Be Inferred",
-      "implementedIn": [
-        "6.1"
-      ],
+      "implementedIn": "Swift 6.1",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0442-allow-taskgroup-childtaskresult-type-to-be-inferred.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0442-allow-taskgroup-s-childtaskresult-type-to-be-inferred.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0443",
       "title": "0443-warning-control-flags",
-      "implementedIn": [
-        "6.1"
-      ],
+      "implementedIn": "Swift 6.1",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0443-warning-control-flags.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0443-0443-warning-control-flags.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0444",
       "title": "Member import visibility",
-      "implementedIn": [
-        "6.1"
-      ],
+      "implementedIn": "Swift 6.1",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0444-member-import-visibility.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0444-member-import-visibility.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0445",
       "title": "Improving `String.Index`'s printed descriptions",
-      "implementedIn": [
-        "6.1"
-      ],
+      "implementedIn": "Swift 6.1",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0445-string-index-printing.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0445-improving-string-index-s-printed-descriptions.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0446",
       "title": "Nonescapable Types",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0446-non-escapable.md",
-      "fragment": "swift-atlas/probes/se0446-nonescapable.swift",
+      "fragment": "probes/ownership/SE-0446-nonescapable-types.swift",
+      "verified": false,
+      "fragment_kind": "hand-authored-feature-probe",
       "fragment_status": "verified-failed"
     },
     {
       "id": "SE-0447",
       "title": "Span: Safe Access to Contiguous Storage",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0447-span-access-shared-contiguous-storage.md",
-      "fragment": "swift-atlas/probes/se0447-span.swift",
+      "fragment": "probes/ownership/SE-0447-span-safe-access-to-contiguous-storage.swift",
+      "verified": true,
+      "fragment_kind": "hand-authored-feature-probe",
       "fragment_status": "verified-passed"
     },
     {
       "id": "SE-0449",
       "title": "Allow `nonisolated` to prevent global actor inference",
-      "implementedIn": [
-        "6.1"
-      ],
+      "implementedIn": "Swift 6.1",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0449-nonisolated-for-global-actor-cutoff.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0449-allow-nonisolated-to-prevent-global-actor-inference.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0450",
       "title": "Package traits",
-      "implementedIn": [
-        "6.1"
-      ],
+      "implementedIn": "Swift 6.1",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0450-swiftpm-package-traits.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0450-package-traits.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0451",
       "title": "Raw identifiers",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0451-escaped-identifiers.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0451-raw-identifiers.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0452",
       "title": "Integer Generic Parameters",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0452-integer-generic-parameters.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/generics/SE-0452-integer-generic-parameters.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0453",
       "title": "InlineArray, a fixed-size array",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0453-vector.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/interop-cxx/SE-0453-inlinearray-a-fixed-size-array.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0456",
       "title": "Add `Span`-providing Properties to Standard Library Types",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0456-stdlib-span-properties.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/nonescapable/SE-0456-add-span-providing-properties-to-standard-library-types.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0457",
       "title": "Expose attosecond representation of `Duration`",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0457-duration-attosecond-represenation.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0457-expose-attosecond-representation-of-duration.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0458",
       "title": "Opt-in Strict Memory Safety Checking",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0458-strict-memory-safety.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/memory-safety/SE-0458-opt-in-strict-memory-safety-checking.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0459",
       "title": "Add `Collection` conformances for `enumerated()`",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0459-enumerated-collection.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0459-add-collection-conformances-for-enumerated.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0460",
       "title": "Explicit Specialization",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0460-specialized.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/generics/SE-0460-explicit-specialization.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0461",
       "title": "Run nonisolated async functions on the caller's actor by default",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0461-async-function-isolation.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0461-run-nonisolated-async-functions-on-the-caller-s-actor-by-default.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0462",
       "title": "Task Priority Escalation APIs",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0462-task-priority-escalation-apis.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0462-task-priority-escalation-apis.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0463",
       "title": "Import Objective-C completion handler parameters as `@Sendable`",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0463-sendable-completion-handlers.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0463-import-objective-c-completion-handler-parameters-as-sendable.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0464",
       "title": "UTF8Span: Safe UTF-8 Processing Over Contiguous Bytes",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0464-utf8span-safe-utf8-processing.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/span/SE-0464-utf8span-safe-utf-8-processing-over-contiguous-bytes.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0465",
       "title": "Standard Library Primitives for Nonescapable Types",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0465-nonescapable-stdlib-primitives.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/nonescapable/SE-0465-standard-library-primitives-for-nonescapable-types.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0466",
       "title": "Control default actor isolation inference",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0466-control-default-actor-isolation.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0466-control-default-actor-isolation-inference.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0467",
       "title": "MutableSpan and MutableRawSpan: delegate mutations of contiguous memory",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0467-MutableSpan.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/span/SE-0467-mutablespan-and-mutablerawspan-delegate-mutations-of-contiguous.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0468",
       "title": "`Hashable` conformance for `Async(Throwing)Stream.Continuation`",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0468-async-stream-continuation-hashable-conformance.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0468-hashable-conformance-for-async-throwing-stream-continuation.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0469",
       "title": "Task Naming",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0469-task-names.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0469-task-naming.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0470",
       "title": "Global-actor isolated conformances",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0470-isolated-conformances.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0470-global-actor-isolated-conformances.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0471",
       "title": "Improved Custom SerialExecutor isolation checking for Concurrency Runtime",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0471-SerialExecutor-isIsolated.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0471-improved-custom-serialexecutor-isolation-checking-for-concurrenc.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0472",
       "title": "Starting tasks synchronously from caller context",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0472-task-start-synchronously-on-caller-context.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0472-starting-tasks-synchronously-from-caller-context.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0473",
       "title": "Clock Epochs",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0473-clock-epochs.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0473-clock-epochs.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0475",
       "title": "Transactional Observation of Values",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0475-observed.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0475-transactional-observation-of-values.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0476",
       "title": "Controlling the ABI of a function, initializer, property, or subscript",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0476-abi-attr.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0476-controlling-the-abi-of-a-function-initializer-property-or-subscr.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0477",
       "title": "Default Value in String Interpolations",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0477-default-interpolation-values.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0477-default-value-in-string-interpolations.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0480",
       "title": "Warning Control Settings for SwiftPM",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0480-swiftpm-warning-control.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/interop-cxx/SE-0480-warning-control-settings-for-swiftpm.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0481",
       "title": "`weak let`",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0481-weak-let.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/memory-safety/SE-0481-weak-let.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0482",
       "title": "Binary Static Library Dependencies",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0482-swiftpm-static-library-binary-target-non-apple-platforms.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0482-binary-static-library-dependencies.swift",
+      "verified": false,
+      "fragment_kind": "source-derived-comment-excerpt",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0483",
       "title": "`InlineArray` Type Sugar",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0483-inline-array-sugar.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0483-inlinearray-type-sugar.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0484",
       "title": "Allow Additional Arguments to `@dynamicMemberLookup` Subscripts",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0484-allow-additional-args-to-dynamicmemberlookup-subscripts.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0484-allow-additional-arguments-to-dynamicmemberlookup-subscripts.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0485",
       "title": "OutputSpan: delegate initialization of contiguous memory",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0485-outputspan.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/span/SE-0485-outputspan-delegate-initialization-of-contiguous-memory.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0486",
       "title": "Migration tooling for Swift features",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0486-adoption-tooling-for-swift-features.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0486-migration-tooling-for-swift-features.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0487",
       "title": "Nonexhaustive enums",
-      "implementedIn": [
-        "6.2.3"
-      ],
+      "implementedIn": "Swift 6.2.3",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0487-extensible-enums.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0487-nonexhaustive-enums.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0488",
       "title": "Apply the extracting() slicing pattern more widely",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0488-extracting.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0488-apply-the-extracting-slicing-pattern-more-widely.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0489",
       "title": "Improve `EncodingError` and `DecodingError`'s printed descriptions",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0489-codable-error-printing.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0489-improve-encodingerror-and-decodingerror-s-printed-descriptions.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0491",
       "title": "Module selectors for name disambiguation",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0491-module-selectors.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0491-module-selectors-for-name-disambiguation.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0492",
       "title": "Section Placement Control",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0492-section-control.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/testing/SE-0492-section-placement-control.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0493",
       "title": "Support `async` calls in `defer` bodies",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0493-defer-async.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0493-support-async-calls-in-defer-bodies.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0494",
       "title": "Add `isTriviallyIdentical(to:)` Methods for Quick Comparisons to Concrete Types",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0494-add-is-identical-methods.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0494-add-istriviallyidentical-to-methods-for-quick-comparisons-to-con.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0495",
       "title": "C compatible functions and enums",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0495-cdecl.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/interop-c/SE-0495-c-compatible-functions-and-enums.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0496",
       "title": "`@inline(always)` attribute",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0496-inline-always.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0496-inline-always-attribute.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0497",
       "title": "Controlling function definition visibility in clients",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0497-definition-visibility.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/generics/SE-0497-controlling-function-definition-visibility-in-clients.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0498",
       "title": "Expose demangle function in Runtime module",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0498-runtime-demangle.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0498-expose-demangle-function-in-runtime-module.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0499",
       "title": "Support ~Copyable, ~Escapable in simple standard library protocols",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0499-support-non-copyable-simple-protocols.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/nonescapable/SE-0499-support-copyable-escapable-in-simple-standard-library-protocols.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0501",
       "title": "HTML Coverage Report",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0501-swiftpm-html-coverage-report.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0501-html-coverage-report.swift",
+      "verified": false,
+      "fragment_kind": "source-derived-comment-excerpt",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0502",
       "title": "Exclude private initialized properties from memberwise initializer",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0502-exclude-private-from-memberwise-init.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0502-exclude-private-initialized-properties-from-memberwise-initializ.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0503",
       "title": "Suppressed Default Conformances on Associated Types With Defaults",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0503-suppressed-associated-types.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/nonescapable/SE-0503-suppressed-default-conformances-on-associated-types-with-default.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0504",
       "title": "Task Cancellation Shields",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0504-task-cancellation-shields.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0504-task-cancellation-shields.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0506",
       "title": "Advanced Observation Tracking",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0506-advanced-observation-tracking.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/macros/SE-0506-advanced-observation-tracking.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0507",
       "title": "Borrow and Mutate Accessors",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0507-borrow-accessors.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/ownership/SE-0507-borrow-and-mutate-accessors.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0508",
       "title": "Array expression trailing closures",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0508-array-expression-trailing-closures.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0508-array-expression-trailing-closures.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0509",
       "title": "Software Bill of Materials (SBOM) Generation for Swift Package Manager",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0509-swift-sboms-via-swiftpm.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0509-software-bill-of-materials-sbom-generation-for-swift-package-man.swift",
+      "verified": false,
+      "fragment_kind": "source-derived-comment-excerpt",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0511",
       "title": "SwiftPM Add Target Plugin Command",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0511-swiftpm-add-target-plugin.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0511-swiftpm-add-target-plugin-command.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0512",
       "title": "Document that `Mutex.withLockIfAvailable(_:)` cannot spuriously fail",
-      "implementedIn": [
-        "6.0"
-      ],
+      "implementedIn": "Swift 6.0",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0512-withlockifavailable-cannot-spuriously-fail.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0512-document-that-mutex-withlockifavailable-cannot-spuriously-fail.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0514",
       "title": "`Hashable` Conformance for `Dictionary.Keys`, `CollectionOfOne` and `EmptyCollection`",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0514-hashable-conformance-for-dictionarykeys-collectionofone-emptycollection.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0514-hashable-conformance-for-dictionary-keys-collectionofone-and-emp.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0516",
       "title": "`Iterable`",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0516-borrowing-sequence.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/ownership/SE-0516-iterable.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0517",
       "title": "UniqueBox",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0517-uniquebox.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/memory-safety/SE-0517-uniquebox.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0518",
       "title": "`~Sendable` for explicitly marking non-`Sendable` types",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0518-tilde-sendable.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0518-sendable-for-explicitly-marking-non-sendable-types.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0519",
       "title": "`Ref` and `MutableRef` types for safe, first-class references",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0519-ref-mutableref-types.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0519-ref-and-mutableref-types-for-safe-first-class-references.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0520",
       "title": "Discardable result use in Task initializers",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0520-discardableresult-task-initializers.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0520-discardable-result-use-in-task-initializers.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0521",
       "title": "Improved Syntax for Optionals of Opaque and Existential Types",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0521-improved-optional-opaque-and-any.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0521-improved-syntax-for-optionals-of-opaque-and-existential-types.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0522",
       "title": "Source-Level Control Over Compiler Warnings",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0522-source-warning-control.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0522-source-level-control-over-compiler-warnings.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0523",
       "title": "Hashable conformance for `UnownedTaskExecutor`",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0523-hashable-unownedtask-executor.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0523-hashable-conformance-for-unownedtaskexecutor.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0524",
       "title": "Add `withTemporaryAllocation` using `Output(Raw)Span`",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0524-span-temporary-allocation.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/span/SE-0524-add-withtemporaryallocation-using-output-raw-span.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0525",
       "title": "Safe loading API for `RawSpan`",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0525-rawspan-safe-loading-api.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/span/SE-0525-safe-loading-api-for-rawspan.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0527",
       "title": "UniqueArray",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0527-rigidarray-uniquearray.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0527-uniquearray.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0528",
       "title": "`Continuation` — Safe and Performant Async Continuations",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0528-noncopyable-continuation.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0528-continuation-safe-and-performant-async-continuations.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0530",
       "title": "Async Result Support",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0530-async-result-support.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0530-async-result-support.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0535",
       "title": "Add CLI for editing global mirrors configuration",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0535-global-mirrors-configuration-cli.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0535-add-cli-for-editing-global-mirrors-configuration.swift",
+      "verified": false,
+      "fragment_kind": "source-derived-comment-excerpt",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0536",
       "title": "Package Registry Search",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0536-registry-search.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0536-package-registry-search.swift",
+      "verified": false,
+      "fragment_kind": "source-derived-comment-excerpt",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0537",
       "title": "Section Placement Control for Functions",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0537-function-sections.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/syntax/SE-0537-section-placement-control-for-functions.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0540",
       "title": "Default Target Settings",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0540-default-target-settings.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0540-default-target-settings.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0541",
       "title": "Flexible Swift/C Interoperability for Packages",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0541-flexible-swift-c-interoperability-for-packages.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/interop-c/SE-0541-flexible-swift-c-interoperability-for-packages.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0543",
       "title": "InlineArray: Hashable",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0543-inline-array-hashable.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/stdlib/SE-0543-inlinearray-hashable.swift",
+      "verified": false,
+      "fragment_kind": "source-derived-comment-excerpt",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0545",
       "title": "SwiftPM Build Performance Debugging Options",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0545-build-debugging-options.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0545-swiftpm-build-performance-debugging-options.swift",
+      "verified": false,
+      "fragment_kind": "source-derived-comment-excerpt",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0547",
       "title": "SwiftPM Support for Compilation Caching",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0547-swiftpm-compilation-caching.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/package-manager/SE-0547-swiftpm-support-for-compilation-caching.swift",
+      "verified": false,
+      "fragment_kind": "source-derived-comment-excerpt",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0548",
       "title": "resignRemoteID for remote distributed actor references",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0548-resign-remote-id.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/concurrency/SE-0548-resignremoteid-for-remote-distributed-actor-references.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0551",
       "title": "`Span` over a single value",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0551-span-of-one.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/span/SE-0551-span-over-a-single-value.swift",
+      "verified": false,
+      "fragment_kind": "source-swift-code-block",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     },
     {
       "id": "SE-0552",
       "title": "Rounding of `Float.pi`",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0552-float-pi-rounding.md",
-      "fragment": null,
-      "fragment_status": "no-snippet-or-toolchain"
+      "fragment": "probes/other/SE-0552-rounding-of-float-pi.swift",
+      "verified": false,
+      "fragment_kind": "source-derived-comment-excerpt",
+      "fragment_status": "unverified-no-historical-toolchain-run"
     }
   ]
 }

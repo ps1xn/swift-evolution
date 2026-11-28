@@ -18,6 +18,7 @@ def fail(message: str) -> None:
 
 def main() -> None:
     records = json.loads((ROOT / "data" / "proposals.json").read_text(encoding="utf-8"))
+    schema = json.loads((ROOT / "data" / "proposals.schema.json").read_text(encoding="utf-8"))
     manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
     required = {
         "id", "number", "title", "filename", "status", "status_original",
@@ -35,14 +36,46 @@ def main() -> None:
     if "0519-borrow-inout-types.md" not in manifest["excluded_redirects"]:
         fail("el redireccionamiento SE-0519 no está documentado")
     allowed_statuses = {
-        "implemented", "accepted", "active-review", "rejected", "withdrawn",
-        "returned-for-revision", "expired", "previewing", "other", "metadata-missing",
+        "implemented", "accepted", "accepted-with-modifications", "rejected",
+        "returned", "deferred", "active-review", "withdrawn",
     }
     allowed_areas = {
         "ownership", "nonescapable", "span", "concurrency", "memory-safety",
         "interop-c", "interop-cxx", "generics", "macros", "typed-throws",
         "syntax", "stdlib", "package-manager", "testing", "embedded", "other",
     }
+    if set(schema["properties"]["status"]["enum"]) != allowed_statuses:
+        fail("schema status enum no coincide con los valores exactos permitidos")
+    if set(schema["required"]) != required:
+        fail("schema required no coincide con los campos obligatorios")
+    if set(schema["properties"]["area"]["enum"]) != allowed_areas:
+        fail("schema area enum no coincide con las 16 áreas solicitadas")
+    if schema["properties"]["implementedIn"]["type"] != ["string", "null"]:
+        fail("implementedIn debe ser string|null")
+    if schema["properties"]["implementedIn"]["pattern"] != r"^Swift [0-9]+\.[0-9]+(?:\.[0-9]+)?$":
+        fail("implementedIn pattern no coincide")
+    if schema["properties"]["stdlibAvailability"]["type"] != ["string", "null"]:
+        fail("stdlibAvailability debe ser string|null")
+    if schema["properties"]["stdlibAvailability"]["pattern"] != r"^SwiftStdlib [0-9]+\.[0-9]+$":
+        fail("stdlibAvailability pattern no coincide")
+    if schema["properties"]["upcomingFeatureFlag"]["type"] != ["string", "null"]:
+        fail("upcomingFeatureFlag debe permitir null")
+    if schema["properties"]["experimentalFlag"]["type"] != ["string", "null"]:
+        fail("experimentalFlag debe permitir null")
+    feature_kinds = {
+        "BASELINE_LANGUAGE_FEATURE",
+        "EXPERIMENTAL_FEATURE_EXCLUDED_FROM_MODULE_INTERFACE",
+        "EXPERIMENTAL_FEATURE",
+        "LANGUAGE_FEATURE",
+        "MIGRATABLE_OPTIONAL_LANGUAGE_FEATURE",
+        "MIGRATABLE_UPCOMING_FEATURE",
+        "OPTIONAL_LANGUAGE_FEATURE",
+        "SUPPRESSIBLE_EXPERIMENTAL_FEATURE",
+        "SUPPRESSIBLE_LANGUAGE_FEATURE",
+        "UPCOMING_FEATURE",
+    }
+    if set(schema["properties"]["featuresDefEntry"]["properties"]["kind"]["enum"]) != feature_kinds:
+        fail("featuresDefEntry kind enum no coincide")
 
     numbers = [record["number"] for record in records]
     duplicates = [number for number, count in Counter(numbers).items() if count > 1]
@@ -60,6 +93,23 @@ def main() -> None:
             fail(f"SE-{record['number']:04d}: id no coincide")
         if record["status"] not in allowed_statuses:
             fail(f"SE-{record['number']:04d}: status no permitido: {record['status']}")
+        if record["status_normalized"] != record["status"]:
+            fail(f"SE-{record['number']:04d}: status y status_normalized difieren")
+        implemented_in = record["implementedIn"]
+        if implemented_in is not None and not re.fullmatch(r"Swift \d+\.\d+(?:\.\d+)?", implemented_in):
+            fail(f"SE-{record['number']:04d}: implementedIn no es string Swift x.y")
+        expected_implemented = f"Swift {record['swift_versions'][-1]}" if record["status"] == "implemented" and record["swift_versions"] else None
+        if implemented_in != expected_implemented:
+            fail(f"SE-{record['number']:04d}: implementedIn no refleja la versión de estado fuente")
+        stdlib_availability = record["stdlibAvailability"]
+        if stdlib_availability is not None and not re.fullmatch(r"SwiftStdlib \d+\.\d+", stdlib_availability):
+            fail(f"SE-{record['number']:04d}: stdlibAvailability inválido")
+        entry = record["featuresDefEntry"]
+        if entry is not None and (entry.get("kind") not in feature_kinds or not isinstance(entry.get("name"), str)):
+            fail(f"SE-{record['number']:04d}: featuresDefEntry inválido")
+        for field in ("upcomingFeatureFlag", "experimentalFlag"):
+            if record[field] is not None and not isinstance(record[field], str):
+                fail(f"SE-{record['number']:04d}: {field} debe ser string|null")
         if record["status_original"] is not None and not isinstance(record["status_original"], str):
             fail(f"SE-{record['number']:04d}: status_original inválido")
         if record["area"] not in allowed_areas:
@@ -129,11 +179,31 @@ def main() -> None:
         fail("qualifying-implemented-features count no coincide")
     if len(probe_ids) != 154:
         fail(f"se esperan 154 entradas de probe elegibles, se encontraron {len(probe_ids)}")
+    record_by_id = {record["id"]: record for record in records}
     for probe in probe_manifest["probes"]:
-        if "fragment" not in probe or "fragment_status" not in probe:
-            fail(f"{probe['proposal']}: faltan fragment/fragment_status")
-        if probe["fragment"] is not None and not (ROOT / probe["fragment"].removeprefix("swift-atlas/")).is_file():
-            fail(f"{probe['proposal']}: fragment declarado pero no existe")
+        for field in ("fragment", "fragment_status", "fragment_kind", "verified", "compile_attempted", "verification_note"):
+            if field not in probe:
+                fail(f"{probe['proposal']}: falta {field}")
+        if probe["fragment"] is None:
+            fail(f"{probe['proposal']}: cada feature requiere archivo .swift")
+        fragment = ROOT / probe["fragment"].removeprefix("swift-atlas/")
+        if not fragment.is_file() or fragment.suffix != ".swift":
+            fail(f"{probe['proposal']}: archivo Swift declarado no existe")
+        expected_prefix = f"SE-{record_by_id[probe['proposal']]['number']:04d}-"
+        if not fragment.name.startswith(expected_prefix) or fragment.parent.name != probe["area"]:
+            fail(f"{probe['proposal']}: ruta no usa SE-XXXX-slug.swift agrupado por área")
+        if probe["area"] != record_by_id[probe["proposal"]]["area"]:
+            fail(f"{probe['proposal']}: área del probe no coincide con la propuesta")
+        if probe["verified"] != (probe["compile_status"] == "passed"):
+            fail(f"{probe['proposal']}: verified debe reflejar compilación exitosa")
+        if probe["compile_attempted"] != (probe["compile_status"] in ("passed", "failed")):
+            fail(f"{probe['proposal']}: compile_attempted no coincide")
+    if probe_manifest["fragment_count"] != len(probe_manifest["probes"]):
+        fail("fragment_count no coincide con manifest")
+    if probe_manifest["verified_fragment_count"] != sum(probe["verified"] for probe in probe_manifest["probes"]):
+        fail("verified_fragment_count no coincide con pruebas marcadas")
+    if any(probe["verified"] for probe in probe_manifest["probes"] if probe["compile_status"] == "not-run"):
+        fail("fragmento no ejecutado marcado como verificado")
 
     print("OK: 569 propuestas canónicas; 0 números SE duplicados")
     print("OK: campos obligatorios, SHAs fuente y rutas exactas")

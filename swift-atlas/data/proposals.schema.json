@@ -73,14 +73,12 @@
       "enum": [
         "implemented",
         "accepted",
-        "active-review",
+        "accepted-with-modifications",
         "rejected",
-        "withdrawn",
-        "returned-for-revision",
-        "expired",
-        "previewing",
-        "other",
-        "metadata-missing"
+        "returned",
+        "deferred",
+        "active-review",
+        "withdrawn"
       ]
     },
     "status": {
@@ -88,22 +86,20 @@
       "enum": [
         "implemented",
         "accepted",
-        "active-review",
+        "accepted-with-modifications",
         "rejected",
-        "withdrawn",
-        "returned-for-revision",
-        "expired",
-        "previewing",
-        "other",
-        "metadata-missing"
+        "returned",
+        "deferred",
+        "active-review",
+        "withdrawn"
       ]
     },
     "implementedIn": {
-      "type": "array",
-      "items": {
-        "type": "string",
-        "pattern": "^[0-9]+(?:\\.[0-9]+)*$"
-      }
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^Swift [0-9]+\\.[0-9]+(?:\\.[0-9]+)?$"
     },
     "swift_versions": {
       "type": "array",
@@ -205,18 +201,42 @@
     },
     "featuresDefEntry": {
       "type": [
-        "string",
+        "object",
         "null"
-      ]
+      ],
+      "required": [
+        "kind",
+        "name"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "description": "Entry macro kinds from https://github.com/swiftlang/swift/blob/74ac303d372046efba953941bb251df024cbaa55/include/swift/Basic/Features.def",
+          "enum": [
+            "BASELINE_LANGUAGE_FEATURE",
+            "EXPERIMENTAL_FEATURE_EXCLUDED_FROM_MODULE_INTERFACE",
+            "EXPERIMENTAL_FEATURE",
+            "LANGUAGE_FEATURE",
+            "MIGRATABLE_OPTIONAL_LANGUAGE_FEATURE",
+            "MIGRATABLE_UPCOMING_FEATURE",
+            "OPTIONAL_LANGUAGE_FEATURE",
+            "SUPPRESSIBLE_EXPERIMENTAL_FEATURE",
+            "SUPPRESSIBLE_LANGUAGE_FEATURE",
+            "UPCOMING_FEATURE"
+          ]
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
     },
     "stdlibAvailability": {
       "type": [
-        "array",
+        "string",
         "null"
       ],
-      "items": {
-        "type": "string"
-      }
+      "pattern": "^SwiftStdlib [0-9]+\\.[0-9]+$"
     },
     "supersedes": {
       "type": "array",

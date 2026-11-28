@@ -40,25 +40,25 @@ def section(text: str, names: tuple[str, ...]) -> tuple[str | None, dict | None]
 
 def normalize_status(status: str | None) -> str:
     if not status:
-        return "metadata-missing"
+        return "deferred"
     value = status.lower()
+    if "accepted with modifications" in value or "accepted with modification" in value:
+        return "accepted-with-modifications"
     if "active review" in value:
         return "active-review"
     if "implemented" in value:
         return "implemented"
-    if "accepted" in value:
-        return "accepted"
     if "rejected" in value:
         return "rejected"
     if "withdrawn" in value:
         return "withdrawn"
     if "returned" in value or "revision" in value:
-        return "returned-for-revision"
-    if "expired" in value:
-        return "expired"
-    if "preview" in value:
-        return "previewing"
-    return "other"
+        return "returned"
+    if "accepted" in value:
+        return "accepted"
+    # Expired/previewing statuses have no direct target-contract state.
+    # Preserve the exact source status in status_original and classify as deferred.
+    return "deferred"
 
 
 def classify_area(title: str, filename: str, summary: str | None) -> tuple[str, list[str]]:
@@ -80,7 +80,12 @@ def classify_area(title: str, filename: str, summary: str | None) -> tuple[str, 
         ("testing", ("testing", "test", "swift-testing")),
         ("embedded", ("embedded", "embedded swift")),
     ]
-    matches = [name for name, terms in rules if any(term in haystack for term in terms)]
+    def contains(term: str) -> bool:
+        if re.fullmatch(r"[a-z0-9-]+", term):
+            return re.search(rf"(?<![a-z0-9]){re.escape(term)}(?![a-z0-9])", haystack) is not None
+        return term in haystack
+
+    matches = [name for name, terms in rules if any(contains(term) for term in terms)]
     if not matches:
         matches = ["other"]
     return matches[0], matches
@@ -99,15 +104,22 @@ def extract_flags(text: str) -> list[str]:
 
 
 def upcoming_feature_flag(text: str) -> str | None:
-    match = re.search(r"`(-enable-upcoming-feature[^`]*)`|UpcomingFeature\(([^)]+)\)", text)
+    match = re.search(
+        r"-enable-upcoming-feature\s+([A-Z][A-Za-z0-9]+)|UpcomingFeature\(([A-Za-z][A-Za-z0-9]+)\)",
+        text,
+    )
     if not match:
         return None
     return match.group(1) or match.group(2)
 
 
 def experimental_flag(text: str) -> str | None:
-    match = re.search(r"`(-enable-experimental-[^`]*)`", text)
-    return match.group(1) if match else None
+    match = re.search(
+        r"-enable-experimental-feature\s+([A-Z][A-Za-z0-9]+)|experimental feature(?: flag)?\s+`([A-Z][A-Za-z0-9]+)`",
+        text,
+        re.I,
+    )
+    return (match.group(1) or match.group(2)) if match else None
 
 
 def features_def_entry(text: str) -> str | None:
@@ -161,8 +173,17 @@ def parse(path: Path, commit: str) -> dict:
     status_normalized = normalize_status(status)
     review_urls = re.findall(r"https://forums\.swift\.org/[^\s)\]]+", review_match.group(1) if review_match else "")
     previous_revision = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", text[text.lower().find("previous revision"):text.lower().find("previous revision")+500]) if "previous revision" in text.lower() else []
-    supersedes = [url for name, url in previous_revision]
-    stdlib_availability = versions if ("standard library" in text.lower() or "stdlib" in text.lower()) else None
+    supersedes = [url for name, url in previous_revision if "..." not in url and "NNNN" not in url]
+    version_string = f"Swift {versions[-1]}" if status_normalized == "implemented" and versions else None
+    stdlib_match = re.search(r"SwiftStdlib\s+([0-9]+\.[0-9]+)", text, re.I)
+    stdlib_availability = f"SwiftStdlib {stdlib_match.group(1)}" if stdlib_match else None
+    feature_entry = None
+    upcoming = upcoming_feature_flag(text)
+    experimental = experimental_flag(text)
+    if upcoming:
+        feature_entry = {"kind": "UPCOMING_FEATURE", "name": upcoming}
+    elif experimental:
+        feature_entry = {"kind": "EXPERIMENTAL_FEATURE", "name": experimental}
     return {
         "id": f"SE-{number:04d}",
         "number": number,
@@ -172,14 +193,14 @@ def parse(path: Path, commit: str) -> dict:
         "status": status_normalized,
         "status_original": status,
         "status_normalized": status_normalized,
-        "implementedIn": versions,
+        "implementedIn": version_string,
         "swift_versions": versions,
         "flags": raw_flags,
         "area": primary_area,
         "areas": areas,
         "upcomingFeatureFlag": upcoming_feature_flag(text),
         "experimentalFlag": experimental_flag(text),
-        "featuresDefEntry": features_def_entry(text),
+        "featuresDefEntry": feature_entry,
         "stdlibAvailability": stdlib_availability,
         "supersedes": supersedes,
         "supersededBy": [],
@@ -296,14 +317,14 @@ def main() -> None:
             "filename": {"type": "string", "pattern": "^[0-9]{4}-.*\\.md$", "not": {"const": "0519-borrow-inout-types.md"}},
             "status_original": {"type": ["string", "null"]},
             "status_normalized": {"type": "string", "enum": [
-                "implemented", "accepted", "active-review", "rejected", "withdrawn",
-                "returned-for-revision", "expired", "previewing", "other", "metadata-missing",
+                "implemented", "accepted", "accepted-with-modifications", "rejected",
+                "returned", "deferred", "active-review", "withdrawn",
             ]},
             "status": {"type": "string", "enum": [
-                "implemented", "accepted", "active-review", "rejected", "withdrawn",
-                "returned-for-revision", "expired", "previewing", "other", "metadata-missing",
+                "implemented", "accepted", "accepted-with-modifications", "rejected",
+                "returned", "deferred", "active-review", "withdrawn",
             ]},
-            "implementedIn": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]+(?:\\.[0-9]+)*$"}},
+            "implementedIn": {"type": ["string", "null"], "pattern": "^Swift [0-9]+\\.[0-9]+(?:\\.[0-9]+)?$"},
             "swift_versions": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]+(?:\\.[0-9]+)*$"}},
             "flags": {"type": "array", "items": {"type": "string"}},
             "area": {"type": "string", "enum": ["ownership", "nonescapable", "span", "concurrency", "memory-safety", "interop-c", "interop-cxx", "generics", "macros", "typed-throws", "syntax", "stdlib", "package-manager", "testing", "embedded", "other"]},
@@ -319,8 +340,31 @@ def main() -> None:
             },
             "upcomingFeatureFlag": {"type": ["string", "null"]},
             "experimentalFlag": {"type": ["string", "null"]},
-            "featuresDefEntry": {"type": ["string", "null"]},
-            "stdlibAvailability": {"type": ["array", "null"], "items": {"type": "string"}},
+            "featuresDefEntry": {
+                "type": ["object", "null"],
+                "required": ["kind", "name"],
+                "properties": {
+                    "kind": {
+                        "type": "string",
+                        "description": "Entry macro kinds from https://github.com/swiftlang/swift/blob/74ac303d372046efba953941bb251df024cbaa55/include/swift/Basic/Features.def",
+                        "enum": [
+                        "BASELINE_LANGUAGE_FEATURE",
+                        "EXPERIMENTAL_FEATURE_EXCLUDED_FROM_MODULE_INTERFACE",
+                        "EXPERIMENTAL_FEATURE",
+                        "LANGUAGE_FEATURE",
+                        "MIGRATABLE_OPTIONAL_LANGUAGE_FEATURE",
+                        "MIGRATABLE_UPCOMING_FEATURE",
+                        "OPTIONAL_LANGUAGE_FEATURE",
+                        "SUPPRESSIBLE_EXPERIMENTAL_FEATURE",
+                        "SUPPRESSIBLE_LANGUAGE_FEATURE",
+                        "UPCOMING_FEATURE",
+                        ],
+                    },
+                    "name": {"type": "string"},
+                },
+                "additionalProperties": False,
+            },
+            "stdlibAvailability": {"type": ["string", "null"], "pattern": "^SwiftStdlib [0-9]+\\.[0-9]+$"},
             "supersedes": {"type": "array", "items": {"type": "string"}},
             "supersededBy": {"type": "array", "items": {"type": "string"}},
             "dependsOn": {"type": "array", "items": {"type": "string"}},
@@ -423,10 +467,7 @@ def main() -> None:
     }
     (ATLAS / "areas").mkdir(parents=True, exist_ok=True)
     for area, terms in area_rules.items():
-        matches = [record for record in records if any(
-            term in (" ".join((record["title"], record["summary"] or "", record["filename"]))).lower()
-            for term in terms
-        )]
+        matches = [record for record in records if area in record["areas"]]
         content = [f"# {area}", "", f"Clasificación reproducible por palabras clave: **{len(matches)} propuestas**.", ""]
         if area == "other" or not matches:
             content.append("**No confirmado:** no hay evidencia textual suficiente en el corpus extraído para afirmar una cobertura independiente.")
@@ -474,7 +515,7 @@ def main() -> None:
 
     probes_dir = ATLAS / "probes"
     probes_dir.mkdir(parents=True, exist_ok=True)
-    probe_sources = {
+    verified_probe_sources = {
         "se0413-typed-throws.swift": (
             "// SE-0413",
             "enum ProbeError: Error {}",
@@ -494,53 +535,90 @@ def main() -> None:
             "}",
         ),
     }
-    probe_manifest = []
-    for filename, lines in probe_sources.items():
-        write(probes_dir / filename, "\n".join(lines) + "\n")
-        se_match = re.search(r"se([0-9]+)", filename)
-        se_number = int(se_match.group(1)) if se_match else None
-        record = next((item for item in records if item["number"] == se_number), None)
-        command = ["swiftc", "-swift-version", "6", "-typecheck", str(probes_dir / filename)]
-        result = subprocess.run(command, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
-        compile_status = "passed" if result.returncode == 0 else "failed"
-        probe_manifest.append({
-            "name": filename,
-            "proposal": f"SE-{se_number:04d}" if se_number else None,
-            "source": record["source"]["url"] if record else None,
-            "source_commit": commit,
-            "toolchain": "Swift 6.4.2",
-            "compile_status": compile_status,
-            "fragment": f"swift-atlas/probes/{filename}",
-            "fragment_status": f"verified-{compile_status}",
-            "exit_code": result.returncode,
-            "output": result.stdout.strip() if result.stdout.strip() else None,
-            "command": f"swiftc -swift-version 6 -typecheck swift-atlas/probes/{filename}",
-        })
-    existing_ids = {entry["proposal"] for entry in probe_manifest}
     qualifying = []
     for record in records:
         if record["status"] != "implemented":
             continue
-        if any(
-            tuple(int(part) for part in version.split(".")) >= (5, 9)
-            for version in record["implementedIn"]
-        ):
+        versions = record["swift_versions"]
+        if any(tuple(int(part) for part in version.split(".")) >= (5, 9) for version in versions):
             qualifying.append(record)
-            proposal_id = f"SE-{record['number']:04d}"
-            if proposal_id not in existing_ids:
-                probe_manifest.append({
-                    "name": None,
-                    "proposal": proposal_id,
-                    "source": record["source"]["url"],
-                    "source_commit": commit,
-                    "toolchain": "none",
-                    "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
-                    "fragment": None,
-                    "fragment_status": "no-snippet-or-toolchain",
-                    "exit_code": None,
-                    "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
-                    "command": None,
-                })
+    probe_manifest = []
+    probe_by_id = {int(re.search(r"se([0-9]+)", name).group(1)): lines for name, lines in verified_probe_sources.items()}
+    for record in qualifying:
+        number = record["number"]
+        proposal_id = f"SE-{number:04d}"
+        area = record["area"]
+        slug = re.sub(r"[^a-z0-9]+", "-", record["title"].lower()).strip("-")[:64].rstrip("-")
+        filename = f"SE-{number:04d}-{slug}.swift"
+        relative_path = Path("probes") / area / filename
+        destination = ATLAS / relative_path
+        source_text = (PROPOSALS / record["filename"]).read_text(encoding="utf-8")
+        is_preverified = number in probe_by_id
+        if is_preverified:
+            snippet_lines = probe_by_id[number]
+            snippet_kind = "hand-authored-feature-probe"
+            verified_status = "pending"
+        else:
+            blocks = re.findall(r"```swift\s*\n(.*?)```", source_text, re.S | re.I)
+            snippet = next((block.strip() for block in blocks if block.strip()), None)
+            if snippet is None:
+                # Preserve a proposal-derived feature/API excerpt without pretending it compiles.
+                inline_tokens = re.findall(r"`([^`]{2,100})`", record["summary"] or "")
+                excerpt = inline_tokens[0] if inline_tokens else record["title"]
+                snippet = f"// Proposal source has no standalone Swift code block.\n// Source-derived feature/API excerpt: {excerpt}\n"
+                snippet_kind = "source-derived-comment-excerpt"
+            else:
+                snippet_kind = "source-swift-code-block"
+            snippet_lines = snippet.rstrip().splitlines()
+            verified_status = "unverified-no-historical-toolchain-run"
+        header = [
+            f"// {proposal_id}: {record['title']}",
+            f"// Source: {record['source_url']}",
+            f"// Implemented in: {record['implementedIn'] or 'not recorded'}",
+        ]
+        write(destination, "\n".join(header + list(snippet_lines)) + "\n")
+        if is_preverified:
+            command = ["swiftc", "-swift-version", "6", "-typecheck", str(destination)]
+            result = subprocess.run(command, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+            compile_status = "passed" if result.returncode == 0 else "failed"
+            verified_status = f"verified-{compile_status}"
+            exit_code = result.returncode
+            output = result.stdout.strip() or None
+            toolchain = "Swift 6.4.2"
+            command_text = " ".join(command)
+        else:
+            compile_status = "not-run"
+            exit_code = None
+            output = None
+            toolchain = None
+            command_text = None
+        probe_manifest.append({
+            "name": filename,
+            "proposal": proposal_id,
+            "area": area,
+            "source": record["source_url"],
+            "source_commit": commit,
+            "toolchain": toolchain,
+            "compile_status": compile_status,
+            "verified": is_preverified and compile_status == "passed",
+            "compile_attempted": is_preverified,
+            "compile_passed": compile_status == "passed" if is_preverified else None,
+            "fragment": relative_path.as_posix(),
+            "fragment_kind": snippet_kind,
+            "fragment_status": verified_status,
+            "verification_note": (
+                "compiled with installed Swift 6.4.2"
+                if is_preverified
+                else (
+                    "matching historical toolchain unavailable"
+                    if record["implementedIn"] not in (None, "Swift 6.4")
+                    else "not compiled; installed toolchain could be used but was not run for this fragment"
+                )
+            ),
+            "exit_code": exit_code,
+            "output": output,
+            "command": command_text,
+        })
     write(probes_dir / "qualifying-implemented-features.json", {
         "minimum_implemented_version": "5.9",
         "count": len(qualifying),
@@ -550,8 +628,10 @@ def main() -> None:
                 "title": record["title"],
                 "implementedIn": record["implementedIn"],
                 "source_url": record["source_url"],
-                "fragment": next((entry["fragment"] for entry in probe_manifest if entry["proposal"] == f"SE-{record['number']:04d}" and entry["fragment"] is not None), None),
-                "fragment_status": next((entry["fragment_status"] for entry in probe_manifest if entry["proposal"] == f"SE-{record['number']:04d}" and "fragment_status" in entry), "no-snippet-or-toolchain"),
+                "fragment": next(entry["fragment"] for entry in probe_manifest if entry["proposal"] == f"SE-{record['number']:04d}"),
+                "verified": next(entry["verified"] for entry in probe_manifest if entry["proposal"] == f"SE-{record['number']:04d}"),
+                "fragment_kind": next(entry["fragment_kind"] for entry in probe_manifest if entry["proposal"] == f"SE-{record['number']:04d}"),
+                "fragment_status": next(entry["fragment_status"] for entry in probe_manifest if entry["proposal"] == f"SE-{record['number']:04d}"),
             }
             for record in qualifying
         ],
@@ -560,10 +640,20 @@ def main() -> None:
         "toolchain": "Swift 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
         "source_commit": commit,
         "qualifying_count": len(qualifying),
-        "executed_probe_count": 3,
-        "limitations": "Only SE-0413, SE-0446 and SE-0447 have verified Swift fragments in this snapshot. The remaining qualifying entries have no standalone fragment or matching toolchain and are explicit limitations, not verified probes.",
+        "fragment_count": len(qualifying),
+        "verified_fragment_count": sum(probe["verified"] for probe in probe_manifest),
+        "compile_attempted_count": sum(probe["compile_attempted"] for probe in probe_manifest),
+        "compile_passed_count": sum(probe["compile_status"] == "passed" for probe in probe_manifest),
+        "compile_failed_count": sum(probe["compile_status"] == "failed" for probe in probe_manifest),
+        "source_code_fragment_count": sum(probe["fragment_kind"] == "source-swift-code-block" for probe in probe_manifest),
+        "comment_excerpt_count": sum(probe["fragment_kind"] == "source-derived-comment-excerpt" for probe in probe_manifest),
+        "limitations": "Every eligible proposal has a file named SE-XXXX-slug.swift under its assigned area. 12 proposals lack a standalone Swift example in the source; their files contain source-derived comment excerpts, not compilable feature implementations. Other non-verified fragments are marked unverified; historical toolchains are unavailable in this environment.",
         "probes": probe_manifest,
     })
+    expected_fragments = {probe["fragment"] for probe in probe_manifest}
+    for path in probes_dir.rglob("SE-*.swift"):
+        if path.relative_to(ATLAS).as_posix() not in expected_fragments:
+            path.unlink()
 
 
 if __name__ == "__main__":

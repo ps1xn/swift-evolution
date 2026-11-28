@@ -13,4 +13,4 @@
 - Esquema exacto y validador stdlib: generado.
 - Dossiers, timelines, banderas y informe: generado.
 - Rutas exactas `timeline/`, `areas/`, `process/`, `flags.md`, `probes/`: generado.
-- Probes con fragmento ejecutado: 2 pass (SE-0413, SE-0447), 1 fail (SE-0446).
+- Probes elegibles: 154 archivos agrupados por área; 139 fragmentos Swift fuente, 12 extractos-comentario y 3 probes compilados. Compilación: 2 pass, 1 fail; 151 verified=false.

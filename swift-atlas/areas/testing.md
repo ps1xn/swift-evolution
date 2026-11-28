@@ -1,6 +1,6 @@
 # testing
 
-Clasificación reproducible por palabras clave: **18 propuestas**.
+Clasificación reproducible por palabras clave: **17 propuestas**.
 
 - [SE-0501: HTML Coverage Report](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0501-swiftpm-html-coverage-report.md#L1)
 - [SE-0492: Section Placement Control](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0492-section-control.md#L1)
@@ -11,7 +11,6 @@ Clasificación reproducible por palabras clave: **18 propuestas**.
 - [SE-0269: Increase availability of implicit `self` in `@escaping` closures when reference cycles are unlikely to occur](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0269-implicit-self-explicit-capture.md#L1)
 - [SE-0265: Offset-Based Access to Indices, Elements, and Slices](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0265-offset-indexing-and-slicing.md#L1)
 - [SE-0220: `count(where:)`](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0220-count-where.md#L1)
-- [SE-0190: Target environment platform condition](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0190-target-environment-platform-condition.md#L1)
 - [SE-0129: Package Manager Test Naming Conventions](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0129-package-manager-test-naming-conventions.md#L1)
 - [SE-0123: Disallow coercion to optionals in operator arguments](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0123-disallow-value-to-optional-coercion-in-operator-arguments.md#L1)
 - [SE-0106: Add a `macOS` Alias for the `OSX` Platform Configuration Test](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0106-rename-osx-to-macos.md#L1)

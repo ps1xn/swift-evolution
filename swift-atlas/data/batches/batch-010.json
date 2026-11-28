@@ -16,24 +16,19 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
       "flags": [],
-      "area": "nonescapable",
+      "area": "other",
       "areas": [
-        "nonescapable",
-        "stdlib"
+        "other"
       ],
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -107,9 +102,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -122,9 +115,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -208,9 +199,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -223,9 +212,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -306,12 +293,12 @@
       "status": "accepted",
       "status_original": "**Accepted**",
       "status_normalized": "accepted",
-      "implementedIn": [],
+      "implementedIn": null,
       "swift_versions": [],
       "flags": [],
-      "area": "stdlib",
+      "area": "other",
       "areas": [
-        "stdlib"
+        "other"
       ],
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
@@ -393,7 +380,7 @@
       "status": "accepted",
       "status_original": "**Accepted**",
       "status_normalized": "accepted",
-      "implementedIn": [],
+      "implementedIn": null,
       "swift_versions": [],
       "flags": [
         "-enable-testing"
@@ -485,9 +472,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -501,9 +486,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -577,9 +560,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -591,9 +572,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": "SwiftStdlib 6.0",
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -671,9 +650,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -684,15 +661,12 @@
       "area": "memory-safety",
       "areas": [
         "memory-safety",
-        "stdlib",
-        "package-manager"
+        "stdlib"
       ],
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [
         "https://github.com/swiftlang/swift-evolution/blob/f2cab4ddc3381d1dc7a970e813ed29e27b5ae43f/proposals/0458-strict-memory-safety.md",
         "https://github.com/swiftlang/swift-evolution/blob/9d180aea291c6b430bcc816ce12ef0174ec0237b/proposals/0458-strict-memory-safety.md",
@@ -778,9 +752,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -792,9 +764,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": "SwiftStdlib 6.1",
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -864,9 +834,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.3)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "swift_versions": [
         "6.3"
       ],
@@ -958,9 +926,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -1057,9 +1023,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -1150,9 +1114,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -1244,9 +1206,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -1259,9 +1219,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -1346,9 +1304,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -1361,9 +1317,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -1442,9 +1396,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -1456,9 +1408,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -1543,9 +1493,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -1557,9 +1505,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -1633,9 +1579,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -1648,9 +1592,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -1729,9 +1671,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)** except for the amendment",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -1828,9 +1768,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -1925,9 +1863,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -1940,9 +1876,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": "SwiftStdlib 6.0",
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -2016,9 +1950,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -2112,9 +2044,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.3)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "swift_versions": [
         "6.3"
       ],
@@ -2205,7 +2135,7 @@
       "status": "accepted",
       "status_original": "**Accepted**",
       "status_normalized": "accepted",
-      "implementedIn": [],
+      "implementedIn": null,
       "swift_versions": [],
       "flags": [],
       "area": "syntax",
@@ -2213,9 +2143,12 @@
         "syntax"
       ],
       "upcomingFeatureFlag": null,
-      "experimentalFlag": "-enable-experimental-feature CoroutineAccessors",
-      "featuresDefEntry": null,
-      "stdlibAvailability": [],
+      "experimentalFlag": "CoroutineAccessors",
+      "featuresDefEntry": {
+        "kind": "EXPERIMENTAL_FEATURE",
+        "name": "CoroutineAccessors"
+      },
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -2304,17 +2237,14 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
       "flags": [],
-      "area": "concurrency",
+      "area": "other",
       "areas": [
-        "concurrency",
-        "stdlib"
+        "other"
       ],
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
@@ -2398,9 +2328,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -2412,9 +2340,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -2493,9 +2419,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -2508,9 +2432,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -2589,7 +2511,7 @@
       "status": "accepted",
       "status_original": "**Accepted**",
       "status_normalized": "accepted",
-      "implementedIn": [],
+      "implementedIn": null,
       "swift_versions": [],
       "flags": [
         "StrictMemorySafety"
@@ -2602,7 +2524,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -2689,10 +2611,10 @@
       "se": 479,
       "title": "Method and Initializer Key Paths",
       "filename": "0479-method-and-initializer-keypaths.md",
-      "status": "returned-for-revision",
+      "status": "returned",
       "status_original": "**Returned for revision**",
-      "status_normalized": "returned-for-revision",
-      "implementedIn": [],
+      "status_normalized": "returned",
+      "implementedIn": null,
       "swift_versions": [],
       "flags": [],
       "area": "syntax",
@@ -2702,7 +2624,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -2785,9 +2707,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -2884,16 +2804,13 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.3)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "swift_versions": [
         "6.3"
       ],
       "flags": [],
-      "area": "concurrency",
+      "area": "memory-safety",
       "areas": [
-        "concurrency",
         "memory-safety",
         "syntax"
       ],
@@ -2976,9 +2893,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -2991,9 +2906,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -3080,9 +2993,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -3179,17 +3090,14 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.5)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.5"
-      ],
+      "implementedIn": "Swift 6.5",
       "swift_versions": [
         "6.5"
       ],
       "flags": [],
       "area": "syntax",
       "areas": [
-        "syntax",
-        "stdlib"
+        "syntax"
       ],
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
@@ -3273,9 +3181,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)** ([Extensions to standard library types](#extensions) pending)",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -3287,9 +3193,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -3359,9 +3263,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -3370,9 +3272,12 @@
       "areas": [
         "other"
       ],
-      "upcomingFeatureFlag": "\"ExistentialAny\"",
+      "upcomingFeatureFlag": "InternalImportsByDefault",
       "experimentalFlag": null,
-      "featuresDefEntry": null,
+      "featuresDefEntry": {
+        "kind": "UPCOMING_FEATURE",
+        "name": "InternalImportsByDefault"
+      },
       "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
@@ -3455,9 +3360,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2.3)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2.3"
-      ],
+      "implementedIn": "Swift 6.2.3",
       "swift_versions": [
         "6.2.3"
       ],
@@ -3471,9 +3374,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2.3"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -3557,9 +3458,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.2)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.2"
-      ],
+      "implementedIn": "Swift 6.2",
       "swift_versions": [
         "6.2"
       ],
@@ -3571,9 +3470,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.2"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -3639,9 +3536,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.3)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "swift_versions": [
         "6.3"
       ],
@@ -3653,9 +3548,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.3"
-      ],
+      "stdlibAvailability": "SwiftStdlib 6.2",
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -3731,23 +3624,22 @@
       "se": 490,
       "title": "Environment Constrained Shared Libraries",
       "filename": "0490-environment-constrained-shared-libraries.md",
-      "status": "returned-for-revision",
+      "status": "returned",
       "status_original": "**Returned for revision**",
-      "status_normalized": "returned-for-revision",
-      "implementedIn": [],
+      "status_normalized": "returned",
+      "implementedIn": null,
       "swift_versions": [],
       "flags": [
         "-enable-library-evolution"
       ],
-      "area": "ownership",
+      "area": "package-manager",
       "areas": [
-        "ownership",
         "package-manager"
       ],
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -3826,9 +3718,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.3)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "swift_versions": [
         "6.3"
       ],
@@ -3919,27 +3809,23 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.3)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "swift_versions": [
         "6.3"
       ],
       "flags": [],
-      "area": "syntax",
+      "area": "testing",
       "areas": [
-        "syntax",
-        "stdlib",
-        "package-manager",
         "testing",
         "embedded"
       ],
       "upcomingFeatureFlag": null,
-      "experimentalFlag": null,
-      "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.3"
-      ],
+      "experimentalFlag": "SymbolLinkageMarkers",
+      "featuresDefEntry": {
+        "kind": "EXPERIMENTAL_FEATURE",
+        "name": "SymbolLinkageMarkers"
+      },
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -4017,17 +3903,14 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.4)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "swift_versions": [
         "6.4"
       ],
       "flags": [],
       "area": "concurrency",
       "areas": [
-        "concurrency",
-        "package-manager"
+        "concurrency"
       ],
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
@@ -4111,9 +3994,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.4)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "swift_versions": [
         "6.4"
       ],
@@ -4125,9 +4006,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.4"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -4213,9 +4092,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.3)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "swift_versions": [
         "6.3"
       ],
@@ -4228,9 +4105,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.3"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -4303,9 +4178,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.3)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "swift_versions": [
         "6.3"
       ],
@@ -4392,9 +4265,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.3)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.3"
-      ],
+      "implementedIn": "Swift 6.3",
       "swift_versions": [
         "6.3"
       ],
@@ -4407,9 +4278,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.3"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -4488,16 +4357,13 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.4)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "swift_versions": [
         "6.4"
       ],
       "flags": [],
-      "area": "memory-safety",
+      "area": "stdlib",
       "areas": [
-        "memory-safety",
         "stdlib"
       ],
       "upcomingFeatureFlag": null,
@@ -4583,9 +4449,7 @@
       "status": "implemented",
       "status_original": "**Implemented (Swift 6.4)**",
       "status_normalized": "implemented",
-      "implementedIn": [
-        "6.4"
-      ],
+      "implementedIn": "Swift 6.4",
       "swift_versions": [
         "6.4"
       ],
@@ -4598,9 +4462,7 @@
       "upcomingFeatureFlag": null,
       "experimentalFlag": null,
       "featuresDefEntry": null,
-      "stdlibAvailability": [
-        "6.4"
-      ],
+      "stdlibAvailability": null,
       "supersedes": [],
       "supersededBy": [],
       "dependsOn": [],
@@ -4675,7 +4537,7 @@
       "status": "accepted",
       "status_original": "**Accepted**",
       "status_normalized": "accepted",
-      "implementedIn": [],
+      "implementedIn": null,
       "swift_versions": [],
       "flags": [],
       "area": "package-manager",

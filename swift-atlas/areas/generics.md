@@ -1,6 +1,6 @@
 # generics
 
-Clasificación reproducible por palabras clave: **52 propuestas**.
+Clasificación reproducible por palabras clave: **43 propuestas**.
 
 - [SE-0566: Infer generic arguments of result builder attributes](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0566-infer-result-builder-generics.md#L1)
 - [SE-0538: Disconnected](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0538-disconnected.md#L1)
@@ -9,11 +9,7 @@ Clasificación reproducible por palabras clave: **52 propuestas**.
 - [SE-0497: Controlling function definition visibility in clients](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0497-definition-visibility.md#L1)
 - [SE-0460: Explicit Specialization](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0460-specialized.md#L1)
 - [SE-0452: Integer Generic Parameters](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0452-integer-generic-parameters.md#L1)
-- [SE-0447: Span: Safe Access to Contiguous Storage](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0447-span-access-shared-contiguous-storage.md#L1)
-- [SE-0442: Allow TaskGroup's ChildTaskResult Type To Be Inferred](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0442-allow-taskgroup-childtaskresult-type-to-be-inferred.md#L1)
-- [SE-0427: Noncopyable Generics](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0427-noncopyable-generics.md#L1)
 - [SE-0426: BitwiseCopyable](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0426-bitwise-copyable.md#L1)
-- [SE-0413: Typed throws](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0413-typed-throws.md#L1)
 - [SE-0408: Pack Iteration](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0408-pack-iteration.md#L1)
 - [SE-0404: Allow Protocols to be Nested in Non-Generic Contexts](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0404-nested-protocols.md#L1)
 - [SE-0399: Tuple of value pack expansion](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0399-tuple-of-value-pack-expansion.md#L1)
@@ -29,7 +25,6 @@ Clasificación reproducible por palabras clave: **52 propuestas**.
 - [SE-0347: Type inference from default expressions](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0347-type-inference-from-default-exprs.md#L1)
 - [SE-0346: Lightweight same-type requirements for primary associated types](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0346-light-weight-same-type-syntax.md#L1)
 - [SE-0341: Opaque Parameter Declarations](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0341-opaque-parameters.md#L1)
-- [SE-0335: Introduce existential `any`](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0335-existential-any.md#L1)
 - [SE-0331: Remove Sendable conformance from unsafe pointer types](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0331-remove-sendable-from-unsafepointer.md#L1)
 - [SE-0319: Conform Never to Identifiable](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0319-never-identifiable.md#L1)
 - [SE-0309: Unlock existentials for all protocols](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0309-unlock-existential-types-for-all-protocols.md#L1)
@@ -41,16 +36,12 @@ Clasificación reproducible por palabras clave: **52 propuestas**.
 - [SE-0237: Introduce `withContiguous{Mutable}StorageIfAvailable` methods](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0237-contiguous-collection.md#L1)
 - [SE-0233: Make  `Numeric`  Refine a new  `AdditiveArithmetic`  Protocol](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0233-additive-arithmetic-protocol.md#L1)
 - [SE-0163: String Revision: Collection Conformance, C Interop, Transcoding](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0163-string-revision-1.md#L1)
-- [SE-0157: Support recursive constraints on associated types](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0157-recursive-protocol-constraints.md#L1)
 - [SE-0148: Generic Subscripts](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0148-generic-subscripts.md#L1)
 - [SE-0143: Conditional conformances](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0143-conditional-conformances.md#L1)
 - [SE-0142: Permit where clauses to constrain associated types](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0142-associated-types-constraints.md#L1)
 - [SE-0114: Updating Buffer "Value" Names to "Header" Names](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0114-buffer-naming.md#L1)
-- [SE-0108: Remove associated type inference](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0108-remove-assoctype-inference.md#L1)
 - [SE-0104: Protocol-oriented integers](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0104-improved-integers.md#L1)
-- [SE-0092: Typealiases in protocols and protocol extensions](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0092-typealiases-in-protocols.md#L1)
 - [SE-0067: Enhanced Floating Point Protocols](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0067-floating-point-protocols.md#L1)
 - [SE-0061: Add Generic Result and Error Handling to autoreleasepool()](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0061-autoreleasepool-signature.md#L1)
-- [SE-0057: Importing Objective-C Lightweight Generics](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0057-importing-objc-generics.md#L1)
 - [SE-0050: Decoupling Floating Point Strides from Generic Implementations](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0050-floating-point-stride.md#L1)
 - [SE-0048: Generic Type Aliases](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0048-generic-typealias.md#L1)
