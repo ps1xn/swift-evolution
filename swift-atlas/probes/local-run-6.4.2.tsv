@@ -1,0 +1,156 @@
+# swiftc 6.4.2 -typecheck -swift-version 6, 2026-11-28
+probe	result
+SE-0327-on-actors-and-initialization	call to actor-isolated instance method 'click()' in a synchronous nonisolated context [#ActorIsolatedCall]
+SE-0371-isolated-synchronous-deinit	cannot find 'doSomething' in scope
+SE-0374-add-sleep-for-to-clock	cannot find type 'ObservableObject' in scope
+SE-0381-discardingtaskgroups	cannot find 'listeningSocket' in scope
+SE-0388-convenience-async-throwing-stream-makestream-methods	value of optional type 'AsyncStream<Int>.Continuation?' must be unwrapped to refer to member 'yield' of wrapped base type 'AsyncStream<Int>.Continuation'
+SE-0389-attached-macros	macro 'AddCompletionHandler(parameterName:)' requires a definition
+SE-0392-custom-actor-executors	cannot find type 'SomeThread' in scope
+SE-0401-remove-actor-isolation-inference-caused-by-property-wrappers	unary operator cannot be separated from its operand
+SE-0404-allow-protocols-to-be-nested-in-non-generic-contexts	PASS
+SE-0411-isolated-default-value-expressions	unary operator cannot be separated from its operand
+SE-0414-region-based-isolation	unary operator cannot be separated from its operand
+SE-0417-task-executor-preference	cannot find 'executor' in scope
+SE-0418-inferring-sendable-for-methods-and-key-path-literals	unary operator cannot be separated from its operand
+SE-0420-inheritance-of-actor-isolation	PASS
+SE-0421-generalize-effect-polymorphism-for-asyncsequence-and-asynciterat	unary operator cannot be separated from its operand
+SE-0423-dynamic-actor-isolation-enforcement-from-non-strict-concurrency	PASS
+SE-0424-custom-isolation-checking-for-serialexecutor	actor 'Caplin' has no initializers
+SE-0428-resolve-distributedactor-protocols	unary operator cannot be separated from its operand
+SE-0430-sending-parameter-and-result-values	PASS
+SE-0431-isolated-any-function-types	expected 'weak', 'unowned', or no specifier in capture list
+SE-0434-usability-of-global-actor-isolated-types	PASS
+SE-0449-allow-nonisolated-to-prevent-global-actor-inference	PASS
+SE-0461-run-nonisolated-async-functions-on-the-caller-s-actor-by-default	unary operator cannot be separated from its operand
+SE-0462-task-priority-escalation-apis	cannot find 'Mutex' in scope
+SE-0463-import-objective-c-completion-handler-parameters-as-sendable	'@Sendable' only applies to function types
+SE-0466-control-default-actor-isolation-inference	cannot find type 'SwiftSetting' in scope
+SE-0468-hashable-conformance-for-async-throwing-stream-continuation	cannot find 'DispatchQueue' in scope
+SE-0469-task-naming	consecutive statements on a line must be separated by ';'
+SE-0470-global-actor-isolated-conformances	conformance of 'MyModelType' to protocol 'Equatable' crosses into main actor-isolated code and can cause data races [#ConformanceIsolation]
+SE-0471-improved-custom-serialexecutor-isolation-checking-for-concurrenc	top-level code variables cannot have a global actor
+SE-0472-starting-tasks-synchronously-from-caller-context	top-level code variables cannot have a global actor
+SE-0493-support-async-calls-in-defer-bodies	cannot find 'FileHandle' in scope
+SE-0504-task-cancellation-shields	cannot find type 'Resource' in scope
+SE-0518-sendable-for-explicitly-marking-non-sendable-types	PASS
+SE-0520-discardable-result-use-in-task-initializers	cannot find 'boom' in scope
+SE-0523-hashable-conformance-for-unownedtaskexecutor	cannot find type 'Connection' in scope
+SE-0528-continuation-safe-and-performant-async-continuations	PASS
+SE-0530-async-result-support	cannot find 'asyncWork' in scope
+SE-0545-swiftpm-build-performance-debugging-options	comment-only
+SE-0548-resignremoteid-for-remote-distributed-actor-references	cannot find type 'ActorID' in scope
+SE-0393-value-and-type-parameter-packs	expected '{' in body of function declaration
+SE-0398-allow-generic-types-to-abstract-over-packs	expected type for function result
+SE-0399-tuple-of-value-pack-expansion	'each' cannot be applied to non-pack type '(Bool, String, Int)'
+SE-0408-pack-iteration	PASS
+SE-0452-integer-generic-parameters	PASS
+SE-0460-explicit-specialization	PASS
+SE-0497-controlling-function-definition-visibility-in-clients	no such module 'A'
+SE-0220-count-where	comment-only
+SE-0384-importing-forward-declared-objective-c-interfaces-and-protocols	cannot find type 'NSObject' in scope
+SE-0436-objective-c-implementations-in-swift	expected 'func' keyword in operator function declaration
+SE-0495-c-compatible-functions-and-enums	PASS
+SE-0541-flexible-swift-c-interoperability-for-packages	static methods may only be declared on a type
+SE-0410-low-level-atomic-operations	PASS
+SE-0453-inlinearray-a-fixed-size-array	cannot find 'first' in scope
+SE-0480-warning-control-settings-for-swiftpm	cannot find type 'SwiftSetting' in scope
+SE-0397-freestanding-declaration-macros	expected declaration
+SE-0402-generalize-conformance-macros-as-extension-macros	conformance macros are replaced by extension macros
+SE-0407-member-macro-conformances	expected ')' in 'attached' attribute
+SE-0415-function-body-macros	unknown attribute 'Remote'
+SE-0422-expression-macro-as-caller-side-default-argument	cannot find type 'ExprSyntax' in scope
+SE-0440-debugdescription-macro	cannot find type 'Person' in scope
+SE-0506-advanced-observation-tracking	cannot find type 'ObservationTracking' in scope
+SE-0426-bitwisecopyable	cannot find type 'Index' in scope
+SE-0458-opt-in-strict-memory-safety-checking	expected 'func' keyword in operator function declaration
+SE-0481-weak-let	stored property 'ref1' of 'Sendable'-conforming class 'VarUser' is mutable
+SE-0517-uniquebox	expected expression after unary operator
+SE-0456-add-span-providing-properties-to-standard-library-types	an initializer cannot return a ~Escapable result
+SE-0465-standard-library-primitives-for-nonescapable-types	PASS
+SE-0499-support-copyable-escapable-in-simple-standard-library-protocols	expected '{' in extension
+SE-0503-suppressed-default-conformances-on-associated-types-with-default	cannot find type 'DefaultAllocator' in scope
+SE-0380-if-and-switch-expressions	static methods may only be declared on a type
+SE-0395-observation	unknown attribute 'Observable'
+SE-0400-init-accessors	PASS
+SE-0427-noncopyable-generics	unary operator cannot be separated from its operand
+SE-0429-partial-consumption-of-noncopyable-values	expected 'func' keyword in operator function declaration
+SE-0441-formalize-language-mode-terminology	expected declaration
+SE-0443-0443-warning-control-flags	unary operator cannot be separated from its operand
+SE-0451-raw-identifiers	unknown attribute 'Test'
+SE-0475-transactional-observation-of-values	unknown attribute 'Observable'
+SE-0486-migration-tooling-for-swift-features	expected expression
+SE-0487-nonexhaustive-enums	PASS
+SE-0488-apply-the-extracting-slicing-pattern-more-widely	global function cannot return 'Self'
+SE-0494-add-istriviallyidentical-to-methods-for-quick-comparisons-to-con	PASS
+SE-0512-document-that-mutex-withlockifavailable-cannot-spuriously-fail	unary operator cannot be separated from its operand
+SE-0535-add-cli-for-editing-global-mirrors-configuration	comment-only
+SE-0552-rounding-of-float-pi	comment-only
+SE-0366-consume-operator-to-end-the-lifetime-of-a-variable-binding	cannot find 'useX' in scope
+SE-0377-borrowing-and-consuming-parameter-ownership-modifiers	cannot find type 'Foo' in scope
+SE-0390-noncopyable-structs-and-enums	cannot find type 'Data' in scope
+SE-0432-borrowing-and-consuming-pattern-matching-for-noncopyable-types	PASS
+SE-0446-nonescapable-types	an implicit initializer cannot return a ~Escapable result
+SE-0447-span-safe-access-to-contiguous-storage	PASS
+SE-0507-borrow-and-mutate-accessors	expected 'func' keyword in operator function declaration
+SE-0516-iterable	expected parameter name followed by ':'
+SE-0301-package-editor-commands	no such module 'PackageDescription'
+SE-0386-new-access-modifier-package	unary operator cannot be separated from its operand
+SE-0387-swift-sdks-for-cross-compilation	comment-only
+SE-0391-package-registry-publish	comment-only
+SE-0409-access-level-modifiers-on-import-declarations	expected expression after unary operator
+SE-0435-swift-language-version-per-target	unary operator cannot be separated from its operand
+SE-0444-member-import-visibility	no such module 'RecipeKit'
+SE-0450-package-traits	cannot find 'Package' in scope
+SE-0482-binary-static-library-dependencies	comment-only
+SE-0501-html-coverage-report	comment-only
+SE-0509-software-bill-of-materials-sbom-generation-for-swift-package-man	comment-only
+SE-0511-swiftpm-add-target-plugin-command	expected expression after unary operator
+SE-0536-package-registry-search	comment-only
+SE-0540-default-target-settings	cannot find 'Package' in scope
+SE-0547-swiftpm-support-for-compilation-caching	comment-only
+SE-0464-utf8span-safe-utf-8-processing-over-contiguous-bytes	an implicit initializer cannot return a ~Escapable result
+SE-0467-mutablespan-and-mutablerawspan-delegate-mutations-of-contiguous	expected identifier in function declaration
+SE-0485-outputspan-delegate-initialization-of-contiguous-memory	initializer requires a body
+SE-0524-add-withtemporaryallocation-using-output-raw-span	cannot find 'updateInPlace' in scope
+SE-0525-safe-loading-api-for-rawspan	PASS
+SE-0551-span-over-a-single-value	cannot find 'PacketHeader' in scope
+SE-0270-add-collection-operations-on-noncontiguous-elements	PASS
+SE-0364-warning-for-retroactive-conformances-of-external-types	cannot find type 'Date' in scope
+SE-0396-conform-never-to-codable	PASS
+SE-0405-string-initializers-with-encoding-validation	initializer requires a body
+SE-0412-strict-concurrency-for-global-variables	main actor-isolated var 'value' can not be mutated from a nonisolated context
+SE-0416-subtyping-for-keypath-literals-as-functions	PASS
+SE-0419-swift-backtrace-api	expected '{' to start getter definition
+SE-0425-128-bit-integer-types	cannot find type 'Key' in scope
+SE-0433-synchronous-mutual-exclusion-lock	cannot find 'Mutex' in scope
+SE-0437-noncopyable-standard-library-primitives	PASS
+SE-0439-allow-trailing-comma-in-comma-separated-lists	PASS
+SE-0442-allow-taskgroup-s-childtaskresult-type-to-be-inferred	cannot find 'Message' in scope
+SE-0445-improving-string-index-s-printed-descriptions	PASS
+SE-0457-expose-attosecond-representation-of-duration	unary operator cannot be separated from its operand
+SE-0459-add-collection-conformances-for-enumerated	PASS
+SE-0473-clock-epochs	expected '{' to start getter definition
+SE-0489-improve-encodingerror-and-decodingerror-s-printed-descriptions	PASS
+SE-0498-expose-demangle-function-in-runtime-module	cannot find type 'DemanglingError' in scope
+SE-0514-hashable-conformance-for-dictionary-keys-collectionofone-and-emp	'_finalize' is inaccessible due to 'internal' protection level
+SE-0519-ref-and-mutableref-types-for-safe-first-class-references	expected '{' to start borrow accessor definition
+SE-0527-uniquearray	no such module 'Containers'
+SE-0543-inlinearray-hashable	comment-only
+SE-0382-expression-macros	cannot find 'x' in scope
+SE-0383-deprecate-uiapplicationmain-and-nsapplicationmain	'UIApplicationMain' class must conform to the 'UIApplicationDelegate' protocol
+SE-0394-package-manager-support-for-custom-macros	unary operator cannot be separated from its operand
+SE-0438-metatype-keypaths	PASS
+SE-0476-controlling-the-abi-of-a-function-initializer-property-or-subscr	'sending' cannot be used together with 'borrowing'
+SE-0477-default-value-in-string-interpolations	PASS
+SE-0483-inlinearray-type-sugar	PASS
+SE-0484-allow-additional-arguments-to-dynamicmemberlookup-subscripts	cannot find 'x' in scope
+SE-0491-module-selectors-for-name-disambiguation	cannot find 'mission' in scope
+SE-0496-inline-always-attribute	expected ',' separator
+SE-0502-exclude-private-initialized-properties-from-memberwise-initializ	PASS
+SE-0508-array-expression-trailing-closures	unknown attribute 'ArrayBuilder'
+SE-0521-improved-syntax-for-optionals-of-opaque-and-existential-types	cannot find type 'P' in scope
+SE-0522-source-level-control-over-compiler-warnings	cannot find 'oldAPI' in scope
+SE-0537-section-placement-control-for-functions	unary operator cannot be separated from its operand
+SE-0492-section-placement-control	unary operator cannot be separated from its operand
+SE-0413-typed-throws	PASS
