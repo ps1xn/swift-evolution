@@ -1,0 +1,1226 @@
+{
+  "batch": 12,
+  "range": [
+    550,
+    569
+  ],
+  "count": 20,
+  "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+  "proposals": [
+    {
+      "se": 550,
+      "title": "@instrumentation attribute for functions",
+      "status": "**Accepted**",
+      "status_normalized": "accepted",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Andrew Haberlandt",
+          "url": "https://github.com/ndrewh"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Tony Allevato",
+          "url": "https://github.com/allevato"
+        }
+      ],
+      "implementation": "[swiftlang/swift#91137](https://github.com/swiftlang/swift/pull/91137)",
+      "review": "([pitch](https://forums.swift.org/t/pitch-nosanitize-attribute-for-functions/88972)) ([review](https://forums.swift.org/t/se-0550-nosanitize-attribute-for-functions/89593)) ([acceptance](https://forums.swift.org/t/accepted-se-0550-instrumentation-attribute-for-functions-was-nosanitize-attribute-for-functions/90225))",
+      "summary": "This proposal introduces a new attribute `@instrumentation(...)` which can be applied to functions, subscripts, and closures to disable one or more kinds of compiler-inserted instrumentation (such as sanitizers). It also introduces a `moduleInstrumentation(<kind>)` compilation condition, which evaluates to true if the specific instrumentation is enabled for the module being compiled.",
+      "motivation": "Sanitizers such as ASan and TSan rely on instrumentation to check the correctness of every memory access (e.g. by using shadow memory regions that encode whether a location is valid to access). In embedded environments, sanitizers may fail to correctly track the state of certain memory locations (e.g. MMIO, commpage), causing false positives. Sanitizer instrumentation also imposes runtime overhead that may be unacceptable on hot code paths, so users may wish to selectively\ndisable instrumentation.",
+      "proposed_solution": "Allow individual functions to be opted out of compiler-inserted instrumentation with an attribute. Each kind of instrumentation is opted out independently.",
+      "filename": "0550-nosanitize-attribute.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0550-nosanitize-attribute.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 10,
+              "end": 13
+            },
+            "Motivation": {
+              "start": 14,
+              "end": 18
+            },
+            "Proposed solution": {
+              "start": 19,
+              "end": 22
+            },
+            "Detailed design": {
+              "start": 23,
+              "end": 60
+            },
+            "Source compatibility": {
+              "start": 111,
+              "end": 114
+            },
+            "ABI compatibility": {
+              "start": 115,
+              "end": 120
+            },
+            "Alternatives considered": {
+              "start": 135,
+              "end": 136
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 551,
+      "title": "`Span` over a single value",
+      "status": "**Implemented (Swift 6.5)**",
+      "status_normalized": "implemented",
+      "implemented_versions": [
+        "6.5"
+      ],
+      "authors": [],
+      "review_managers": [
+        {
+          "name": "Doug Gregor",
+          "url": "https://github.com/DougGregor"
+        }
+      ],
+      "implementation": "[swiftlang/swift#88152](https://github.com/swiftlang/swift/pull/88152)",
+      "review": "([pitch](https://forums.swift.org/t/89189))([review](https://forums.swift.org/t/se-0551/89715))([acceptance](https://forums.swift.org/t/accepted-se-0551-span-over-a-single-value/89939))",
+      "summary": "Add initializers to form a single-element `Span` over any value, and to form a single-element `MutableSpan` over any mutable value.",
+      "motivation": "Occasionally, programmers need adaptors between single values and `Span`-taking API. Currently it is possible to use the `span` property of `CollectionOfOne` in order to pass a single value to a `Span` parameter, but it requires a copy that `Span` doesn't need, or that non-copyable values cannot support. We can provide initializers for `Span`, `RawSpan`, `MutableSpan` and `MutableRawSpan` that borrow single values in place.\n\nThese initializers will also act as safe versions of `withUnsafePointer(to:)`, `withUnsafeMutablePointer(to:)`, `withUnsafeBytes(of:)` and `withUnsafeMutableBytes(of:)`.",
+      "proposed_solution": "`Span` and `MutableSpan` gain new initializers that form a span of count 1\nover a single value:\n\n```swift\nlet header = PacketHeader(...)\nlet c = checksum(Span(ofOne: header).bytes) // borrows `header` in place\n\nvar timestamp = UInt64.zero\nvar span = MutableSpan(ofOne: &timestamp)\nparser.read(into: span.mutableBytes)        // writes into `timestamp`\n```\n\nSimilarly, `RawSpan` and `MutableRawSpan` gain initializers that form spans over the bytes of a single value:\n\n```swift\nlet header = PacketHeader(...)\nlet c = checksum(RawSpan(bytesOf: header))\n\nvar timestamp = UInt64.zero\nvar bytes = MutableRawSpan(bytesOf: &timestamp)\nparser.read(into: bytes)\n```",
+      "filename": "0551-span-of-one.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0551-span-of-one.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 10,
+              "end": 13
+            },
+            "Motivation": {
+              "start": 14,
+              "end": 19
+            },
+            "Proposed solution": {
+              "start": 20,
+              "end": 44
+            },
+            "Detailed design": {
+              "start": 45,
+              "end": 46
+            },
+            "Source compatibility": {
+              "start": 115,
+              "end": 118
+            },
+            "ABI compatibility": {
+              "start": 119,
+              "end": 124
+            },
+            "Alternatives considered": {
+              "start": 129,
+              "end": 130
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 552,
+      "title": "Rounding of `Float.pi`",
+      "status": "**Implemented (Swift 6.5)**",
+      "status_normalized": "implemented",
+      "implemented_versions": [
+        "6.5"
+      ],
+      "authors": [
+        {
+          "name": "Stephen Canon",
+          "url": "https://github.com/stephentyrone"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Doug Gregor",
+          "url": "https://github.com/DougGregor"
+        }
+      ],
+      "implementation": "[swiftlang/swift#92206](https://github.com/swiftlang/swift/pull/92206)",
+      "review": "[(pitch)](https://forums.swift.org/t/pitch-round-to-nearest/89497)([review](https://forums.swift.org/t/se-0552-rounding-of-float-pi/89716))([acceptance](https://forums.swift.org/t/accepted-se-0552-rounding-of-float-pi/89936))",
+      "summary": "Change the definition of the property `pi` on `FloatingPoint`, so that it is\nno longer required to be rounded toward zero. Update `Float.pi` to match the\nnew definition.",
+      "motivation": "About 130 years ago, the Indiana state legislature briefly entertained a bill\n(bill 246 of the 1897 sitting of the Indiana General Assembly) that would have\nincidentally legislated the value of π. I figure it's time to try again.\n\nWhen we designed the [`FloatingPoint` protocols][se-0067] for Swift, IEEE 754\nprovided no guidance as to how π should be rounded. There are two plausibly\ndefensible choices: the closest representable value, or the closest \nrepresentable value that is strictly less than π (rounding toward zero).\nWe opted for the second choice.\n\nHowever, the IEEE 754 working group now has consensus that implementations\nshould return the best approximation they can, rather than force rounding to\na less accurate value to try to preserve some invariant. Accordingly we will\nadjust the definition of `FloatingPoint.pi` to match this guidance.",
+      "proposed_solution": null,
+      "filename": "0552-float-pi-rounding.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0552-float-pi-rounding.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 10,
+              "end": 14
+            },
+            "Motivation": {
+              "start": 15,
+              "end": 30
+            },
+            "Detailed design": {
+              "start": 31,
+              "end": 40
+            },
+            "Source compatibility": {
+              "start": 41,
+              "end": 44
+            },
+            "ABI compatibility": {
+              "start": 45,
+              "end": 52
+            },
+            "Alternatives considered": {
+              "start": 57,
+              "end": 60
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 553,
+      "title": "Task Identity",
+      "status": "**Accepted**",
+      "status_normalized": "accepted",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Joakim Hassila",
+          "url": "https://github.com/hassila"
+        },
+        {
+          "name": "Konrad 'ktoso' Malawski",
+          "url": "https://github.com/ktoso"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Joe Groff",
+          "url": "https://github.com/jckarter"
+        }
+      ],
+      "implementation": "[swiftlang/swift#89237](https://github.com/swiftlang/swift/pull/89237)",
+      "review": "([pitch](https://forums.swift.org/t/pitch-cheap-task-identity-for-high-performance-instrumentation/86666)) ([review](https://forums.swift.org/t/se-0553-task-identity/89728)) ([acceptance](https://forums.swift.org/t/accepted-se-0553-task-identity/89958))",
+      "summary": "Adds a cheap, stable, process-unique identifier for the currently executing `Task`. `Task.currentID`, with instance accessors on `Task` and `UnsafeCurrentTask`, returns an opaque `Task.ID` at a cost comparable to a thread-local read — enabling always-on instrumentation like tracing and structured logging on the hot path. The identifier is intended for attributing observations and per-task state to a task, not for steering control flow; see [Intended use and pitfalls](#intended-use-and-pitfalls).",
+      "motivation": "Swift Concurrency exposes a number of useful ways to look at the current task: `withUnsafeCurrentTask { … }`, `Task.currentPriority`, `Task.name`, and so on. For most application code these APIs are perfectly fine.\n\nThey are, however, not designed for the always-on instrumentation path. Consider a tracing or structured logging library that wants to tag every emitted event with the identifier of the task it was produced on, so that consumers can later reconstruct per-task timelines, attribute latency, and follow logical flows across suspension points. To be acceptable, such attribution has to be effectively free — on the order of a few nanoseconds — because it runs inside the user's hot path on every event.\n\nThe closest thing available today is `withUnsafeCurrentTask`, combined with either `unsafeBitCast` to extract a numeric identity or `hashValue` to obtain a hashable one. Measured on Apple Silicon (M-series) with an opt-build of the standard library, the underlying runtime entry point takes a couple of nanoseconds; going through `withUnsafeCurrentTask` and one of the standard conversions costs roughly 15x more. Full benchmark setup and per-approach numbers are in the [pitch thread](https://forums.swift.org/t/pitch-cheap-task-identity-for-high-performance-instrumentation/86666).\n\nThe closure-shaped APIs are not expensive because the runtime call is slow — it is not. The cost comes from the generic `withUnsafeCurrentTask` entry point: existential boxing of the closure, dynamic stack allocation, witness-table indirection and type-metadata lookup all add up before user code runs.\n\nFor context, a bespoke span library that bypasses the generic closure path can complete a full span begin/end pair in around 25 ns on the same hardware — small enough to leave instrumentation enabled in production. Cheap task identity is one of the building blocks that makes that possible. The runtime already maintains exactly the identifier we need; exposing it as a stable API would let instrumentation libraries reach this performance level without leaning on internal runtime entry points.\n\nThe use cases that benefit from this are broader than tracing alone:\n\n- **Real-time and latency-sensitive systems** — trading infrastructure, audio pipelines, game engines — where production instrumentation has to be on by default and effectively invisible in profiles.\n- **Profilers and developer tools** that want to attribute samples or events to tasks without imposing a measurable cost on the program being observed.\n- **Lock-free data structures** that want to key per-task state, where pointer identity is unsafe because the runtime may reuse the heap address of a freed task.\n- **Custom executors** that need to maintain a side-table indexed by task identity, for example to implement per-task accounting.\n- **Structured logging** where each emitted line carries the originating task identifier as metadata, so that later log analysis can reconstruct per-task flows even when many tasks share an underlying thread.\n\nIn all these cases, the requirement is the same: a stable, equatable, hashable identifier for the current task, obtainable in the single-digit-nanosecond range.",
+      "proposed_solution": "We propose to expose the Swift runtime's existing process-unique task identifier as a public API on `Task`.\n\n```swift\n// Constrained to Task<Never, Never> so callers can write `Task.currentID`\n// without specifying generic arguments — matches the shape of Task.sleep.\nextension Task where Success == Never, Failure == Never {\n  /// The identifier of the currently executing task, or `nil` if no Swift\n  /// `Task` is currently running on this thread.\n  public static var currentID: Task.ID? { get }\n}\n```\n\nA new opaque value type is introduced as the result type. It is declared at top level and surfaced through a typealias on `Task` so that `Task.ID` is one canonical type rather than a family parameterised over `Task`'s generic arguments:\n\n```swift\n@frozen\npublic struct TaskID: Sendable, Hashable {\n  public var rawValue: UInt64 { get }\n}\n\nextension Task {\n  public typealias ID = TaskID\n}\n```\n\n`rawValue` is the documented escape hatch for serialisation — binary wire formats, shared-memory regions, and bridges to non-Swift consumers — where an explicit 64-bit integer representation is required. The type intentionally has no public initialiser; see *Alternatives considered* for the rationale.\n\nThe same identifier can also be read off a held `Task` reference and off `UnsafeCurrentTask`:\n\n```swift\nextension Task {\n  public var id: Task.ID { get }\n}\n\nextension UnsafeCurrentTask {\n  public var id: Task.ID { get }\n}\n```\n\nThe `Task.ID` / `task.id` spelling deliberately mirrors Swift's `Identifiable` protocol convention, so the names line up with what users already expect from identity-bearing types in the standard library.\n\nIn typical use, hot-path instrumentation looks like this:\n\n```swift\n@inline(__always)\nfunc emit(_ event: Event) {\n  let id = Task.currentID  // a few nanoseconds, no allocations\n  buffer.append(event, taskID: id)\n}\n```",
+      "filename": "0553-task-identity.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0553-task-identity.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 10,
+              "end": 13
+            },
+            "Motivation": {
+              "start": 14,
+              "end": 35
+            },
+            "Proposed solution": {
+              "start": 36,
+              "end": 88
+            },
+            "Detailed design": {
+              "start": 89,
+              "end": 90
+            },
+            "Source compatibility": {
+              "start": 185,
+              "end": 188
+            },
+            "ABI compatibility": {
+              "start": 189,
+              "end": 192
+            },
+            "Alternatives considered": {
+              "start": 207,
+              "end": 208
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 554,
+      "title": "Deployment target conditional compilation",
+      "status": "**Rejected**",
+      "status_normalized": "rejected",
+      "implemented_versions": [],
+      "authors": [],
+      "review_managers": [
+        {
+          "name": "Xiaodi Wu",
+          "url": "https://github.com/xwu"
+        }
+      ],
+      "implementation": "[swiftlang/swift#92598](https://github.com/swiftlang/swift/pull/92598), [swiftlang/swift-syntax#3450](https://github.com/swiftlang/swift-syntax/pull/3450)",
+      "review": "([pitch](https://forums.swift.org/t/pitch-conditional-compilation-for-the-deployment-target/89282)) ([review](https://forums.swift.org/t/se-0554-deployment-target-conditional-compilation/89822)) ([rejection](https://forums.swift.org/t/rejected-se-0554-deployment-target-conditional-compilation/90589))",
+      "summary": "Adds `deploymentTargetAtLeast(...)`, a conditional compilation predicate that\nselects source according to the module's minimum deployment target, using\navailability-style platform-version requirements.",
+      "motivation": "Swift can test whether an API is available at runtime:\n\n```swift\nif #available(macOS 15, iOS 18, *) {\n  useNewImplementation()\n} else {\n  useFallbackImplementation()\n}\n```\n\nThis cannot select between imports, type aliases, conformances, stored\nproperties, or complete declarations. Those choices have to be made while the\nmodule is being compiled.\n\nA module's deployment target is fixed for a particular compilation, but the same source can be compiled for different deployment targets. With Bazel's Apple and Swift rules, an application's minimum deployment version can propagate through its dependency graph. A shared, statically linked library can therefore be compiled separately for two applications with different minimum versions, selecting a different implementation in each build.\n\nSwiftPM's package model instead declares minimum platform versions through the package manifest's `platforms` setting, with defaults for unspecified platforms. A dependency's declared minimum must be compatible with its consumer's minimum; this requirement does not itself mean that the dependency is compiled for the consumer's version. The proposed condition observes the target supplied to the compiler, regardless of how the build system determines it. It does not change either build system's deployment-target policy.\n\nFor example, a library rebuilt for an application's deployment target might use\n`Mutex` when that target guarantees its availability, while retaining an older\nlock representation for earlier targets:\n\n```swift\n#if deploymentTargetAtLeast(macOS 15, iOS 18, *)\nimport Synchronization\ntypealias Lock<State> = Mutex<State>\n#else\nimport os\ntypealias Lock<State> = OSAllocatedUnfairLock<State>\n#endif\n```\n\nA project can approximate this today by defining its own compilation condition:\n\n```swift\n#if USE_SYNCHRONIZATION_MUTEX\n// New implementation\n#else\n// Backwards-compatible implementation\n#endif\n```\n\nThe build system must derive `USE_SYNCHRONIZATION_MUTEX` from the deployment\ntarget and keep the two values in sync. If they diverge, the selected source no\nlonger reflects the binary's minimum OS requirement. The compiler already has\nthis information in the target triple.\n\nThis is distinct from an SDK check: two modules can use the same SDK while\ntargeting different minimum OS versions.\n\nThe choice can also affect a stored property's concrete type. For example, in a macOS-only module:\n\n```swift\nstruct PacketBuffer {\n  #if deploymentTargetAtLeast(macOS 26, *)\n  private var bytes: InlineArray<64, UInt8> = .init(repeating: 0)\n  #else\n  private var bytes = [UInt8](repeating: 0, count: 64)\n  #endif\n\n  subscript(index: Int) -> UInt8 {\n    get { bytes[index] }\n    set { bytes[index] = newValue }\n  }\n}\n```\n\nUsing the same SDK and a compiler that supports the condition and `InlineArray`, a build targeting macOS 14 selects array-backed storage, while a build targeting macOS 26 selects inline storage. The subscript has the same source interface in both builds, but the stored representation differs. Each build chooses one concrete property type before type checking; it does not choose between representations at runtime.",
+      "proposed_solution": "Introduce `deploymentTargetAtLeast(...)` as a condition accepted by `#if`:\n\n```swift\n#if deploymentTargetAtLeast(macOS 15, iOS 18, *)\n// Compiled when the active platform's minimum deployment target meets the\n// corresponding requirement, or when the active platform is not listed.\n#else\n// Compiled when the active platform's minimum deployment target is earlier\n// than the corresponding requirement.\n#endif\n```\n\nThe arguments use the platform-version spelling of availability queries. Only\nthe active platform's requirement is tested. The final `*` means the condition\nevaluates to `true` on all other platforms.\n\nFor the example above:\n\n| Compilation target | Result |\n| --- | --- |\n| macOS 14 | `false` |\n| macOS 15 or later | `true` |\n| iOS 17 | `false` |\n| iOS 18 or later | `true` |\n| Linux | `true`, through `*` |\n\nThe prototype is enabled with\n`-enable-experimental-feature DeploymentTargetCondition`. The flag is not part\nof the proposed source syntax.",
+      "filename": "0554-deployment-target-conditional-compilation.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0554-deployment-target-conditional-compilation.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 10,
+              "end": 15
+            },
+            "Motivation": {
+              "start": 16,
+              "end": 86
+            },
+            "Proposed solution": {
+              "start": 87,
+              "end": 118
+            },
+            "Detailed design": {
+              "start": 119,
+              "end": 120
+            },
+            "Source compatibility": {
+              "start": 232,
+              "end": 240
+            },
+            "ABI compatibility": {
+              "start": 241,
+              "end": 247
+            },
+            "Alternatives considered": {
+              "start": 269,
+              "end": 270
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 555,
+      "title": "`inout` overload of `BorrowingIteratorProtocol.skip(by:)`",
+      "status": "**Accepted with modifications**",
+      "status_normalized": "accepted",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Nate Cook",
+          "url": "https://github.com/natecook1000"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Tony Allevato",
+          "url": "https://github.com/allevato"
+        }
+      ],
+      "implementation": "[swiftlang/swift#92109](https://github.com/swiftlang/swift/pull/92109)",
+      "review": "([pitch](https://forums.swift.org/t/pitch-amend-iterable-proposal-with-additional-skip-by/89521)) ([review](https://forums.swift.org/t/se-0555-inout-overload-of-borrowingiteratorprotocol-skip-by/89977)) ([acceptance](https://forums.swift.org/t/accepted-with-modifications-se-0555-inout-overload-of-borrowingiteratorprotocol-skip-by/90356))",
+      "summary": "Adds a new overload of the `BorrowingIteratorProtocol.skip(by:)` method that takes its argument as an `inout Int`. Unlike the existing method, which reports a count only when it returns normally, the new overload tells the caller how many elements are still to be skipped even when the iterator throws an error.",
+      "motivation": "While iteration of types conforming to the new `Iterable` protocol is typically done using a `for`-`in` construct, manual iteration enables finer control over the chunks of elements to fetch or skip over. The existing [`BorrowingIteratorProtocol.skip(by:)`](https://docs.swift.org/latest/documentation/swift/borrowingiteratorprotocol/skip(by:)/) method advances through an iterator's elements and returns the number of elements that were actually skipped to the caller. However, if the iterator throws an error instead of returning normally, that number of skipped elements is lost.\n\n```swift\nvar iterator = myIterable.makeBorrowingIterator()\n\n// existing version\ndo {\n    let skipCount = try iterator.skip(by: 5)\n    if skipCount == 5 { \n        print(\"skipped 5 elements\")\n    } else {\n        print(\"reached end of iterator\")\n    }\n} catch {\n    // no access to `skipCount`\n}\n```",
+      "proposed_solution": "In cases where the caller _needs_ information about how many elements were skipped, we'd like to add a `skip(by:)` overload that passes the offset parameter as an `inout Int`. The parameter is updated to the number of elements yet to be skipped after calling, whether the method returns normally or throws.\n\n```swift\nvar iterator = myIterable.makeBorrowingIterator()\n\n// new version\nvar toSkip = 5\ndo {\n    try iterator.skip(by: &toSkip)\n    if toSkip == 0 {\n        print(\"skipped 5 elements\")\n    } else {\n        print(\"reached end of iterator\")\n    }\n} catch {\n    print(\"threw an error, still to skip: \\(toSkip)\")\n}\n```\n\nNot every borrowing iterator has behavior that makes this value useful, since `BorrowingIteratorProtocol` makes no requirements for post-throw iterator behavior. However, for iterators that *do* specify their post-throw behavior, this overload is an important building block for future algorithms.\n\nFor example, if `MyConcreteIterator` has been designed such that it is safe to resume work with an iterator immediately after an error has been produced, a `nextElement(afterSkipping:retryCount:)` method could be written like this:\n\n```swift\nextension MyConcreteIterator {\n    func nextElement(afterSkipping n: Int, retryCount: Int = 0) throws -> Span<Element> {\n        var retryCount = retryCount\n        var toSkip = n\n        while toSkip > 0 {\n            do {\n                try skip(by: &toSkip)\n                guard toSkip == 0 else {\n                    return Span()\n                }\n            } catch {\n                if retryCount > 0 {\n                    retryCount -= 1\n                    continue\n                }\n                throw error\n            }\n        }\n        return nextSpan(maxCount: 1)\n    }\n}\n```\n\nEach call to `skip(by:)` decrements `toSkip` by the number of elements actually skipped, allowing attempted continuation of the operation after an error is thrown.",
+      "filename": "0555-iterable-inout-skip.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0555-iterable-inout-skip.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 10,
+              "end": 13
+            },
+            "Motivation": {
+              "start": 14,
+              "end": 33
+            },
+            "Proposed solution": {
+              "start": 34,
+              "end": 84
+            },
+            "Detailed design": {
+              "start": 85,
+              "end": 155
+            },
+            "Source compatibility": {
+              "start": 156,
+              "end": 159
+            },
+            "ABI compatibility": {
+              "start": 160,
+              "end": 163
+            },
+            "Alternatives considered": {
+              "start": 172,
+              "end": 173
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 556,
+      "title": "Cell, ConstCell, and Volatile",
+      "status": "* Status: **Active review (October 9–November 10, 2026)**",
+      "status_normalized": "active_review",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Alejandro Alonso",
+          "url": "https://github.com/azoy"
+        },
+        {
+          "name": "Doug Gregor",
+          "url": "https://github.com/douggregor"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Freddy Kellison-Linn",
+          "url": "https://github.com/Jumhyn"
+        }
+      ],
+      "implementation": "[swiftlang/swift#92786](https://github.com/swiftlang/swift/pull/92786)",
+      "review": "([pitch](https://forums.swift.org/t/pitch-cell-constcell-and-volatile/89582)) ([review](https://forums.swift.org/t/se-0556-cell-constcell-and-volatile/89988))",
+      "summary": "Introduces a family of `Cell` types that provide looser requirements around\nexclusivity, making them suitable for shared memory, synchronization primitives,\nconcurrent data structures, and interoperability with other languages.",
+      "motivation": "The `Span` / `Ref` family of types, including `Span`\n([SE-0447](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0447-span-access-shared-contiguous-storage.md)),\n`MutableSpan` ([SE-0467](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0467-MutableSpan.md)),\n`OutputSpan` ([SE-0485](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0485-outputspan.md)),\nand `Ref` ([SE-0519](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0519-ref-mutableref-types.md)),\nas well as their `Raw.*Span` counterparts, provide memory-safe access to\ncontiguous memory. Span and ref types provide lifetime safety, ensuring that the\nmemory they reference isn't freed while the instance is still accessible, as\nwell as bounds safety for spans because all indexed accesses ensure that the\nindices are within bounds.\n\nHowever, they can only reference memory that is non-aliased by other parts of\nthe process or operating system. This is due to types in Swift not having the\ncapability of interior mutability (besides classes).",
+      "proposed_solution": "We propose introducing three new types to the standard library to make working\non these types of issues easier, or in some cases, possible now.",
+      "filename": "0556-cell.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0556-cell.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 11,
+              "end": 16
+            },
+            "Motivation": {
+              "start": 17,
+              "end": 33
+            },
+            "Proposed solution": {
+              "start": 144,
+              "end": 148
+            },
+            "Detailed design": {
+              "start": 244,
+              "end": 245
+            },
+            "Source compatibility": {
+              "start": 390,
+              "end": 394
+            },
+            "ABI compatibility": {
+              "start": 395,
+              "end": 399
+            },
+            "Alternatives considered": {
+              "start": 433,
+              "end": 434
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 557,
+      "title": "Add `RawSpan` primitive to `Hasher`",
+      "status": "**Accepted**",
+      "status_normalized": "accepted",
+      "implemented_versions": [],
+      "authors": [],
+      "review_managers": [
+        {
+          "name": "Joe Groff",
+          "url": "https://github.com/jckarter"
+        }
+      ],
+      "implementation": "[swiftlang/swift#93187](https://github.com/swiftlang/swift/pull/93187)",
+      "review": "([pitch](https://forums.swift.org/t/pitch-add-rawspan-primitive-to-hasher/89583)) ([review](https://forums.swift.org/t/se-0557-add-rawspan-primitive-to-hasher/90025)) ([acceptance](https://forums.swift.org/t/accepted-se-0557-add-rawspan-primitive-to-hasher/90219))",
+      "summary": "Adds a new primitive API to `Hasher` for mixing the bytes of a `RawSpan` into the hasher's state.",
+      "motivation": "Today, `Hasher` offers two main APIs for mixing data into its state:\n\n1. A generic API that accepts any `Hashable` value, deferring to that value's `hash(into:)` implementation.\n2. A primitive API that accepts an `UnsafeRawBufferPointer` and mixes in the contents of the buffer directly.\n\nSwift now has the `RawSpan` type, a safe alternative to `UnsafeRawBufferPointer`. Developers should be able to use `Hasher`'s primitive API without depending on unsafe APIs.",
+      "proposed_solution": "Add a new primitive API to `Hasher` that accepts a `RawSpan` as its argument. The new API can be used as follows:\n\n```swift\nvar values: InlineArray<_, UInt8> = /* ... */\n\nvar hasher = Hasher()\nhasher.combine(bytes: values.span.bytes)\n```",
+      "filename": "0557-hasher-rawspan-primitive.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0557-hasher-rawspan-primitive.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 10,
+              "end": 13
+            },
+            "Motivation": {
+              "start": 14,
+              "end": 22
+            },
+            "Proposed solution": {
+              "start": 23,
+              "end": 33
+            },
+            "Detailed design": {
+              "start": 34,
+              "end": 42
+            },
+            "Source compatibility": {
+              "start": 43,
+              "end": 46
+            },
+            "ABI compatibility": {
+              "start": 47,
+              "end": 50
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 558,
+      "title": "Bulk update operations for `MutableSpan` and `MutableRawSpan`",
+      "status": "**Accepted**",
+      "status_normalized": "accepted",
+      "implemented_versions": [],
+      "authors": [],
+      "review_managers": [
+        {
+          "name": "Joe Groff",
+          "url": "https://github.com/jckarter"
+        }
+      ],
+      "implementation": "[swiftlang/swift#92466](https://github.com/swiftlang/swift/pull/92466)",
+      "review": "([pitch](https://forums.swift.org/t/89843)) ([review](https://forums.swift.org/t/90048)) ([acceptance](https://forums.swift.org/t/accepted-with-modifications-se-0558-bulk-update-operations-for-mutablespan-and-mutablerawspan/90951))",
+      "summary": "Adds bulk update operations to `MutableSpan` and `MutableRawSpan`, which overwrite a span (or a subrange thereof) with a repeated value, or with the elements of another span or an `Iterable`.",
+      "motivation": "[SE-0467][SE-0467] introduced `MutableSpan` and `MutableRawSpan` as the safe, composable replacements for `UnsafeMutableBufferPointer` and `UnsafeMutableRawBufferPointer`. Bulk operations were deferred[^1] from the original proposal, yet they are necessary for the safe types to supersede their unsafe predecessors.\n\n[^1]: [SE-0467][SE-0467] proposed bulk update functions, but [SE-0485][SE-0485] withdrew them in favor of proposing a better naming scheme at a later time.\n\nWe propose adding bulk update operations that overwrite existing elements of a `MutableSpan`. With the proposed changes, copying elements from a `Span` to a `MutableSpan` becomes a single call that uses bulk memory operations:\n\n```swift\n// was (when using exclusively safe code):\nprecondition(source.count == destination.count)\nfor i in destination.indices {\n  destination[i] = source[i]\n}\n\n// proposed:\ndestination.updateAll(copying: source)\n```",
+      "proposed_solution": "We propose a family of `update` operations on `MutableSpan` and `MutableRawSpan`. They overwrite a range of contiguous elements, deinitializing the overwritten values.\n\nThe family is composed of three base method names:\n\n- `updateAll(...)` overwrites every element of the destination span. The source must contain exactly as many elements as the destination.\n- `updateSubrange(_:...)` overwrites every element in the given range of indices. The source must contain exactly as many elements as the range does.\n- `updateElements(startingAt:...)` overwrites the destination's elements starting at the given index, and reports the index after the last element updated.\n\nThe source argument of each method can have three different labels, depending on the kind of source:\n\n- `repeating:` sets every destination element to the same value.\n- `copying:` copies elements from a source.\n- `moving:` moves elements from an `OutputSpan`, leaving its memory uninitialized.\n\nThe names we propose establish a nomenclature for bulk operations that specifies both what happens with the destination and how the source is to be handled.\n\nThe first part of each of the names proposed here is \"update\", because the functions change values in place in the container. Other related bulk operations include removing elements (`removeAll`, `removeSubrange`) and replacing subranges of elements (`replaceSubrange`)[^2]. These actions, as well as `insert` and `append`, should be proposed as part of a range-replaceable container protocol, and we would like the methods proposed here to have a family resemblance with them.\n\nThe label for the source, either `copying:` or `moving:`, will also apply to all of the above base function names. We expect a type like `UniqueArray` to be usable with both `copying:` and `moving:` overloads, providing control over runtime overhead in ways the `Collection` protocols cannot provide.\n\n[^2]: The related operations `remove`, `replace`, `insert` and `append` are part of `UniqueArray`'s API ([SE-0527][SE-0527]).",
+      "filename": "0558-mutablespan-bulk-updates.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0558-mutablespan-bulk-updates.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 19,
+              "end": 22
+            },
+            "Motivation": {
+              "start": 23,
+              "end": 41
+            },
+            "Proposed solution": {
+              "start": 42,
+              "end": 65
+            },
+            "Detailed design": {
+              "start": 131,
+              "end": 132
+            },
+            "Source compatibility": {
+              "start": 454,
+              "end": 457
+            },
+            "ABI compatibility": {
+              "start": 458,
+              "end": 463
+            },
+            "Alternatives considered": {
+              "start": 494,
+              "end": 495
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 559,
+      "title": "Add `bidiClass` to `Unicode.Scalar.Properties`",
+      "status": "**Active review (October 21...November 4, 2026)**",
+      "status_normalized": "active_review",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Chris Chapman",
+          "url": "https://github.com/cjchapman"
+        },
+        {
+          "name": "Michael Ilseman",
+          "url": "https://github.com/milseman"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Doug Gregor",
+          "url": "https://github.com/DougGregor"
+        }
+      ],
+      "implementation": "[swiftlang/swift#91404](https://github.com/swiftlang/swift/pull/91404)",
+      "review": "([pitch](https://forums.swift.org/t/pitch-add-bidiclass-to-unicode-scalar-properties/89097)) ([review](https://forums.swift.org/t/se-0559-add-bidiclass-to-unicode-scalar-properties/90186))",
+      "summary": "Adds a `bidiClass` property to `Unicode.Scalar.Properties` that returns a scalar's Unicode `Bidi_Class`, along with a new `Unicode.BidiClass` type to represent its values.",
+      "motivation": "`Unicode.Scalar.Properties` exposes many of the scalar properties defined by the Unicode Standard, but not `Bidi_Class`, the classification that drives the Unicode Bidirectional Algorithm ([UAX #9](https://www.unicode.org/reports/tr9/)).\n\nCode that lays out or transforms bidirectional text needs each scalar's `Bidi_Class`. An example task is deciding whether a piece of text must be wrapped in the isolate controls `U+2068 FIRST STRONG ISOLATE` and `U+2069 POP DIRECTIONAL ISOLATE` before being embedded in surrounding text of the opposite direction, so that it does not reorder its neighbors. That decision requires knowing whether the text contains strong-directional or numeric scalars, which is exactly what `Bidi_Class` reports. The closely related `generalCategory` is not a substitute: it does not distinguish a strong left-to-right letter from a strong right-to-left one.\n\nToday this value must come from elsewhere, and the most direct source, the system's ICU library, is the same pain point described in [SE-0211](0211-unicode-scalar-properties.md). Swift's Foundation ran into this when implementing list-item isolate wrapping in `ListFormatStyle`.",
+      "proposed_solution": "We add a `bidiClass` computed property to `Unicode.Scalar.Properties`, and a `Unicode.BidiClass` type for its values. The property parallels the existing `generalCategory`, and the type follows the design of `Unicode.CanonicalCombiningClass`:\n\n```swift\nlet scalar: Unicode.Scalar = \"\\u{05D0}\"  // HEBREW LETTER ALEF\nscalar.properties.bidiClass  // .rightToLeft\n```\n\nEvery scalar has a defined `Bidi_Class`: scalars not explicitly assigned one, including unassigned code points, take a code-point-based default. So `bidiClass` returns a value for every `Unicode.Scalar`.",
+      "filename": "0559-unicode-bidi-class.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0559-unicode-bidi-class.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 10,
+              "end": 13
+            },
+            "Motivation": {
+              "start": 14,
+              "end": 21
+            },
+            "Proposed solution": {
+              "start": 22,
+              "end": 32
+            },
+            "Detailed design": {
+              "start": 33,
+              "end": 241
+            },
+            "Source compatibility": {
+              "start": 242,
+              "end": 245
+            },
+            "ABI compatibility": {
+              "start": 246,
+              "end": 249
+            },
+            "Alternatives considered": {
+              "start": 254,
+              "end": 255
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 560,
+      "title": "Build configuration conditionals for target dependencies",
+      "status": "**Accepted**",
+      "status_normalized": "accepted",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Dmytro Hutsuliak",
+          "url": "https://github.com/dmhts"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Franz Busch",
+          "url": "https://github.com/FranzBusch"
+        }
+      ],
+      "implementation": "[swiftlang/swift-package-manager#10529](https://github.com/swiftlang/swift-package-manager/pull/10529), [swiftlang/swift-build#1427](https://github.com/swiftlang/swift-build/pull/1427)",
+      "review": "([pitch](https://forums.swift.org/t/pitch-swiftpm-build-configuration-conditionals-for-target-dependencies/88981)) ([review](https://forums.swift.org/t/review-build-configuration-conditionals-for-target-dependencies/90315)) ([acceptance](https://forums.swift.org/t/accepted-se-0560-build-configuration-conditionals-for-target-dependencies/90896))",
+      "summary": "This proposal introduces the ability for Swift package authors to conditionalize target dependencies on build configuration. It completes the unimplemented part of [SE-0273](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0273-swiftpm-conditional-target-dependencies.md).",
+      "motivation": "This proposal resolves a use case that the current version of the Package Manager doesn't support very well. Packages may need to link against a library only in certain build configurations. A debug menu, for example, should not be built or linked into release builds, while a crash reporter might only be wanted in release builds.\n\nIn addition, build settings can already be conditionalized on build configuration through `BuildSettingCondition`, so the same manifest supports `.when(configuration:)` for build settings but not for target dependencies.\n\nThis proposal addresses these gaps by allowing package authors to specify which build configurations a target dependency applies to.\n\nThis capability was already accepted as part of SE-0273, which proposed conditionalizing target dependencies on both platform and build configuration. However, configuration conditionals were left unimplemented because SwiftPM still had to generate Xcode projects through `swift package generate-xcodeproj`, and those projects could not express build configuration conditionals for target dependencies at the time. That command has since been removed, so the constraint no longer applies. Under the policy on addressing unimplemented evolution proposals, the unimplemented part of SE-0273 has expired, so it needs to go through evolution again.",
+      "proposed_solution": "This proposal adds `configuration` to `TargetDependencyCondition`:\n```swift\n// swift-tools-version: 6.5\n\nimport PackageDescription\n\nlet package = Package(\n    name: \"MyPackage\",\n    dependencies: [\n        .package(url: \"https://github.com/example/crash-reporter\", from: \"1.0.0\")\n    ],\n    targets: [\n        .target(\n            name: \"MyTarget\",\n            dependencies: [\n                .product(\n                    name: \"CrashReporter\",\n                    package: \"crash-reporter\",\n                    condition: .when(configuration: .release)\n                ),\n                .target(\n                    name: \"DebugMenu\",\n                    condition: .when(configuration: .debug)\n                )\n            ]\n        ),\n        .target(name: \"DebugMenu\")\n    ]\n)\n```\nAs in SE-0273, this has no effect on dependency resolution. It only affects which targets are built and linked for a given build configuration.",
+      "filename": "0560-swiftpm-build-configuration-conditional-target-dependencies.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0560-swiftpm-build-configuration-conditional-target-dependencies.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Motivation": {
+              "start": 16,
+              "end": 25
+            },
+            "Proposed solution": {
+              "start": 26,
+              "end": 59
+            },
+            "Detailed design": {
+              "start": 60,
+              "end": 90
+            },
+            "Alternatives considered": {
+              "start": 99,
+              "end": 101
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 561,
+      "title": "Span-based access to `Optional`'s storage",
+      "status": "**Active review (November 2 - November 13, 2026)**",
+      "status_normalized": "active_review",
+      "implemented_versions": [],
+      "authors": [],
+      "review_managers": [
+        {
+          "name": "Ben Cohen",
+          "url": "https://github.com/airspeedswift"
+        }
+      ],
+      "implementation": "[swiftlang/swift#88153](https://github.com/swiftlang/swift/pull/88153)",
+      "review": "([pitch](https://forums.swift.org/t/89580))([review](https://forums.swift.org/t/se-0561-span-based-access-to-optional-s-storage/90398))",
+      "summary": "Adds `span` and `mutableSpan` computed properties to `Optional`. They provide in-place access to the wrapped value as a one-element `Span` or `MutableSpan`, or as an empty span when there is no wrapped value. Also adds an `edit` function that provides access to the storage through the `OutputSpan` parameter of a closure, allowing a wrapped value to be added, replaced or removed.",
+      "motivation": "We would like to extend `Optional` so that it can vend its storage in place to API that expects to receive a `Span` value, without requiring the programmer to explicitly deal with both cases of the `Optional`.\n\n```swift\nvar array: UniqueArray<Person> = ...\nlet someone: Optional<Person> = ...\n// currently:\nif let someone {\n  array.append(someone)\n}\n\n// with the proposed API:\narray.append(copying: someone.span)\n```\n\nThese proposed additions serve a similar purpose as the single-value `Span` initializers introduced in [SE-0551][SE-0551], and reduce friction when `Optional`-providing code needs to interact with API that take `Span`-typed parameters.",
+      "proposed_solution": "An `Optional<Wrapped>` is, in storage terms, something that holds either zero or one instance of `Wrapped`. We have previously established the `span` and `mutableSpan` properties for containers to vend safe access to the storage they own ([SE-0456][SE-0456], [SE-0467][SE-0467]), and therefore we propose to add those same properties to `Optional`.\n\nThe `span` and `mutableSpan` properties will provide enhanced ergonomics when using noncopyable types, alongside the `ref` and `mutableRef` properties ([SE-0532][SE-0532]). The span properties will serve use cases where existing code is written in terms of contiguous storage, and the empty case doesn't require special handling.\n\nThe `span` property will allow the implementation of `BorrowingIteratorAdapter` ([SE-0516][SE-0516]) to be expressed entirely in terms of public API, rather than by the internal helper it relies on today.\n\n`Span` and `MutableSpan` can view an existing wrapped value, but neither can add or remove one. An operation that inspects the current wrapped value and dynamically decides whether to keep, remove or replace it, is complicated to write for noncopyable values. `UniqueArray` ([SE-0527][SE-0527]) calls that operation `edit`, and it vends an `OutputSpan` over its whole capacity. `edit`'s closure can inspect, add and remove elements during an exclusive access. We propose adding the `edit` function to `Optional`, vending `Optional`'s storage via an `OutputSpan` with a capacity of one.\n\n```swift\n// currently:\nfunc processOld(_ b: inout UniqueArray<UInt8>?) throws -> Processed? {\n  guard let bytes = b.take() else { return nil }\n  do {\n\t\ttry validate(bytes)\n    return Processed(bytes)\n  } catch {\n    b = consume bytes // restore parameter in case of error to avoid data loss\n    throw error\n  }\n}\n\n// with the proposed API:\nfunc processNew(_ b: inout UniqueArray<UInt8>?) throws -> Processed? {\n  try b.edit { outputSpan in\n    if outputSpan.isEmpty { return nil }\n    try validate(outputSpan[0])\n    return Processed(outputSpan.removeLast())\n  }\n}\n```",
+      "filename": "0561-optional-span-access.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0561-optional-span-access.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 17,
+              "end": 20
+            },
+            "Motivation": {
+              "start": 21,
+              "end": 38
+            },
+            "Proposed solution": {
+              "start": 39,
+              "end": 71
+            },
+            "Detailed design": {
+              "start": 72,
+              "end": 140
+            },
+            "Source compatibility": {
+              "start": 141,
+              "end": 146
+            },
+            "ABI compatibility": {
+              "start": 147,
+              "end": 150
+            },
+            "Alternatives considered": {
+              "start": 161,
+              "end": 162
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 562,
+      "title": "Ownership for Subscript Parameters",
+      "status": "**Accepted**",
+      "status_normalized": "accepted",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Doug Gregor",
+          "url": "https://github.com/DougGregor"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Steve Canon",
+          "url": "https://github.com/stephentyrone"
+        }
+      ],
+      "implementation": "[swiftlang/swift#91992](https://github.com/swiftlang/swift/pull/91992)",
+      "review": "([pitch](https://forums.swift.org/t/pitch-ownership-for-subscript-parameters/89461))([review](https://forums.swift.org/t/se-0562-ownership-for-subscript-parameters/90429))([acceptance](https://forums.swift.org/t/accepted-se-0562-ownership-for-subscript-parameters/90957))",
+      "summary": "This proposal introduces support for `inout`, `borrowing`, and `consuming` on parameters of subscripts. It brings the capabilities of subscript parameters in line with functions and initializers.",
+      "motivation": "Unlike with functions and initializers, subscript parameters have never been able to be `inout`:\n\n```swift\nstruct X {\n  subscript(oldValue: inout Int) -> Int { // error: 'inout' may only be used on function or initializer parameters\n    get {\n      // ...\n    }\n    \n    set {\n      oldValue = newValue\n      // set newValue\n    }\n  }\n}\n```\n\nWith the introduction of non-copyable types, the existing limitation grew larger: it's not possible to have a subscript parameter of non-copyable type, because neither `borrowing` nor `consuming` parameters are supported for subscripts.\n\nThe primary motivation for this proposal is consistency: subscript parameters should be able to work the same way as function parameters unless there is a specific reason for them not to. The need for this feature also came up in the context of extending keypaths to support noncopyable root types, but that's an implementation detail rather than a motivation for the language itself.",
+      "proposed_solution": "This proposal lifts this restriction on subscript parameters, bringing them into line with functions and initializers. The code in the \"Motivation\" section will be accepted. Additionally, one can also use a non-copyable type as a parameter, either borrowing it:\n\n```swift\nstruct Y1 {\n  subscript(resourceHandle: borrowing Resource) -> Data {\n    get { ... }\n    set { ... }\n  }\n}\n\nstruct Y2 {\n  subscript(resourceHandle: borrowing Resource) -> Data {\n    borrow { ... }\n    mutate { ... }\n  }\n}\n```\n\nOr consuming it:\n\n```swift\nstruct Z {\n  subscript(resourceHandle: consuming Resource) -> Span<UInt>{\n    borrow { ... }\n    mutate { ... }\n  }\n}\n```",
+      "filename": "0562-subscript-ownership-parameters.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0562-subscript-ownership-parameters.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 11,
+              "end": 14
+            },
+            "Motivation": {
+              "start": 15,
+              "end": 37
+            },
+            "Proposed solution": {
+              "start": 38,
+              "end": 68
+            },
+            "Detailed design": {
+              "start": 69,
+              "end": 113
+            },
+            "Source compatibility": {
+              "start": 176,
+              "end": 179
+            },
+            "ABI compatibility": {
+              "start": 180,
+              "end": 183
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 563,
+      "title": "Improve Interaction Between `@main` and Top-Level Code",
+      "status": "**Active Review (November 3 - November 17, 2026)**",
+      "status_normalized": "active_review",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Owen Voorhees",
+          "url": "https://github.com/owenv"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Holly Borla",
+          "url": "https://github.com/hborla"
+        }
+      ],
+      "implementation": "[PR-91761](https://github.com/swiftlang/swift/pull/91761)",
+      "review": "([pitch](https://forums.swift.org/t/pitch-improve-interaction-between-main-and-top-level-code/89259)) ([review](https://forums.swift.org/t/se-0563-improve-interaction-between-main-and-top-level-code/90434))",
+      "summary": "The current rules which determine if a source file is parsed as top-level code are hard to understand and often cause confusing errors to be reported when adopting `@main`. This proposal describes a source compatible change which disables top-level code parsing in sources where it's very likely the user did not intend to use this mode.",
+      "motivation": "Top-level code refers to statements which appear at the top level of a source file, outside of any declaration. It's most often used in scripts and demo code. For example, it's what makes the following a valid Swift program:\n\n```swift\n// foo.swift\n// ---------\nfunc computeNum() -> Int {\n    42\n}\n\n// Below is top-level code\nlet num = computeNum()\nprint(num)\n```\n\nThere are a number of differences in how top-level code is parsed compared to the parsing of \"normal\" Swift code, including:\n- Statements and expressions may appear at the top level and are used to synthesize a program entrypoint\n- Top-level variable declarations are treated as local variables, except for those with certain attributes like `@section`\n- A top-level reference to a macro is treated as an expression macro expansion rather than a freestanding declaration macro expansion\n\nThe conditions which cause a file to be parsed in top-level code mode are complex:\n- If the module is compiled with `-parse-as-library` or `-emit-library`, none of its sources are compiled in top-level code mode\n- Otherwise, if the module contains only one source file, it is compiled in top-level code mode\n- Otherwise, if the module contains a file named \"main.swift\", that file is compiled in top-level code mode\n- Otherwise, none of the module's sources are compiled in top-level code mode\n\n![A diagram of the decision tree described above](0563-top-level-code-mode.png)\n\nNotably, when a module contains a file which is parsed in top-level code mode, the top-level code in that file is used to synthesize a program entrypoint. Therefore, that module can't also use `@main` to declare an entrypoint, even if the module doesn't actually contain a top-level statement or expression. The resulting behavior can be very unintuitive. Consider the following single file program:\n\n```swift\n// foo.swift\n// ---------\n@main\nstruct EntryPoint {\n    static func main() {\n        print(\"hello, world!\")\n    }\n}\n```\n\nIf compiled with `swiftc foo.swift -o foo`, the following error is reported:\n\n```\nfoo.swift:1:1: error: 'main' attribute cannot be used in a module that contains top-level code\n1 | @main\n  | |- error: 'main' attribute cannot be used in a module that contains top-level code\n  | |- note: top-level code defined in this source file\n  | `- note: pass '-parse-as-library' to compiler invocation if this is intentional\n2 | struct EntryPoint {\n3 |     static func main() {\n```\n\nWhile `swiftc foo.swift -o foo -parse-as-library` allows this example to compile as expected, the error is very hard to understand because the source file doesn't appear to actually contain any top-level code. The inference was solely based on the fact that the module contains a single source file.\n\nThe following program demonstrates a similar issue:\n\n```swift\n// main.swift\n// ----------\n@main\nstruct EntryPoint {\n    static func main() {\n        myHelper()\n    }\n}\n// bar.swift\n// ---------\nfunc myHelper() {\n    // ...\n}\n```\n\nAgain, `swiftc main.swift bar.swift -o foo` reports an error and necessitates passing the poorly-named `-parse-as-library`:\n\n```\nmain.swift:1:1: error: 'main' attribute cannot be used in a module that contains top-level code\n1 | @main\n  | |- error: 'main' attribute cannot be used in a module that contains top-level code\n  | |- note: top-level code defined in this source file\n  | `- note: pass '-parse-as-library' to compiler invocation if this is intentional\n2 | struct EntryPoint {\n3 |     static func main() {\n```\n\nThis type of failure tends to impact beginners the most, as they often name a source file `main.swift` based on experience using other languages, only to run into this sharp edge when trying to use a library like `ArgumentParser` which relies on an `@main`-style entrypoint.\n\nHigher-level build tools like SwiftPM and xcodebuild have added their own heuristics to sometimes pass `-parse-as-library` on the user's behalf in order to paper over these issues. In practice, this has led to even more inconsistent and confusing behavior across the ecosystem. Ideally, the compiler should always infer what the user most likely intended, and build systems shouldn't need to know anything about how top-level code works.",
+      "proposed_solution": "Source files which contain an `@main`-annotated type but which currently meet the criteria to be parsed in top-level code mode should instead be parsed normally.",
+      "filename": "0563-improve-interaction-between-at-main-and-top-level-code.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0563-improve-interaction-between-at-main-and-top-level-code.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Motivation": {
+              "start": 14,
+              "end": 103
+            },
+            "Proposed solution": {
+              "start": 104,
+              "end": 107
+            },
+            "Detailed design": {
+              "start": 108,
+              "end": 109
+            },
+            "Source compatibility": {
+              "start": 130,
+              "end": 133
+            },
+            "ABI compatibility": {
+              "start": 134,
+              "end": 137
+            },
+            "Alternatives considered": {
+              "start": 138,
+              "end": 139
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 564,
+      "title": "Split continuations",
+      "status": "**Accepted**",
+      "status_normalized": "accepted",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Franz Busch",
+          "url": "https://github.com/FranzBusch"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Joe Groff",
+          "url": "https://github.com/jckarter"
+        }
+      ],
+      "implementation": "[swiftlang/swift#91981](https://github.com/swiftlang/swift/pull/91981)",
+      "review": "([pitch](https://forums.swift.org/t/pitch-split-continuation/90096)) ([review](https://forums.swift.org/t/se-0564-split-continuations/90467)) ([acceptance](https://forums.swift.org/t/accepted-se-0564-split-continuations/90846))",
+      "summary": "Introduces a new form of `withContinuation` whose body is `async` and receives\nboth halves of a continuation: the existing `Continuation` that is used to\nresume and a new `ContinuationWaiter` that is used to wait. Waiting on the\nwaiter can install cancellation and priority escalation handlers that are only\nactive while the task is suspended on the continuation.\n\nAdditionally, this proposal adds new `resumeSynchronously` methods to\n`Continuation`, `UnsafeContinuation` and `CheckedContinuation` that allow an\nexecutor to offer its current execution context to the resumed task. If the task\nresumes on the same executor, it runs inline instead of being enqueued.\n\nLastly, this proposal updates the behavior of `withTaskPriorityEscalationHandler` (introduced in [SE-0462]),\nto provide a consistent handler triggering behavior for priority escalation.\nPriority escalation handlers will now always be called once with the task's current priority when they are installed.\nThis closes a race where an escalation that happens before the handler is installed is never reported.",
+      "motivation": "[SE-0528] introduced `Continuation`, a noncopyable continuation that enforces\nthat it is resumed exactly once. Its `withContinuation` method follows the shape\nof the continuation APIs from [SE-0300]. The body is synchronous and receives\nthe continuation. Once the body returns the task suspends until the continuation\nis resumed. Creating the continuation and awaiting it are coupled together in\none call.",
+      "proposed_solution": "",
+      "filename": "0564-split-continuations.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0564-split-continuations.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 16,
+              "end": 33
+            },
+            "Motivation": {
+              "start": 34,
+              "end": 42
+            },
+            "Proposed solution": {
+              "start": 122,
+              "end": 123
+            },
+            "Detailed design": {
+              "start": 175,
+              "end": 176
+            },
+            "Source compatibility": {
+              "start": 529,
+              "end": 538
+            },
+            "ABI compatibility": {
+              "start": 539,
+              "end": 550
+            },
+            "Alternatives considered": {
+              "start": 562,
+              "end": 563
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 565,
+      "title": "SE-0565: Allow Deprecating Package Products",
+      "status": "**Active review (November 11...November 25, 2026)**",
+      "status_normalized": "active_review",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Sam Khouri",
+          "url": "https://github.com/bkhouri"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Tim Condon",
+          "url": "https://github.com/0xTim"
+        }
+      ],
+      "implementation": "[swiftlang/swift-package-manager#10437](https://github.com/swiftlang/swift-package-manager/pull/10437) [swiftlang/swift-package-manager#10438](https://github.com/swiftlang/swift-package-manager/pull/10438)",
+      "review": "([pitch](https://forums.swift.org/t/pitch-deprecating-package-products-in-the-package-manifest/88468)) ([review](https://forums.swift.org/t/se-0565-allow-deprecating-package-products/90664))",
+      "summary": "Package authors currently have no first-class way to signal that a product vended from a Swift package is on a path to removal. Swift Package Manager (SwiftPM) supports rich deprecation semantics for Swift source APIs through `@available(*, deprecated, ...)`, but a `Package.swift` manifest cannot express that same intent for a `.library`, `.executable`, or `.plugin` product.\n\nThis proposal introduces a way to mark products as deprecated directly in the `Package.swift` manifest. Package authors describe the deprecation with a single factory, `.unsupported(message:replacement:)`, where the optional `replacement:` locator points at another product (in the same package or in a different package) that consumers should adopt instead. When a consumer package depends on an unsupported product, SwiftPM emits a warning at build time that surfaces the deprecation message and any replacement information declared by the producing package. A companion `swift package report` command lists every unsupported product in a package graph on demand, with an exit status that lets CI treat findings as failures.",
+      "motivation": "Deprecation is a common part of the software lifecycle: package authors need to  evolve their APIs, rename products, split libraries into smaller pieces, or retire executables that have been superseded. Today, the manifest offers no mechanism to communicate any of that to package consumers.\n\nThe current workarounds are all lossy:\n\n- Source-level `@available(*, deprecated, ...)` annotations apply to Swift declarations, not to products. If a package vends a library product whose entire purpose is superseded, source-level deprecations must be sprinkled across every public symbol in the module, which is noisy and easy to miss. They also don't apply to executable or plugin products at all.\n- README notes, CHANGELOG entries, or GitHub release notes rely on consumers reading external documentation. They provide no build-time signal, so downstream packages continue using the product silently until a future major version removes it.\n- Renaming or deleting the product outright is a hard break. It forces every consumer to react immediately, even when the producer intends to provide a grace period.\n- Emitting warnings via a custom build tool plugin is possible only for packages that already ship a plugin and does not integrate with SwiftPM's diagnostic pipeline.\n\nPackage authors need a lightweight, declarative way to communicate that a product should no longer be used and, when applicable, to point consumers at a replacement. SwiftPM is already the natural place for this signal because it is what resolves and links the product, and it is where the consumer's `Package.swift` declares the dependency.",
+      "proposed_solution": "Add a `deprecated:` parameter to the `.library(...)`, `.executable(...)`, and `.plugin(...)` factory methods on `Product`. The parameter accepts a `Product.Deprecation` value describing the deprecation. `Product.Deprecation` is constructed through a single factory, `.unsupported(message:replacement:)`, where the optional `replacement:` parameter points at the product a consumer should adopt instead. A replacement is described by a single `.renamed(_:package:)` factory — pass the replacement product's name, and optionally the identity of a different package that vends it.\n\n```swift\n// swift-tools-version: 6.5\nimport PackageDescription\n\nlet package = Package(\n    name: \"Paper\",\n    products: [\n        .library(name: \"Paper\", targets: [\"Paper\"]),\n\n        // Replaced by another product in the same package.\n        .library(\n            name: \"PaperLegacy\",\n            targets: [\"PaperLegacy\"],\n            deprecated: .unsupported(\n                message: \"PaperLegacy is superseded by Paper.\",\n                replacement: .renamed(\"Paper\")\n            )\n        ),\n\n        // Retired with no replacement.\n        .library(\n            name: \"PaperExperimental\",\n            targets: [\"PaperExperimental\"],\n            deprecated: .unsupported(\n                message: \"PaperExperimental is going away with no replacement.\"\n            )\n        ),\n\n        // Superseded by a product in another package.\n        .executable(\n            name: \"paper-tool-old\",\n            targets: [\"paper-tool-old\"],\n            deprecated: .unsupported(\n                message: \"Migrate to the standalone paper-tools package.\",\n                replacement: .renamed(\"paper-tool\", package: \"paper-tools\")\n            )\n        ),\n    ],\n    targets: [\n        .target(name: \"Paper\"),\n        .target(name: \"PaperLegacy\", dependencies: [\"Paper\"]),\n        .target(name: \"PaperExperimental\"),\n        .executableTarget(name: \"paper-tool-old\"),\n    ]\n)\n```\n\nWhen any consumer package (or another product within the same package) depends on an unsupported product, SwiftPM emits a warning that includes the product name, the producing package's identity, the author-supplied message, and any replacement information declared by the producer. In addition, this proposal introduces a `swift package report` subcommand that lists every unsupported product reachable from the current package graph so authors and consumers can survey their migration surface without having to trigger a full build.\n\nExisting manifests are unaffected as the `deprecated:` parameter is optional and defaults to `nil`.",
+      "filename": "0565-swiftpm-allow-deprecating-package-products.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0565-swiftpm-allow-deprecating-package-products.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Motivation": {
+              "start": 18,
+              "end": 30
+            },
+            "Proposed solution": {
+              "start": 31,
+              "end": 85
+            },
+            "Detailed design": {
+              "start": 86,
+              "end": 87
+            },
+            "Alternatives considered": {
+              "start": 545,
+              "end": 546
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 566,
+      "title": "Infer generic arguments of result builder attributes",
+      "status": "**Active review (November 12–26, 2026)**",
+      "status_normalized": "active_review",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Cal Stephens",
+          "url": "https://github.com/calda"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Tony Allevato",
+          "url": "https://github.com/allevato"
+        }
+      ],
+      "implementation": "[#86209](https://github.com/swiftlang/swift/pull/86209)",
+      "review": "([pitch](https://forums.swift.org/t/pitch-infer-generic-arguments-of-result-builder-attributes/85272)) ([review](https://forums.swift.org/t/se-0566-infer-generic-arguments-of-result-builder-attributes/90702))",
+      "summary": "We should enable generic result builders to be used as attributes without needing to explicitly specify generic arguments, instead allowing them to be inferred.",
+      "motivation": "Take this simple generic `ArrayBuilder` type that a project may choose to define:\n\n```swift\n@resultBuilder\nenum ArrayBuilder<Element> {\n    static func buildBlock(_ elements: Element...) -> [Element] {\n        elements\n    }\n\n    // ...\n}\n```\n\nAt call sites, the result builder must be fully spelled out as `@ArrayBuilder<Element>`, explicitly specifying the generic argument for `Element`:\n\n```swift\n/// An invocation for the swift-format command line tool\nstruct SwiftFormatInvocation {\n    @ArrayBuilder<String> let arguments: [String]\n}\n```\n\n```swift\n@ArrayBuilder<String>\nvar arguments: [String] {\n    \"format\"\n    \"--in-place\"\n\n    if recursive {\n        \"--recursive\"\n    }\n}\n```\n\n```swift\nextension Array {\n    init(@ArrayBuilder<Element> _ build: () -> Self) {\n        self = build()\n    }\n}\n```\n\nIn all of these cases, specifying the generic arguments of the `ArrayBuilder` adds additional boilerplate without adding much value, because the generic arguments are already obvious from context. This is also inconsistent with most other areas of the language, where generic arguments for types can typically be inferred.",
+      "proposed_solution": "We should improve the ergonomics of generic result builders by allowing generic arguments to be inferred.\n\nThis allows us to omit the generic arguments in all of these examples, simplifying the code:\n\n```swift\nstruct SwiftFormatInvocation {\n    @ArrayBuilder let arguments: [String]\n}\n```\n\n```swift\n@ArrayBuilder\nvar arguments: [String] {\n    \"format\"\n    \"--in-place\"\n\n    if recursive {\n        \"--recursive\"\n    }\n}\n```\n\n```swift\nextension Array {\n    init(@ArrayBuilder _ build: () -> Self) {\n        self = build()\n    }\n}\n```",
+      "filename": "0566-infer-result-builder-generics.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0566-infer-result-builder-generics.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 10,
+              "end": 13
+            },
+            "Motivation": {
+              "start": 14,
+              "end": 59
+            },
+            "Proposed solution": {
+              "start": 60,
+              "end": 91
+            },
+            "Detailed design": {
+              "start": 92,
+              "end": 111
+            },
+            "Source compatibility": {
+              "start": 229,
+              "end": 232
+            },
+            "ABI compatibility": {
+              "start": 233,
+              "end": 236
+            },
+            "Alternatives considered": {
+              "start": 241,
+              "end": 243
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 567,
+      "title": "Relaxed floating-point operators",
+      "status": "**Active Review (November 17...December 1, 2026)**",
+      "status_normalized": "active_review",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Steve Canon",
+          "url": "https://github.com/stephentyrone"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "John McCall",
+          "url": "https://github.com/rjmccall"
+        }
+      ],
+      "implementation": "[swiftlang/swift#92991](https://github.com/swiftlang/swift/pull/92991)",
+      "review": "([pitch](https://forums.swift.org/t/relaxed-floating-point-operators/90050)) ([review](https://forums.swift.org/t/se-0567-relaxed-floating-point-operators/90842))",
+      "summary": "Define operators on floating-point types that permit the compiler to apply \"normal\" algebraic transformations that make it easier for users to explicitly trade-off bitwise reproducibility for improved performance.",
+      "motivation": "Consider the following function:\n```\nfunc foo(a: Float, b: Float, c: Float, d: Float) -> Float {\n  a*b + c + d\n}\n```\nEvaluating the result expression requires three operations: a multiply and two adds, and all three are serially dependent. If we assume that a floating-point add and multiply both take n cycles¹, the latency of the expression as a whole will be 3n cycles.\n\nIf we, the programmer, transform the function as follows:\n```\nfunc foo2(a: Float, b: Float, c: Float, d: Float) -> Float {\n  a*b + (c + d)\n}\n```\nthen it still requires three operations, but they are no longer serially dependent. The multiply and the parenthesized add can be evaluated simultaneously, so the latency of evaluating the expression as a whole is now only 2n cycles--that's a 33% improvement.\n\nIf we happen to be targeting a CPU with a fused multiply-add instruction, we could rewrite the function as:\n```\nfunc foo3(a: Float, b: Float, c: Float, d: Float) -> Float {\n  (c + d).addingProduct(a, b)\n}\n```\nNow its latency is still 2n cycles, but we only require two instructions instead of three, which--depending on the balance of other instructions in the program--may also be a significant improvement.\n\nIsn't an optimizing compiler supposed to make these decisions for us? Especially for generating `foo3`, where we have to make decisions about the targeted architecture that would require us to write multiple codepaths?\n\nThe compiler would be happy to make these transforms, but we have to give it license to do so, because the transformations discussed above will slightly perturb the result; floating-point operations are not generally associative. Not only would introducing these transformations cause the sequence of roundings (and therefore the final result) to be different from what the programmer wrote, it would sometimes result in different roundings on different machines (because forming a fused multiply-add is only advantageous if there is hardware support).\n\nSometimes, getting exactly reproducible results is of chief concern. Certainly it is the easiest default to explain and to debug, and so we do not want to change the behavior of `+` or `*`. But sometimes, the specific rounding and bitwise reproducibility are _not_ concerns, and in those cases, it makes sense to provide users with a means to tell the compiler so, so that it can give them the fastest code it can.\n\n---\n¹ floating-point add and multiply don't necessarily have the same cost, but on mainstream architectures they are at least within a small factor of eachother, so this is close enough to illustrate our goals.",
+      "proposed_solution": "Introduce six new operators on `FloatingPoint`: `&+`, `&-`, `&*`, `&+=`, `&-=`, `&*=` that have _relaxed_ semantics, permitting reassociation and FMA formation.\n\nProgrammers are then able to use these new operators to opt-in to relaxed floating-point arithmetic on a case-by-case basis, without any file-level or module-level flag or state. Copying expressions from one file into another preservers their meaning, so behavior does not subtly change in ways that might be hard to predict.\n\nThe performance benefits of doing this can be quite large, because reassociation in particular tends to unlock vectorization where it would otherwise not be possible. Consider computing a dot product:\n```\nfunc dot(_ a: Span<Float>, _ b: Span<Float>) -> Float {\n  precondition(a.count == b.count)\n  return a.indices.reduce(into: 0) { accum, index in\n    accum += a[index] * b[index]\n  }\n}\n```\nThis generates the following main loop:\n```\nloop:\n    ldp     q1, q2, [x9,  #-0x20]\n    ldp     q3, q4, [x9], #0x40\n    ldp     q5, q6, [x10, #-0x20]\n    ldp     q7,q16, [x10],#0x40\n    fmul.4s v1,      v1,  v5\n    mov     s5,      v1[3]\n    mov     s17,     v1[2]\n    mov     s18,     v1[1]\n    fmul.4s v2,      v2,  v6\n    mov     s6,      v2[3]\n    mov     s19,     v2[2]\n    mov     s20,     v2[1]\n    fmul.4s v3,      v3,  v7\n    mov     s7,      v3[3]\n    mov     s21,     v3[2]\n    mov     s22,     v3[1]\n    fmul.4s v4,      v4,  v16\n    mov     s16,     v4[3]\n    mov     s23,     v4[2]\n    mov     s24,     v4[1]\n    fadd    s0,      s0,  s1\n    fadd    s0,      s0,  s18\n    fadd    s0,      s0,  s17\n    fadd    s0,      s0,  s5\n    fadd    s0,      s0,  s2\n    fadd    s0,      s0,  s20\n    fadd    s0,      s0,  s19\n    fadd    s0,      s0,  s6\n    fadd    s0,      s0,  s3\n    fadd    s0,      s0,  s22\n    fadd    s0,      s0,  s21\n    fadd    s0,      s0,  s7\n    fadd    s0,      s0,  s4\n    fadd    s0,      s0,  s24\n    fadd    s0,      s0,  s23\n    fadd    s0,      s0,  s16\n    subs    x11,     x11, #0x10\n    b.ne    loop\n```\n\nThis is not great. It has a total serial dependency on the accumulator, so it will run at a speed of at most one element per add latency.\n\nIf we make no changes other than adopting the new operators:\n```\nfunc dot(_ a: Span<Float>, _ b: Span<Float>) -> Float {\n  precondition(a.count == b.count)\n  return a.indices.reduce(into: 0) { accum, index in\n    accum &+= a[index] &* b[index]\n  }\n}\n```\nthen we get the following:\n```\n    ldp     q4,  q5,  [x10, #-0x20]\n    ldp     q6,  q7,  [x10],#0x40\n    ldp     q16, q17, [x11, #-0x20]\n    ldp     q18, q19, [x11],#0x40\n    fmla.4s v0,        v4,  v16\n    fmla.4s v1,        v5,  v17\n    fmla.4s v2,        v6,  v18\n    fmla.4s v3,        v7,  v19\n    subs    x12,       x12, #0x10\n    b.ne    loop\n```\nYou don't need to know a lot of assembly to understand that this is better for most use, but I'll call out some highlights: it is completely vectorized, it uses fused multiply-add instead of separate multiply and add operations, and it maintains four separate accumulators to break up the dependency chain. This loop can run at a rate of sixteen elements per add latency.\n\nYou may note that the loop is also quite a bit smaller! This is _sometimes_, but not always, a win for codesize, becuase it saves us from partially-vectorized loops with large scalar sections as we saw above.\n\nSomewhat counterintuitively, the relaxed dot product is actually _more accurate_ on average (in that for most real-world input distributions, the average rounding error of the result computed this way will be smaller than than the average rounding error of the result computed with strict FP operations). The precise analysis of why this happens is a little bit subtle, but a handwavy sketch is easy to state: because reassociation licenses the compiler to use multiple accumulators instead of a single accumulator, the maximum magnitude of the value in each accumulator tends to stay smaller. Because rounding errors in an addition are proportional to the magnitude of the arguments, this means that most of the rounding errors are smaller, and so the total error is smaller.\n\nSo it's faster, smaller code size, and produces a more accurate result! Why don't we just make the normal `*` and `+` operator behave this way? Because it will generate different results on different targets, resulting in hard to diagnose bugs in some cases. For instance, if I compile the above loop for apple-macos26-x86_64, I get:\n```\nloop:\n    movups   (%rdi,%rcx,4), %xmm2\n    movups 16(%rdi,%rcx,4), %xmm3\n    movups   (%rdx,%rcx,4), %xmm4\n    mulps     %xmm2,        %xmm4\n    addps     %xmm4,        %xmm1\n    movups 16(%rdx,%rcx,4), %xmm2\n    mulps     %xmm3,        %xmm2\n    addps     %xmm2,        %xmm0\n    addq      $8,           %rcx\n    cmpq      %rcx,         %rax\n    jne       loop\n```\nThis is _similar_ but not the same as what we got for arm64. It uses two SIMD4 accumulators instead of four, processing eight elements per iteration, and uses separate multiply and add instructions instead of FMA. Still more accurate (on average) than the strict algorithm, but a totally different sequence of roundings than the relaxed algorithm produced on arm64.\n\nIf I enable FMA instructions for x86 (`-target apple-macos26-x86_64 -Xcc -mfma`), we get code that does four SIMD8 accumulators (32 elements per cycle), giving still another sequence of roundings. So even within an architecture, the precise rounding behavior will vary depending on options (and sometimes depending on compiler versions).\n\nFor these reasons, we definitely would not want these operators to be the default. Nonetheless, they are extremely useful, and it would be a shame not to have them at all.",
+      "filename": "0567-relaxed-floating-point-operators.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0567-relaxed-floating-point-operators.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 10,
+              "end": 12
+            },
+            "Motivation": {
+              "start": 13,
+              "end": 46
+            },
+            "Proposed solution": {
+              "start": 47,
+              "end": 155
+            },
+            "Detailed design": {
+              "start": 156,
+              "end": 161
+            },
+            "Source compatibility": {
+              "start": 162,
+              "end": 165
+            },
+            "ABI compatibility": {
+              "start": 166,
+              "end": 170
+            },
+            "Alternatives considered": {
+              "start": 181,
+              "end": 188
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 568,
+      "title": "Task cancellation scopes",
+      "status": "**Active Review (November 19...December 2, 2026)**",
+      "status_normalized": "active_review",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Konrad Malawski",
+          "url": "https://github.com/ktoso"
+        },
+        {
+          "name": "Franz Busch",
+          "url": "https://github.com/FranzBusch"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Freddy Kellison-Linn",
+          "url": "https://github.com/Jumhyn"
+        }
+      ],
+      "implementation": "Available as SPI on `main` ([swiftlang/swift#91516](https://github.com/swiftlang/swift/pull/91516))",
+      "review": "([pitch](https://forums.swift.org/t/pitch-task-cancellation-scopes/89971)) ([review](https://forums.swift.org/t/se-0568-task-cancellation-scopes/90920))",
+      "summary": "Introduces `withTaskCancellationScope` and `TaskCancellationScope`. A scope\nmakes a part of a task cancellable on its own without cancelling the entire task.\nThis allows libraries to cancel an operation without creating child tasks only\nfor the purpose of getting a separate cancellation boundary.",
+      "motivation": "[SE-0304] introduced task cancellation. Cancellation is a property of a whole\ntask. Once a task is cancelled it stays cancelled, and the cancellation\npropagates to all of its children. Today, the only safe way to cancel just a\npart of the work that a task is doing is to run that part in a new child task\nand cancel the child task.\n\nThis is a very common pattern in server-side and networking code. Often we want\nto run an operation and cancel it once some external event happens, e.g. the\npeer closed the connection, a graceful shutdown was triggered, or a deadline\nexpired. The external event is not a cancellation of the current task, so the\ncode has to create a task group, run the operation in one child task, wait for\nthe event in another child task and then cancel the group. This pattern has a\nfew problems:\n\n1. It allocates at least one or two child tasks for every operation. In a server\n   this is often done per connection or even per request.\n2. The operation must be `sending` and `@escaping` since it runs in a child\n   task. Furthermore, the result of the operation must be `sending`.\n3. The operation runs in a different task and loses the isolation of the\n   caller's task.\n4. The code to correctly race the operation against the event and cancel the\n   other side is verbose and easy to get wrong.\n\nLet's look at two concrete examples from the server ecosystem.",
+      "proposed_solution": "A new `withTaskCancellationScope` method runs an operation inside a scope and\npasses a `TaskCancellationScope` to the operation. Cancelling the scope has the\nsame effect as cancelling a task, but only for the code that runs inside the\nscope.\n\n```swift\nawait withTaskCancellationScope { scope in\n    print(Task.isCancelled) // false\n\n    scope.cancel()\n\n    print(Task.isCancelled) // true\n    try? await Task.sleep(for: .seconds(1)) // returns immediately\n}\n\nprint(Task.isCancelled) // false, the task itself was never cancelled\n```\n\nThe `TaskCancellationScope` is `~Escapable` and `Sendable`. It can only be used\nwhile the operation is running; however, it can be captured by non-escaping\nclosures such as structured event handlers. This allows to cancel the scope from\na handler that runs concurrently to the operation.\n\nWith this, the HTTP server can cancel the request handler directly from the\ncallback passed to `withClientCloseHandler`. This significantly simplifies the\ncode by composing both scoped methods.\n\n```swift\nfunc handle(request: HTTPRequest, reader: RequestReader, writer: ResponseWriter) async throws {\n    try await withTaskCancellationScope { scope in\n        try await withClientCloseHandler {\n            try await requestHandler.handle(request, reader, writer)\n        } onClientClose: {\n            scope.cancel()\n        }\n    }\n}\n```\n\nSimilarly, `cancelWhenGracefulShutdown` can be implemented without any child\ntask by cancelling the scope from the handler of `withGracefulShutdownHandler`.\n\n```swift\npublic func cancelWhenGracefulShutdown<T>(\n    _ operation: () async throws -> T\n) async rethrows -> T {\n    try await withTaskCancellationScope { scope in\n        try await withGracefulShutdownHandler {\n            try await operation()\n        } onGracefulShutdown: {\n            scope.cancel()\n        }\n    }\n}\n```",
+      "filename": "0568-task-cancellation-scopes.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0568-task-cancellation-scopes.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 10,
+              "end": 16
+            },
+            "Motivation": {
+              "start": 17,
+              "end": 43
+            },
+            "Proposed solution": {
+              "start": 166,
+              "end": 223
+            },
+            "Detailed design": {
+              "start": 224,
+              "end": 225
+            },
+            "Source compatibility": {
+              "start": 420,
+              "end": 423
+            },
+            "ABI compatibility": {
+              "start": 424,
+              "end": 429
+            },
+            "Alternatives considered": {
+              "start": 437,
+              "end": 438
+            }
+          }
+        }
+      }
+    },
+    {
+      "se": 569,
+      "title": "Move `TopLevelEncoder` and `TopLevelDecoder` to the standard library",
+      "status": "**Active Review (November 20...December 4, 2026)**",
+      "status_normalized": "active_review",
+      "implemented_versions": [],
+      "authors": [
+        {
+          "name": "Jonathan Grynspan",
+          "url": "https://github.com/grynspan"
+        }
+      ],
+      "review_managers": [
+        {
+          "name": "Steve Canon",
+          "url": "https://github.com/stephentyrone"
+        }
+      ],
+      "implementation": null,
+      "review": "([pitch](https://forums.swift.org/t/pitch-move-toplevelencoder-and-topleveldecoder-to-the-standard-library/88318))([review](https://forums.swift.org/t/se-0569-move-toplevelencoder-and-topleveldecoder-to-the-standard-library/90959))",
+      "summary": "Moves the [`TopLevelEncoder`][] and [`TopLevelDecoder`][] protocols from the\nApple-specific Combine framework to the standard library (across all platforms).",
+      "motivation": "The [`TopLevelEncoder`][] and [`TopLevelDecoder`][] protocols serve as abstract\nrepresentations of encoders (as used with [`Encodable`][] and [`Decodable`][]\nrespectively) as used by developers. These protocols are useful when designing\ncode that encodes or decodes values, but isn't picky about the format used.\n\nHowever, these protocols are declared in Combine, an Apple-specific framework\nthat has not been ported to the other platforms that Swift supports. Combine is\nnot a natural home for these protocols and there is no specific technical\nrequirement that they be declared there.",
+      "proposed_solution": "I propose moving these protocols to the standard library (with the appropriate\nABI-preserving attributes on Apple platforms).",
+      "filename": "0569-move-toplevelencoder-and-topleveldecoder-to-the-stdlib.md",
+      "source": {
+        "url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0569-move-toplevelencoder-and-topleveldecoder-to-the-stdlib.md",
+        "commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
+        "line_anchors": {
+          "title": 1,
+          "status": 6,
+          "sections": {
+            "Summary of changes": {
+              "start": 10,
+              "end": 14
+            },
+            "Motivation": {
+              "start": 15,
+              "end": 26
+            },
+            "Proposed solution": {
+              "start": 27,
+              "end": 31
+            },
+            "Detailed design": {
+              "start": 32,
+              "end": 61
+            },
+            "Source compatibility": {
+              "start": 62,
+              "end": 67
+            },
+            "ABI compatibility": {
+              "start": 68,
+              "end": 78
+            },
+            "Alternatives considered": {
+              "start": 88,
+              "end": 112
+            }
+          }
+        }
+      }
+    }
+  ]
+}
