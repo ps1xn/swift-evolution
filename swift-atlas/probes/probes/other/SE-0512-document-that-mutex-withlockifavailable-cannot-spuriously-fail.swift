@@ -1,0 +1,2 @@
+// SE-0512: Document that `Mutex.withLockIfAvailable(_:)` cannot spuriously fail — https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0512-withlockifavailable-cannot-spuriously-fail.md
+// not-probeable: Cambio puramente de documentación en la garantía de `Mutex.withLockIfAvailable(_:)` (la API existía desde SE-0433); se verificaría revisando la documentación o con pruebas en ejecución.

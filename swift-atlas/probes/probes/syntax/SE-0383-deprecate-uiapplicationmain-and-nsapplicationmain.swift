@@ -1,0 +1,2 @@
+// SE-0383: Deprecate @UIApplicationMain and @NSApplicationMain — https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0383-deprecate-uiapplicationmain-and-nsapplicationmain.md
+// not-probeable: Deprecación/error negativo que rechaza `@UIApplicationMain` y `@NSApplicationMain` en modo Swift 6 (y emite aviso en Swift 5); requiere una prueba negativa que verifique el diagnóstico del compilador.

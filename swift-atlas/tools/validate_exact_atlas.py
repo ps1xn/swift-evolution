@@ -186,7 +186,7 @@ def main() -> None:
                 fail(f"{probe['proposal']}: falta {field}")
         if probe["fragment"] is None:
             fail(f"{probe['proposal']}: cada feature requiere archivo .swift")
-        fragment = ROOT / probe["fragment"].removeprefix("swift-atlas/")
+        fragment = ROOT / "probes" / probe["fragment"].removeprefix("swift-atlas/")
         if not fragment.is_file() or fragment.suffix != ".swift":
             fail(f"{probe['proposal']}: archivo Swift declarado no existe")
         expected_prefix = f"SE-{record_by_id[probe['proposal']]['number']:04d}-"
@@ -194,15 +194,15 @@ def main() -> None:
             fail(f"{probe['proposal']}: ruta no usa SE-XXXX-slug.swift agrupado por área")
         if probe["area"] != record_by_id[probe["proposal"]]["area"]:
             fail(f"{probe['proposal']}: área del probe no coincide con la propuesta")
-        if probe["verified"] != (probe["compile_status"] == "passed"):
-            fail(f"{probe['proposal']}: verified debe reflejar compilación exitosa")
-        if probe["compile_attempted"] != (probe["compile_status"] in ("passed", "failed")):
-            fail(f"{probe['proposal']}: compile_attempted no coincide")
+        if probe.get("status") not in ("pass", "pass-flag", "diverge", "missing", "not-probeable", "blocked"):
+            fail(f"{probe['proposal']}: status inválido")
+        if probe["verified"] != (probe["status"] != "not-probeable"):
+            fail(f"{probe['proposal']}: verified debe indicar que se ejecutó el compilador")
     if probe_manifest["fragment_count"] != len(probe_manifest["probes"]):
         fail("fragment_count no coincide con manifest")
     if probe_manifest["verified_fragment_count"] != sum(probe["verified"] for probe in probe_manifest["probes"]):
         fail("verified_fragment_count no coincide con pruebas marcadas")
-    if any(probe["verified"] for probe in probe_manifest["probes"] if probe["compile_status"] == "not-run"):
+    if any(probe["verified"] for probe in probe_manifest["probes"] if probe["status"] == "not-probeable"):
         fail("fragmento no ejecutado marcado como verificado")
 
     print("OK: 569 propuestas canónicas; 0 números SE duplicados")

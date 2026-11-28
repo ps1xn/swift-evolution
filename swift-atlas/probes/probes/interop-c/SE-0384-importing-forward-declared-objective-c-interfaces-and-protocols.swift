@@ -1,0 +1,2 @@
+// SE-0384: Importing Forward Declared Objective-C Interfaces and Protocols — https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0384-importing-forward-declared-objc-interfaces-and-protocols.md
+// not-probeable: Comportamiento de ClangImporter al importar headers Objective-C con `@class`/`@protocol` forward-declared; requiere un header .h externo pasado con `-import-objc-header` o un módulo Clang.
