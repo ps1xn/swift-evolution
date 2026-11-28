@@ -23,9 +23,28 @@
         "6.5"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "package-manager",
       "areas": [
-        "swiftpm-tooling"
+        "package-manager",
+        "testing"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0501-html-coverage-report/85288",
+        "https://forums.swift.org/t/pitch-adding-html-coverage-support/82358",
+        "https://forums.swift.org/t/se-0501-html-coverage-report/83601"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.5)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0501-swiftpm-html-coverage-report.md"
       ],
       "relations": {
         "supersedes": [],
@@ -98,10 +117,28 @@
         "6.4"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "syntax",
       "areas": [
-        "standard-library",
-        "language-compiler"
+        "syntax",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-with-modifications-se-0502-exclude-private-initialized-properties-from-memberwise-initializer/84565",
+        "https://forums.swift.org/t/pitch-exclude-private-initialized-properties-from-memberwise-initializer/83348",
+        "https://forums.swift.org/t/se-0502-exclude-private-initialized-properties-from-memberwise-initializer/84022"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0502-exclude-private-from-memberwise-init.md"
       ],
       "relations": {
         "supersedes": [],
@@ -178,10 +215,27 @@
         "6.4"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "nonescapable",
       "areas": [
-        "systems-frameworks",
-        "language-compiler"
+        "nonescapable",
+        "generics"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": "-enable-experimental-feature SuppressedAssociatedTypesWithDefaults",
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/pitch-suppressed-associated-types-with-defaults/83663",
+        "https://forums.swift.org/t/se-0503-suppressed-default-conformances-on-associated-types-with-defaults/84070"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0503-suppressed-associated-types.md"
       ],
       "relations": {
         "supersedes": [],
@@ -250,9 +304,27 @@
         "6.4"
       ],
       "flags": [],
-      "area": "other",
+      "area": "concurrency",
       "areas": [
-        "other"
+        "concurrency"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0504-task-cancellation-shields/84667",
+        "https://forums.swift.org/t/pitch-task-cancellation-shields/83379",
+        "https://forums.swift.org/t/se-0504-task-cancellation-shields/84095"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0504-task-cancellation-shields.md"
       ],
       "relations": {
         "supersedes": [],
@@ -312,10 +384,24 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "concurrency",
       "areas": [
-        "systems-frameworks",
-        "standard-library"
+        "concurrency",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Returned for revision**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0505-delayed-enqueuing.md"
       ],
       "relations": {
         "supersedes": [],
@@ -384,9 +470,25 @@
         "6.4"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "macros",
       "areas": [
-        "language-compiler"
+        "macros"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/pitch-advanced-observation-tracking/83521"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0506-advanced-observation-tracking.md"
       ],
       "relations": {
         "supersedes": [],
@@ -459,9 +561,30 @@
         "6.4"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "ownership",
       "areas": [
-        "language-compiler"
+        "ownership",
+        "syntax"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "6.4"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0507-borrow-and-mutate-accessors/85266",
+        "https://forums.swift.org/t/pitch-borrowing-accessors/83933",
+        "https://forums.swift.org/t/se-0507-borrow-and-mutate-accessors/84376"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0507-borrow-accessors.md"
       ],
       "relations": {
         "supersedes": [],
@@ -538,10 +661,28 @@
         "6.4"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "syntax",
       "areas": [
-        "standard-library",
-        "language-compiler"
+        "syntax",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0508-array-expression-trailing-closures/84728",
+        "https://forums.swift.org/t/se-0508-array-expression-trailing-closures/84479",
+        "https://forums.swift.org/t/support-trailing-closure-syntax-for-single-argument-array-and-dictionary-initializers/83900"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0508-array-expression-trailing-closures.md"
       ],
       "relations": {
         "supersedes": [],
@@ -614,9 +755,27 @@
         "6.4"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "package-manager",
       "areas": [
-        "swiftpm-tooling"
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0509-software-bill-of-materials-sbom-generation-for-swift-package-manager/85045",
+        "https://forums.swift.org/t/pitch-software-bill-of-materials-sbom-generation-for-swift-package-manager/83499",
+        "https://forums.swift.org/t/se-0509-software-bill-of-materials-sbom-generation-for-swift-package-manager/84516"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0509-swift-sboms-via-swiftpm.md"
       ],
       "relations": {
         "supersedes": [],
@@ -685,10 +844,25 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library",
-        "language-compiler"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/giving-dictionary-mapvalues-access-to-the-associated-key/83904"
+      ],
+      "decisionNotes": [
+        "**Accepted with modifications**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0510-dictionary-mapvalues-with-keys.md"
       ],
       "relations": {
         "supersedes": [],
@@ -761,9 +935,27 @@
         "6.4"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "package-manager",
       "areas": [
-        "swiftpm-tooling"
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0511-add-target-plugin-command-to-swift-package-manager/86206",
+        "https://forums.swift.org/t/proposal-swift-package-add-target-plugin-command-to-swiftpm/77930",
+        "https://forums.swift.org/t/se-0511-swiftpm-add-target-plugin-command/84587"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0511-swiftpm-add-target-plugin.md"
       ],
       "relations": {
         "supersedes": [],
@@ -836,10 +1028,27 @@
         "6.0"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "other",
       "areas": [
-        "systems-frameworks",
-        "interop-platform"
+        "other"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "6.0"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/should-we-document-the-behavior-of-mutex-withlockifavailable/83166"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0512-withlockifavailable-cannot-spuriously-fail.md"
       ],
       "relations": {
         "supersedes": [],
@@ -908,9 +1117,29 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "stdlib",
       "areas": [
-        "swiftpm-tooling"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0513-api-to-get-the-path-to-the-current-executable/87925",
+        "https://forums.swift.org/t/pitch-api-to-get-the-path-to-the-current-executable/84137",
+        "https://forums.swift.org/t/returned-for-revision-se-0513-api-to-get-the-path-to-the-current-executable/85220",
+        "https://forums.swift.org/t/se-0513-api-to-get-the-path-to-the-current-executable/84800",
+        "https://forums.swift.org/t/second-review-se-0513-api-to-get-the-path-to-the-current-executable/87445"
+      ],
+      "decisionNotes": [
+        "**Accepted**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0513-commandline-executablepath.md"
       ],
       "relations": {
         "supersedes": [],
@@ -983,9 +1212,27 @@
         "6.4"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "6.4"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/pitch-hashable-conformance-for-dictionary-keys-collectionofone-and-emptycollection/84117"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0514-hashable-conformance-for-dictionarykeys-collectionofone-emptycollection.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1054,10 +1301,28 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "ownership",
       "areas": [
-        "systems-frameworks",
-        "standard-library"
+        "ownership",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0515-allow-reduce-to-produce-noncopyable-results/85286",
+        "https://forums.swift.org/t/pitch-allow-reduce-to-produce-noncopyable-results/84073",
+        "https://forums.swift.org/t/se-0515-allow-reduce-to-produce-noncopyable-results/84997"
+      ],
+      "decisionNotes": [
+        "**Accepted**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0515-noncopyable-reduce.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1130,11 +1395,35 @@
         "6.4"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "ownership",
       "areas": [
-        "systems-frameworks",
-        "standard-library",
-        "language-compiler"
+        "ownership",
+        "nonescapable",
+        "syntax",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "6.4"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-with-modifications-se-0516-iterable/88806",
+        "https://forums.swift.org/t/pitch-borrowing-sequence/84332",
+        "https://forums.swift.org/t/returned-for-revision-se-0516-borrowing-sequence/85846",
+        "https://forums.swift.org/t/revision-pitch-iterable-formerly-borrowingsequence/86834",
+        "https://forums.swift.org/t/se-0516-borrowing-sequence/85122",
+        "https://forums.swift.org/t/second-review-se-0516-iterable/87106"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0516-borrowing-sequence.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1211,9 +1500,29 @@
         "6.4"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "memory-safety",
       "areas": [
-        "systems-frameworks"
+        "memory-safety",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "6.4"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/pitch-box/84014",
+        "https://forums.swift.org/t/se-0517-uniquebox/85107"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0517-uniquebox.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1286,10 +1595,28 @@
         "6.4"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "concurrency",
       "areas": [
-        "systems-frameworks",
-        "language-compiler"
+        "concurrency",
+        "syntax"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0518-sendable-for-explicitly-marking-non-sendable-types/85397",
+        "https://forums.swift.org/t/pitch-sendable-conformance-for-suppressing-sendable-inference/83288",
+        "https://forums.swift.org/t/se-0518-sendable-for-explicitly-marking-non-sendable-types/85132"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0518-tilde-sendable.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1362,9 +1689,32 @@
         "6.4"
       ],
       "flags": [],
-      "area": "other",
+      "area": "stdlib",
       "areas": [
-        "other"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "6.4"
+      ],
+      "supersedes": [
+        "https://github.com/swiftlang/swift-evolution/blob/...commit-ID.../proposals/NNNN-filename.md",
+        "https://forums.swift.org/...",
+        "https://forums.swift.org/t/se-0519-borrow-and-inout-types-for-safe-first-class-references/85151"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/...",
+        "https://forums.swift.org/t/se-0519-borrow-and-inout-types-for-safe-first-class-references/85151"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0519-ref-mutableref-types.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1441,9 +1791,29 @@
         "6.4"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "concurrency",
       "areas": [
-        "standard-library"
+        "concurrency",
+        "syntax",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0520-discardable-result-use-in-task-initializers/86159",
+        "https://forums.swift.org/t/pitch-remove-discardableresult-from-throwing-task-initializers/84721",
+        "https://forums.swift.org/t/se-0520-discardable-result-use-in-task-initializers/85374"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0520-discardableresult-task-initializers.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1512,9 +1882,27 @@
         "6.4"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "syntax",
       "areas": [
-        "language-compiler"
+        "syntax"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": "-enable-experimental-feature ExistentialAny",
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-with-modifications-se-0521-improved-syntax-for-optionals-of-opaque-and-existential-types/86115",
+        "https://forums.swift.org/t/pitch-allow-some-p-and-any-p-removing-the-need-for-parentheses/84656",
+        "https://forums.swift.org/t/se-0521-improved-syntax-for-optionals-of-opaque-and-existential-types/85377"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0521-improved-optional-opaque-and-any.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1587,9 +1975,27 @@
         "6.4"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "syntax",
       "areas": [
-        "language-compiler"
+        "syntax"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0522-source-level-control-over-compiler-warnings/85860",
+        "https://forums.swift.org/t/pitch-source-level-control-over-compiler-warnings/82766",
+        "https://forums.swift.org/t/se-0522-source-level-control-over-compiler-warnings/85453"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0522-source-warning-control.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1670,9 +2076,30 @@
         "6.4"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "concurrency",
       "areas": [
-        "standard-library"
+        "concurrency",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "6.4"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0523-hashable-conformance-for-unownedtaskexecutor/85931",
+        "https://forums.swift.org/t/pitch-hashable-conformance-for-unownedtaskexecutor/85143",
+        "https://forums.swift.org/t/se-0523-hashable-conformance-for-unownedtaskexecutor/85593"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0523-hashable-unownedtask-executor.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1749,9 +2176,30 @@
         "6.4"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "span",
       "areas": [
-        "systems-frameworks"
+        "span",
+        "memory-safety"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "6.4"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0524-add-withtemporaryallocation-using-output-raw-span/86032",
+        "https://forums.swift.org/t/pitch-add-withtemporaryallocation-using-output-raw-span/84923",
+        "https://forums.swift.org/t/se-0524-add-withtemporaryallocation-using-output-raw-span/85745"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0524-span-temporary-allocation.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1824,10 +2272,30 @@
         "6.4"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "span",
       "areas": [
-        "systems-frameworks",
-        "swiftpm-tooling"
+        "span"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "6.4"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/83966",
+        "https://forums.swift.org/t/84144",
+        "https://forums.swift.org/t/accepted-with-modifications-se-0525-safe-loading-api-for-rawspan/86329/12",
+        "https://forums.swift.org/t/se-0525-safe-loading-api-for-rawspan/85811"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0525-rawspan-safe-loading-api.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1891,9 +2359,32 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "standard-library",
+      "area": "concurrency",
       "areas": [
-        "standard-library"
+        "concurrency",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-with-modifications-se-0526-withdeadline/88645",
+        "https://forums.swift.org/t/pitch-withdeadline/85262",
+        "https://forums.swift.org/t/returned-for-revision-se-0526-withdeadline/86438",
+        "https://forums.swift.org/t/returned-for-revision-se-0526-withdeadline/87379",
+        "https://forums.swift.org/t/se-0526-withdeadline/85850",
+        "https://forums.swift.org/t/second-review-se-0526-withdeadline/86791",
+        "https://forums.swift.org/t/third-review-se-0526-withdeadline/87787"
+      ],
+      "decisionNotes": [
+        "**Accepted with modifications**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0526-deadline.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1974,10 +2465,27 @@
         "6.4"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "stdlib",
       "areas": [
-        "systems-frameworks",
-        "standard-library"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "6.4"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/pitch-rigidarray-and-uniquearray/85455"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0527-rigidarray-uniquearray.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2054,9 +2562,32 @@
         "6.4"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "concurrency",
       "areas": [
-        "systems-frameworks"
+        "concurrency"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "6.4"
+      ],
+      "supersedes": [
+        "https://github.com/swiftlang/swift-evolution/blob/2eb76e3e778d02664b4f32081658a9561abbace9/proposals/0528-noncopyable-continuation.md",
+        "https://forums.swift.org/t/pitch-rigidarray-and-uniquearray/85455",
+        "https://forums.swift.org/t/se-0528-non-copyable-continuation/86055",
+        "https://forums.swift.org/t/accepted-se-0528-non-copyable-continuation/86533"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/pitch-rigidarray-and-uniquearray/85455"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0528-noncopyable-continuation.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2125,11 +2656,29 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "standard-library",
+      "area": "syntax",
       "areas": [
-        "standard-library",
-        "language-compiler",
-        "interop-platform"
+        "syntax",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-with-modifications-se-0529-filepath/87125",
+        "https://forums.swift.org/t/pitch-2-add-filepath-to-stdlib/85695",
+        "https://forums.swift.org/t/pitch-add-filepath-to-the-standard-library/84812",
+        "https://forums.swift.org/t/se-0529-add-filepath-to-the-standard-library/86194"
+      ],
+      "decisionNotes": [
+        "**Accepted with modifications**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0529-filepath-in-stdlib.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2206,9 +2755,29 @@
         "6.4"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "concurrency",
       "areas": [
-        "standard-library"
+        "concurrency",
+        "syntax",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0530-async-result-support/86725",
+        "https://forums.swift.org/t/pitch-result-codable-conformance-and-async-catching-init/78566",
+        "https://forums.swift.org/t/se-0530-async-result-support/86346"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.4)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0530-async-result-support.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2272,11 +2841,28 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "standard-library",
+      "area": "generics",
       "areas": [
-        "standard-library",
-        "language-compiler",
-        "swiftpm-tooling"
+        "generics",
+        "syntax",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/pitch-literal-expressions/85505",
+        "https://forums.swift.org/t/se-0531-literal-expressions/86794"
+      ],
+      "decisionNotes": [
+        "**Accepted**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0531-literal-expressions.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2349,9 +2935,33 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "memory-safety",
       "areas": [
-        "systems-frameworks"
+        "memory-safety"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [],
+      "supersedes": [
+        "https://github.com/swiftlang/swift-evolution/blob/49216cb8b9063e6031eca47033067f3224386b57/proposals/0532-optional-noncopyable-improvements.md",
+        "https://forums.swift.org/t/pitch-optional-noncopyable-improvements-and-generalizations/86656",
+        "https://forums.swift.org/t/se-0532-optional-noncopyable-improvements-and-generalizations/86941",
+        "https://forums.swift.org/t/se-0532-optional-noncopyable-improvements-and-generalizations/86941/16"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-with-modifications-se-0532-optional-noncopyable-improvements-and-generalizations/88126",
+        "https://forums.swift.org/t/pitch-optional-noncopyable-improvements-and-generalizations/86656",
+        "https://forums.swift.org/t/se-0532-optional-noncopyable-improvements-and-generalizations/86941",
+        "https://forums.swift.org/t/se-0532-optional-noncopyable-improvements-and-generalizations/86941/16"
+      ],
+      "decisionNotes": [
+        "**Accepted**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0532-optional-noncopyable-improvements.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2415,9 +3025,28 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "language-compiler",
+      "area": "concurrency",
       "areas": [
-        "language-compiler"
+        "concurrency",
+        "macros"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/pitch-reasync-and-reasyncmembers-macros/86180",
+        "https://forums.swift.org/t/rejected-se-0533-generating-synchronous-overloads-of-async-functions-with-a-macro/88186",
+        "https://forums.swift.org/t/se-0533-generating-synchronous-overloads-of-async-functions-with-a-macro/87019"
+      ],
+      "decisionNotes": [
+        "**Rejected**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0533-reasync-macros.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2486,10 +3115,28 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library",
-        "swiftpm-tooling"
+        "stdlib",
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/pitch-swiftpm-opt-in-exact-matching-for-version-tags-that-include-semver-build-metadata/84691",
+        "https://forums.swift.org/t/rejected-se-0534-opt-in-exact-matching-for-version-identifiers/88571",
+        "https://forums.swift.org/t/review-se-0534-opt-in-exact-matching-for-version-identifiers-with-build-metadata/87815"
+      ],
+      "decisionNotes": [
+        "**Rejected**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0534-swiftpm-exact-literal-version-matching.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2566,6 +3213,24 @@
       "areas": [
         "other"
       ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0535-add-cli-for-editing-global-mirrors-configuration/88795",
+        "https://forums.swift.org/t/pitch-add-cli-to-edit-global-configuration-of-mirrors/86091",
+        "https://forums.swift.org/t/se-0535-add-cli-for-editing-global-mirrors-configuration/88091"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.5)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0535-global-mirrors-configuration-cli.md"
+      ],
       "relations": {
         "supersedes": [],
         "supersededBy": [],
@@ -2637,9 +3302,27 @@
         "6.5"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "package-manager",
       "areas": [
-        "swiftpm-tooling"
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-with-modifications-se-0536-package-registry-search/88746",
+        "https://forums.swift.org/t/pitch-package-registry-search/86320",
+        "https://forums.swift.org/t/se-05-package-registry-search/88203"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.5)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0536-registry-search.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2707,10 +3390,28 @@
         "6.5"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "syntax",
       "areas": [
-        "systems-frameworks",
-        "language-compiler"
+        "syntax",
+        "embedded"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-with-modifications-se-0537-section-placement-control-for-functions/88933",
+        "https://forums.swift.org/t/pitch-extending-section-to-functions/87174",
+        "https://forums.swift.org/t/se-0537-section-placement-control-for-functions/88298"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.5)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0537-function-sections.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2779,11 +3480,29 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "concurrency",
       "areas": [
-        "systems-frameworks",
-        "standard-library",
-        "language-compiler"
+        "concurrency",
+        "generics",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-with-modifications-se-0538-disconnected/89181",
+        "https://forums.swift.org/t/pitch-disconnected-type-for-modeling-disconnected-values/86815",
+        "https://forums.swift.org/t/se-0538-disconnected/88361"
+      ],
+      "decisionNotes": [
+        "**Accepted**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0538-disconnected.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2852,9 +3571,28 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "language-compiler",
+      "area": "macros",
       "areas": [
-        "language-compiler"
+        "macros",
+        "syntax"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/pitch-lazy-accessor-macros/87515",
+        "https://forums.swift.org/t/returned-for-revision-se-0539-enable-macros-to-grant-self-access-for-property-initializers/89155",
+        "https://forums.swift.org/t/se-0539-enable-macros-to-grant-self-access-for-property-initializers/88713"
+      ],
+      "decisionNotes": [
+        "**Returned for revision**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0539-self-access-for-property-initializers.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2927,9 +3665,27 @@
         "6.5"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "package-manager",
       "areas": [
-        "swiftpm-tooling"
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": "\"ApproachableConcurrency\"",
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-with-modifications-se-0540-default-package-settings/89398",
+        "https://forums.swift.org/t/default-package-swift-settings/71872",
+        "https://forums.swift.org/t/se-0540-default-package-settings/88748"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.5)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0540-default-target-settings.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3002,10 +3758,29 @@
         "6.5"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "interop-c",
       "areas": [
-        "swiftpm-tooling",
-        "interop-platform"
+        "interop-c",
+        "interop-cxx",
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0541-flexible-swift-c-interoperability-for-packages/89183",
+        "https://forums.swift.org/t/pitch-flexible-swift-c-interoperability-in-packages/88354",
+        "https://forums.swift.org/t/se-0541-flexible-swift-c-interoperability-for-packages/88796"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.5)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0541-flexible-swift-c-interoperability-for-packages.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3074,11 +3849,26 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "language-compiler",
+      "area": "package-manager",
       "areas": [
-        "language-compiler",
-        "swiftpm-tooling",
-        "interop-platform"
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/pitch-package-manager-conditional-plugin/86217",
+        "https://forums.swift.org/t/se-0542-package-manager-condition-plugins/88820"
+      ],
+      "decisionNotes": [
+        "**Returned for revision**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0542-package-manager-conditional-plugin.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3151,9 +3941,27 @@
         "6.5"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0543-inlinearray-hashable/89056",
+        "https://forums.swift.org/t/conform-inlinearray-to-hashable/88432",
+        "https://forums.swift.org/t/se-0543-inlinearray-hashable/88843"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.5)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0543-inline-array-hashable.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3226,9 +4034,29 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "other",
+      "area": "ownership",
       "areas": [
-        "other"
+        "ownership",
+        "nonescapable"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0544-mutation-and-consumption-in-non-copyable-type-deinits/89190",
+        "https://forums.swift.org/t/mutation-and-consumption-in-non-copyable-type-deinit-s/82390",
+        "https://forums.swift.org/t/pitch-2-allowing-for-partial-mutation-and-consumption-inside-of-non-copyable-type-deinit/88437",
+        "https://forums.swift.org/t/se-0544-mutation-and-consumption-in-non-copyable-type-deinits/88903"
+      ],
+      "decisionNotes": [
+        "**Accepted**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0544-mutate-or-consume-in-deinit.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3296,9 +4124,28 @@
         "6.5"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "concurrency",
       "areas": [
-        "swiftpm-tooling"
+        "concurrency",
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0545-swiftpm-build-performance-debugging-options/89948",
+        "https://forums.swift.org/t/pitch-swiftpm-build-performance-debugging-options/87369",
+        "https://forums.swift.org/t/se-0545-swiftpm-build-performance-debugging-options/88943"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.5)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0545-build-debugging-options.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3367,9 +4214,27 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "other",
+      "area": "syntax",
       "areas": [
-        "other"
+        "syntax"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0546-same-file-memberwise-initializer-extensions/89782",
+        "https://forums.swift.org/t/same-file-memberwise-initializer-extensions/88466",
+        "https://forums.swift.org/t/se-0546-same-file-memberwise-initializer-extensions/89120"
+      ],
+      "decisionNotes": [
+        "**Accepted**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0546-memberwise-init-extensions.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3446,10 +4311,27 @@
         "6.5"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "package-manager",
       "areas": [
-        "language-compiler",
-        "swiftpm-tooling"
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-with-modifications-se-0547-swiftpm-support-for-compilation-caching/89949",
+        "https://forums.swift.org/t/pitch-compilation-caching-support-in-swiftpm/88079",
+        "https://forums.swift.org/t/se-0547-swiftpm-support-for-compilation-caching/89191"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.5)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0547-swiftpm-compilation-caching.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3522,9 +4404,27 @@
         "6.5"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "concurrency",
       "areas": [
-        "systems-frameworks"
+        "concurrency"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0548-resignremoteid-for-remote-distributed-actor-references/89703",
+        "https://forums.swift.org/t/pitch-resignremoteid-for-remote-distributed-actor-references/89078",
+        "https://forums.swift.org/t/se-0548-resignremoteid-for-remote-distributed-actor-references/89365"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 6.5)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0548-resign-remote-id.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3593,10 +4493,27 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "package-manager",
       "areas": [
-        "swiftpm-tooling",
-        "interop-platform"
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/pitch-package-manager-http-proxy-configuration/88121",
+        "https://forums.swift.org/t/returned-for-revision-se-0549-package-manager-http-proxy-configuration/90905",
+        "https://forums.swift.org/t/review-se-0549-package-manager-http-proxy-configuration/89513"
+      ],
+      "decisionNotes": [
+        "**Returned for revision**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0549-swiftpm-proxy-configuration.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3665,10 +4582,27 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "language-compiler",
+      "area": "syntax",
       "areas": [
-        "language-compiler",
-        "swiftpm-tooling"
+        "syntax"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0550-instrumentation-attribute-for-functions-was-nosanitize-attribute-for-functions/90225",
+        "https://forums.swift.org/t/pitch-nosanitize-attribute-for-functions/88972",
+        "https://forums.swift.org/t/se-0550-nosanitize-attribute-for-functions/89593"
+      ],
+      "decisionNotes": [
+        "**Accepted**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0550-nosanitize-attribute.md"
       ],
       "relations": {
         "supersedes": [],

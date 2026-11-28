@@ -23,10 +23,23 @@
         "3.1"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "package-manager",
       "areas": [
-        "language-compiler",
-        "swiftpm-tooling"
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 3.1)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0151-package-manager-swift-language-compatibility-version.md"
       ],
       "relations": {
         "supersedes": [],
@@ -103,9 +116,23 @@
         "3.1"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "package-manager",
       "areas": [
-        "swiftpm-tooling"
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 3.1)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0152-package-manager-tools-version.md"
       ],
       "relations": {
         "supersedes": [],
@@ -169,10 +196,24 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "language-compiler",
+      "area": "interop-c",
       "areas": [
-        "language-compiler",
-        "interop-platform"
+        "interop-c",
+        "syntax"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Rejected**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0153-compensate-for-the-inconsistency-of-nscopyings-behaviour.md"
       ],
       "relations": {
         "supersedes": [],
@@ -236,9 +277,25 @@
         "4.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.0"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0154-dictionary-key-and-value-collections.md"
       ],
       "relations": {
         "supersedes": [],
@@ -306,9 +363,27 @@
         "3.0"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "other",
       "areas": [
-        "language-compiler"
+        "other"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [
+        "https://bugs.swift.org/browse/SR-4691",
+        "https://bugs.swift.org/browse/SR-12206",
+        "https://bugs.swift.org/browse/SR-12229"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 3.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0155-normalize-enum-case-representation.md"
       ],
       "relations": {
         "supersedes": [],
@@ -371,9 +446,23 @@
         "4.0"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "other",
       "areas": [
-        "language-compiler"
+        "other"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0156-subclass-existentials.md"
       ],
       "relations": {
         "supersedes": [],
@@ -446,11 +535,26 @@
         "4.1"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "generics",
       "areas": [
-        "language-compiler",
-        "swiftpm-tooling",
-        "interop-platform"
+        "generics",
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.1"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.1)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0157-recursive-protocol-constraints.md"
       ],
       "relations": {
         "supersedes": [],
@@ -531,9 +635,23 @@
         "4.0"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "package-manager",
       "areas": [
-        "swiftpm-tooling"
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0158-package-manager-manifest-api-redesign.md"
       ],
       "relations": {
         "supersedes": [],
@@ -597,6 +715,20 @@
       "areas": [
         "other"
       ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Rejected**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0159-fix-private-access-levels.md"
+      ],
       "relations": {
         "supersedes": [],
         "supersededBy": [],
@@ -659,9 +791,27 @@
         "4.0"
       ],
       "flags": [],
-      "area": "interop-platform",
+      "area": "interop-c",
       "areas": [
-        "interop-platform"
+        "interop-c"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [
+        "https://github.com/swiftlang/swift-evolution/blob/0389b1f49fc55b1a898701c549ce89738307b9fc/proposals/0160-objc-inference.md",
+        "https://github.com/apple/swift/pull/8379",
+        "https://bugs.swift.org/browse/SR-4481"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0160-objc-inference.md"
       ],
       "relations": {
         "supersedes": [],
@@ -728,6 +878,22 @@
       "area": "other",
       "areas": [
         "other"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [
+        "https://github.com/swiftlang/swift-evolution/blob/55e61f459632eca2face40e571a517919f846cfb/proposals/0161-key-paths.md"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0161-key-paths.md"
       ],
       "relations": {
         "supersedes": [],
@@ -808,9 +974,23 @@
         "4.0"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "package-manager",
       "areas": [
-        "swiftpm-tooling"
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0162-package-manager-custom-target-layouts.md"
       ],
       "relations": {
         "supersedes": [],
@@ -874,12 +1054,32 @@
         "4.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "interop-c",
       "areas": [
-        "standard-library",
-        "language-compiler",
-        "swiftpm-tooling",
-        "interop-platform"
+        "interop-c",
+        "generics",
+        "stdlib",
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.0"
+      ],
+      "supersedes": [
+        "https://github.com/swiftlang/swift-evolution/blob/7513547ddac66b06770a1fd620aad915d75987ff/proposals/0163-string-revision-1.md",
+        "https://forums.swift.org/t/accepted-se-0163-string-revision-collection-conformance-c-interop-transcoding/5716/2",
+        "https://forums.swift.org/t/accepted-se-0163-string-revision-collection-conformance-c-interop-transcoding/5952"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0163-string-revision-1.md"
       ],
       "relations": {
         "supersedes": [],
@@ -956,9 +1156,23 @@
         "4.0"
       ],
       "flags": [],
-      "area": "other",
+      "area": "syntax",
       "areas": [
-        "other"
+        "syntax"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0164-remove-final-support-in-protocol-extensions.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1022,10 +1236,26 @@
         "4.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "syntax",
       "areas": [
-        "standard-library",
-        "language-compiler"
+        "syntax",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.0"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0165-dict.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1089,10 +1319,25 @@
         "4.0"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "interop-c",
       "areas": [
-        "language-compiler",
-        "interop-platform"
+        "interop-c"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.0"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0166-swift-archival-serialization.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1173,9 +1418,25 @@
         "4.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.0"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0167-swift-encoders.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1256,10 +1517,24 @@
         "4.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "syntax",
       "areas": [
-        "standard-library",
-        "language-compiler"
+        "syntax",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0168-multi-line-string-literals.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1340,9 +1615,26 @@
         "4.0"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "other",
       "areas": [
-        "language-compiler"
+        "other"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [
+        "https://bugs.swift.org/browse/SR-4616",
+        "0025-scoped-access-level.md"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0169-improve-interaction-between-private-declarations-and-extensions.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1415,10 +1707,23 @@
         "4.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library",
-        "interop-platform"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0170-nsnumber_bridge.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1486,9 +1791,26 @@
         "4.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "ownership",
       "areas": [
-        "standard-library"
+        "ownership",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.0"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0171-reduce-with-inout.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1552,9 +1874,26 @@
         "4.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "syntax",
       "areas": [
-        "standard-library"
+        "syntax",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.0"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0172-one-sided-ranges.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1635,9 +1974,25 @@
         "4.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.0"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0173-swap-indices.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1705,9 +2060,23 @@
         "4.2"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.2)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0174-filter-range-replaceable.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1775,9 +2144,23 @@
         "4.0"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "package-manager",
       "areas": [
-        "swiftpm-tooling"
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0175-package-manager-revised-dependency-resolution.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1845,13 +2228,29 @@
         "4.0"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "ownership",
       "areas": [
-        "systems-frameworks",
-        "standard-library",
-        "language-compiler",
-        "swiftpm-tooling",
-        "interop-platform"
+        "ownership",
+        "memory-safety",
+        "stdlib",
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [
+        "https://github.com/swiftlang/swift-evolution/blob/7e6816c22a29b0ba9bdf63ff92b380f9e963860a/proposals/0176-enforce-exclusive-access-to-memory.md",
+        "https://forums.swift.org/t/review-se-0176-enforce-exclusive-access-to-memory/5836"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0176-enforce-exclusive-access-to-memory.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1915,9 +2314,23 @@
       "implementedIn": [],
       "swift_versions": [],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Returned for revision**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0177-add-clamped-to-method.md"
       ],
       "relations": {
         "supersedes": [],
@@ -1980,10 +2393,23 @@
         "4.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library",
-        "language-compiler"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0178-character-unicode-view.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2051,9 +2477,23 @@
         "4.0"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "package-manager",
       "areas": [
-        "swiftpm-tooling"
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0179-swift-run-command.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2117,10 +2557,28 @@
         "4.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "syntax",
       "areas": [
-        "standard-library",
-        "language-compiler"
+        "syntax",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.0"
+      ],
+      "supersedes": [
+        "https://github.com/swiftlang/swift-evolution/blob/72b8d90becd60b7cc7695607ae908ef251f1e966/proposals/0180-string-index-overhaul.md"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0180-string-index-overhaul.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2188,10 +2646,24 @@
         "4.0"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "interop-cxx",
       "areas": [
-        "swiftpm-tooling",
-        "interop-platform"
+        "interop-cxx",
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0181-package-manager-cpp-language-version.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2259,9 +2731,24 @@
         "4.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "nonescapable",
       "areas": [
-        "standard-library"
+        "nonescapable",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0182-newline-escape-in-strings.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2338,9 +2825,25 @@
         "4.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.0"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0183-substring-affordances.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2404,10 +2907,25 @@
         "4.1"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "memory-safety",
       "areas": [
-        "systems-frameworks",
-        "interop-platform"
+        "memory-safety"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.1"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.1)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0184-unsafe-pointers-add-missing.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2475,10 +2993,25 @@
         "4.1"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library",
-        "language-compiler"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.1"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.1)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0185-synthesize-equatable-hashable.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2542,9 +3075,24 @@
         "4.1"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "ownership",
       "areas": [
-        "language-compiler"
+        "ownership",
+        "syntax"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.1)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0186-remove-ownership-keyword-support-in-protocols.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2612,9 +3160,27 @@
         "4.1"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.1"
+      ],
+      "supersedes": [
+        "https://github.com/swiftlang/swift-evolution/blob/2d24b0ce9f138858b8341467170d6d8ba973827f/proposals/0187-introduce-filtermap.md"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.1)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0187-introduce-filtermap.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2678,10 +3244,26 @@
         "4.1"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "syntax",
       "areas": [
-        "standard-library",
-        "language-compiler"
+        "syntax",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.1"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.1)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0188-stdlib-index-types-hashable.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2749,10 +3331,24 @@
         "4.1"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "syntax",
       "areas": [
-        "language-compiler",
-        "swiftpm-tooling"
+        "syntax",
+        "package-manager"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.1)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0189-restrict-cross-module-struct-initializers.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2816,10 +3412,24 @@
         "4.1"
       ],
       "flags": [],
-      "area": "swiftpm-tooling",
+      "area": "package-manager",
       "areas": [
-        "swiftpm-tooling",
-        "interop-platform"
+        "package-manager",
+        "testing"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.1)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0190-target-environment-platform-condition.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2896,9 +3506,25 @@
         "4.1"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.1"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.1)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0191-eliminate-indexdistance.md"
       ],
       "relations": {
         "supersedes": [],
@@ -2962,11 +3588,30 @@
         "5.0"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "interop-c",
       "areas": [
-        "systems-frameworks",
-        "language-compiler",
-        "interop-platform"
+        "interop-c",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "5.0"
+      ],
+      "supersedes": [
+        "https://github.com/swiftlang/swift-evolution/blob/a773d07ff4beab8b7855adf0ac56d1e13bb7b44c/proposals/0192-non-exhaustive-enums.md",
+        "https://github.com/jrose-swiftlang/swift-evolution/blob/57dfa2408fe210ed1d5a1251f331045b988ee2f0/proposals/0192-non-exhaustive-enums.md",
+        "https://github.com/swiftlang/swift-evolution/blob/af284b519443d3d985f77cc366005ea908e2af59/proposals/0192-non-exhaustive-enums.md"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 5.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0192-non-exhaustive-enums.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3034,9 +3679,25 @@
         "4.2"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "syntax",
       "areas": [
-        "language-compiler"
+        "syntax"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.2"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.2)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0193-cross-module-inlining-and-specialization.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3104,11 +3765,25 @@
         "4.2"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "stdlib",
       "areas": [
-        "systems-frameworks",
-        "standard-library",
-        "language-compiler"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.2"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.2)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0194-derived-collection-of-enum-cases.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3189,11 +3864,29 @@
         "4.2"
       ],
       "flags": [],
-      "area": "systems-frameworks",
+      "area": "interop-c",
       "areas": [
-        "systems-frameworks",
-        "language-compiler",
-        "interop-platform"
+        "interop-c",
+        "syntax"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.2"
+      ],
+      "supersedes": [
+        "https://forums.swift.org/t/se-0195-introduce-user-defined-dynamic-member-lookup-types/8658/126",
+        "https://forums.swift.org/t/se-0195-introduce-user-defined-dynamic-member-lookup-types/8658/160"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.2)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0195-dynamic-member-lookup.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3253,10 +3946,25 @@
         "4.2"
       ],
       "flags": [],
-      "area": "language-compiler",
+      "area": "other",
       "areas": [
-        "language-compiler",
-        "swiftpm-tooling"
+        "other"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [
+        "https://github.com/swiftlang/swift-evolution/blob/ab0c22a2340be9bfcb82e6f237752b4d959a93b7/proposals/0196-diagnostic-directives.md"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.2)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0196-diagnostic-directives.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3324,9 +4032,29 @@
         "4.2"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "stdlib",
       "areas": [
-        "standard-library"
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.2"
+      ],
+      "supersedes": [
+        "https://github.com/swiftlang/swift-evolution/blob/feec7890d6c193e9260ac9905456f25ef5656acd/proposals/0197-remove-where.md"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/se-0197-add-in-place-remove-where/8872"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 4.2)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0197-remove-where.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3398,6 +4126,22 @@
       "areas": [
         "other"
       ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": [
+        "4.1"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.1)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0198-playground-quicklook-api-revamp.md"
+      ],
       "relations": {
         "supersedes": [],
         "supersededBy": [],
@@ -3450,6 +4194,20 @@
       "area": "other",
       "areas": [
         "other"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [],
+      "decisionNotes": [
+        "**Implemented (Swift 4.2)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0199-bool-toggle.md"
       ],
       "relations": {
         "supersedes": [],
@@ -3517,10 +4275,33 @@
         "5.0"
       ],
       "flags": [],
-      "area": "standard-library",
+      "area": "nonescapable",
       "areas": [
-        "standard-library",
-        "language-compiler"
+        "nonescapable",
+        "syntax",
+        "stdlib"
+      ],
+      "upcomingFeatureFlag": null,
+      "experimentalFlag": null,
+      "featuresDefEntry": null,
+      "stdlibAvailability": null,
+      "supersedes": [
+        "https://github.com/swiftlang/swift-evolution/blob/102b2f2770f0dab29f254a254063847388647a4a/proposals/0200-raw-string-escaping.md",
+        "https://github.com/apple/swift/pull/17668",
+        "https://bugs.swift.org/browse/SR-6362",
+        "https://forums.swift.org/t/se-0200-enhancing-string-literals-delimiters-to-support-raw-text/15420"
+      ],
+      "supersededBy": [],
+      "dependsOn": [],
+      "reviewThreads": [
+        "https://forums.swift.org/t/accepted-se-0200-enhancing-string-literals-delimiters-to-support-raw-text/15822/2",
+        "https://forums.swift.org/t/se-0200-enhancing-string-literals-delimiters-to-support-raw-text/15420"
+      ],
+      "decisionNotes": [
+        "**Implemented (Swift 5.0)**"
+      ],
+      "sources": [
+        "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0200-raw-string-escaping.md"
       ],
       "relations": {
         "supersedes": [],

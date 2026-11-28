@@ -24,7 +24,9 @@ def main() -> None:
         "status_normalized", "implementedIn", "swift_versions", "flags",
         "area", "areas", "relations", "authors", "review_manager",
         "summary", "motivation", "proposed_solution", "source_url",
-        "source_urls", "source",
+        "source_urls", "source", "upcomingFeatureFlag", "experimentalFlag",
+        "featuresDefEntry", "stdlibAvailability", "supersedes",
+        "supersededBy", "dependsOn", "reviewThreads", "decisionNotes", "sources",
     }
     if len(records) != 569:
         fail(f"se esperaban 569 propuestas canónicas, se encontraron {len(records)}")
@@ -35,6 +37,11 @@ def main() -> None:
     allowed_statuses = {
         "implemented", "accepted", "active-review", "rejected", "withdrawn",
         "returned-for-revision", "expired", "previewing", "other", "metadata-missing",
+    }
+    allowed_areas = {
+        "ownership", "nonescapable", "span", "concurrency", "memory-safety",
+        "interop-c", "interop-cxx", "generics", "macros", "typed-throws",
+        "syntax", "stdlib", "package-manager", "testing", "embedded", "other",
     }
 
     numbers = [record["number"] for record in records]
@@ -55,6 +62,13 @@ def main() -> None:
             fail(f"SE-{record['number']:04d}: status no permitido: {record['status']}")
         if record["status_original"] is not None and not isinstance(record["status_original"], str):
             fail(f"SE-{record['number']:04d}: status_original inválido")
+        if record["area"] not in allowed_areas:
+            fail(f"SE-{record['number']:04d}: area no permitido: {record['area']}")
+        if not isinstance(record["areas"], list) or not set(record["areas"]).issubset(allowed_areas):
+            fail(f"SE-{record['number']:04d}: areas contiene valores no permitidos")
+        for field in ("supersedes", "supersededBy", "dependsOn", "reviewThreads", "decisionNotes", "sources"):
+            if not isinstance(record[field], list):
+                fail(f"SE-{record['number']:04d}: {field} debe ser array")
         if record["source_url"] not in record["source_urls"]:
             fail(f"SE-{record['number']:04d}: source_url no aparece en source_urls")
         source = record["source"]
@@ -77,7 +91,9 @@ def main() -> None:
     ]
     exact_files += [ROOT / "timeline" / f"{version}.md" for version in ("6.0", "6.1", "6.2", "6.3", "6.4", "6.5")]
     exact_files += [ROOT / "areas" / f"{area}.md" for area in (
-        "systems-frameworks", "standard-library", "language-compiler", "swiftpm-tooling", "interop-platform",
+        "ownership", "nonescapable", "span", "concurrency", "memory-safety",
+        "interop-c", "interop-cxx", "generics", "macros", "typed-throws",
+        "syntax", "stdlib", "package-manager", "testing", "embedded", "other",
     )]
     exact_files += [ROOT / "probes" / "qualifying-implemented-features.json"]
     missing = [str(path.relative_to(ROOT)) for path in exact_files if not path.is_file()]
@@ -111,6 +127,13 @@ def main() -> None:
         fail("falta una entrada de probe para alguna propuesta elegible")
     if len(qualifying["proposals"]) != qualifying["count"]:
         fail("qualifying-implemented-features count no coincide")
+    if len(probe_ids) != 154:
+        fail(f"se esperan 154 entradas de probe elegibles, se encontraron {len(probe_ids)}")
+    for probe in probe_manifest["probes"]:
+        if "fragment" not in probe or "fragment_status" not in probe:
+            fail(f"{probe['proposal']}: faltan fragment/fragment_status")
+        if probe["fragment"] is not None and not (ROOT / probe["fragment"].removeprefix("swift-atlas/")).is_file():
+            fail(f"{probe['proposal']}: fragment declarado pero no existe")
 
     print("OK: 569 propuestas canónicas; 0 números SE duplicados")
     print("OK: campos obligatorios, SHAs fuente y rutas exactas")

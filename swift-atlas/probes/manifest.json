@@ -2,42 +2,9 @@
   "toolchain": "Swift 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
   "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
   "qualifying_count": 154,
-  "executed_probe_count": 6,
-  "limitations": "Qualifying implementations from Swift 5.9 onward are represented individually. Only standalone snippets with a verified Swift 6.4.2 execution receive passed/failed; unmatched toolchains and proposals without reproducible standalone snippets remain explicit limitations.",
+  "executed_probe_count": 3,
+  "limitations": "Only SE-0413, SE-0446 and SE-0447 have verified Swift fragments in this snapshot. The remaining qualifying entries have no standalone fragment or matching toolchain and are explicit limitations, not verified probes.",
   "probes": [
-    {
-      "name": "se0296-async-await.swift",
-      "proposal": "SE-0296",
-      "source": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0296-async-await.md",
-      "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
-      "toolchain": "Swift 6.4.2",
-      "compile_status": "passed",
-      "exit_code": 0,
-      "output": null,
-      "command": "swiftc -swift-version 6 -typecheck swift-atlas/probes/se0296-async-await.swift"
-    },
-    {
-      "name": "se0304-concurrency.swift",
-      "proposal": "SE-0304",
-      "source": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0304-structured-concurrency.md",
-      "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
-      "toolchain": "Swift 6.4.2",
-      "compile_status": "passed",
-      "exit_code": 0,
-      "output": null,
-      "command": "swiftc -swift-version 6 -typecheck swift-atlas/probes/se0304-concurrency.swift"
-    },
-    {
-      "name": "se0335-existential-any.swift",
-      "proposal": "SE-0335",
-      "source": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0335-existential-any.md",
-      "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
-      "toolchain": "Swift 6.4.2",
-      "compile_status": "passed",
-      "exit_code": 0,
-      "output": null,
-      "command": "swiftc -swift-version 6 -typecheck swift-atlas/probes/se0335-existential-any.swift"
-    },
     {
       "name": "se0413-typed-throws.swift",
       "proposal": "SE-0413",
@@ -45,6 +12,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "Swift 6.4.2",
       "compile_status": "passed",
+      "fragment": "swift-atlas/probes/se0413-typed-throws.swift",
+      "fragment_status": "verified-passed",
       "exit_code": 0,
       "output": null,
       "command": "swiftc -swift-version 6 -typecheck swift-atlas/probes/se0413-typed-throws.swift"
@@ -56,6 +25,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "Swift 6.4.2",
       "compile_status": "failed",
+      "fragment": "swift-atlas/probes/se0446-nonescapable.swift",
+      "fragment_status": "verified-failed",
       "exit_code": 1,
       "output": "/Users/juanpablosalgadoortega/Developer/Android/copilot-worktrees/swift-evolution/ps1xn-crispy-pancake/swift-atlas/probes/se0446-nonescapable.swift:2:8: error: an implicit initializer cannot return a ~Escapable result\n1 | // SE-0446\n2 | struct NotEscapable: ~Escapable {}\n  |        `- error: an implicit initializer cannot return a ~Escapable result\n3 |",
       "command": "swiftc -swift-version 6 -typecheck swift-atlas/probes/se0446-nonescapable.swift"
@@ -67,6 +38,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "Swift 6.4.2",
       "compile_status": "passed",
+      "fragment": "swift-atlas/probes/se0447-span.swift",
+      "fragment_status": "verified-passed",
       "exit_code": 0,
       "output": null,
       "command": "swiftc -swift-version 6 -typecheck swift-atlas/probes/se0447-span.swift"
@@ -78,6 +51,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -89,6 +64,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -100,6 +77,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -111,6 +90,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -122,6 +103,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -133,6 +116,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -144,6 +129,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -155,6 +142,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -166,6 +155,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -177,6 +168,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -188,6 +181,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -199,6 +194,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -210,6 +207,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -221,6 +220,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -232,6 +233,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -243,6 +246,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -254,6 +259,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -265,6 +272,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -276,6 +285,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -287,6 +298,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -298,6 +311,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -309,6 +324,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -320,6 +337,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -331,6 +350,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -342,6 +363,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -353,6 +376,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -364,6 +389,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -375,6 +402,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -386,6 +415,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -397,6 +428,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -408,6 +441,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -419,6 +454,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -430,6 +467,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -441,6 +480,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -452,6 +493,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -463,6 +506,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -474,6 +519,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -485,6 +532,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -496,6 +545,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -507,6 +558,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -518,6 +571,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -529,6 +584,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -540,6 +597,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -551,6 +610,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -562,6 +623,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -573,6 +636,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -584,6 +649,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -595,6 +662,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -606,6 +675,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -617,6 +688,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -628,6 +701,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -639,6 +714,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -650,6 +727,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -661,6 +740,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -672,6 +753,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -683,6 +766,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -694,6 +779,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -705,6 +792,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -716,6 +805,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -727,6 +818,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -738,6 +831,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -749,6 +844,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -760,6 +857,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -771,6 +870,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -782,6 +883,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -793,6 +896,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -804,6 +909,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -815,6 +922,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -826,6 +935,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -837,6 +948,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -848,6 +961,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -859,6 +974,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -870,6 +987,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -881,6 +1000,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -892,6 +1013,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -903,6 +1026,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -914,6 +1039,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -925,6 +1052,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -936,6 +1065,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -947,6 +1078,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -958,6 +1091,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -969,6 +1104,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -980,6 +1117,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -991,6 +1130,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1002,6 +1143,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1013,6 +1156,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1024,6 +1169,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1035,6 +1182,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1046,6 +1195,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1057,6 +1208,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1068,6 +1221,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1079,6 +1234,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1090,6 +1247,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1101,6 +1260,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1112,6 +1273,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1123,6 +1286,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1134,6 +1299,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1145,6 +1312,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1156,6 +1325,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1167,6 +1338,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1178,6 +1351,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1189,6 +1364,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1200,6 +1377,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1211,6 +1390,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1222,6 +1403,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1233,6 +1416,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1244,6 +1429,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1255,6 +1442,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1266,6 +1455,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1277,6 +1468,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1288,6 +1481,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1299,6 +1494,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1310,6 +1507,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1321,6 +1520,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1332,6 +1533,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1343,6 +1546,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1354,6 +1559,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1365,6 +1572,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1376,6 +1585,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1387,6 +1598,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1398,6 +1611,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1409,6 +1624,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1420,6 +1637,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1431,6 +1650,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1442,6 +1663,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1453,6 +1676,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1464,6 +1689,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1475,6 +1702,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1486,6 +1715,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1497,6 +1728,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1508,6 +1741,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1519,6 +1754,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1530,6 +1767,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1541,6 +1780,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1552,6 +1793,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1563,6 +1806,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1574,6 +1819,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1585,6 +1832,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1596,6 +1845,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1607,6 +1858,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1618,6 +1871,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1629,6 +1884,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1640,6 +1897,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1651,6 +1910,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1662,6 +1923,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1673,6 +1936,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1684,6 +1949,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1695,6 +1962,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1706,6 +1975,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1717,6 +1988,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null
@@ -1728,6 +2001,8 @@
       "source_commit": "58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060",
       "toolchain": "none",
       "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain",
       "exit_code": null,
       "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
       "command": null

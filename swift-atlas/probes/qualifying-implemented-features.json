@@ -8,7 +8,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0220-count-where.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0220-count-where.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0270",
@@ -16,7 +18,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0270-rangeset-and-collection-operations.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0270-rangeset-and-collection-operations.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0301",
@@ -24,7 +28,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0301-package-editing-commands.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0301-package-editing-commands.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0327",
@@ -32,7 +38,9 @@
       "implementedIn": [
         "5.10"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0327-actor-initializers.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0327-actor-initializers.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0364",
@@ -40,7 +48,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0364-retroactive-conformance-warning.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0364-retroactive-conformance-warning.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0366",
@@ -48,7 +58,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0366-move-function.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0366-move-function.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0371",
@@ -56,7 +68,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0371-isolated-synchronous-deinit.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0371-isolated-synchronous-deinit.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0374",
@@ -64,7 +78,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0374-clock-sleep-for.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0374-clock-sleep-for.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0377",
@@ -72,7 +88,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0377-parameter-ownership-modifiers.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0377-parameter-ownership-modifiers.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0380",
@@ -80,7 +98,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0380-if-switch-expressions.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0380-if-switch-expressions.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0381",
@@ -88,7 +108,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0381-task-group-discard-results.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0381-task-group-discard-results.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0382",
@@ -96,7 +118,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0382-expression-macros.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0382-expression-macros.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0383",
@@ -104,7 +128,9 @@
       "implementedIn": [
         "5.10"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0383-deprecate-uiapplicationmain-and-nsapplicationmain.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0383-deprecate-uiapplicationmain-and-nsapplicationmain.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0384",
@@ -112,7 +138,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0384-importing-forward-declared-objc-interfaces-and-protocols.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0384-importing-forward-declared-objc-interfaces-and-protocols.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0386",
@@ -120,7 +148,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0386-package-access-modifier.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0386-package-access-modifier.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0387",
@@ -128,7 +158,9 @@
       "implementedIn": [
         "6.1"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0387-cross-compilation-destinations.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0387-cross-compilation-destinations.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0388",
@@ -136,7 +168,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0388-async-stream-factory.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0388-async-stream-factory.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0389",
@@ -144,7 +178,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0389-attached-macros.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0389-attached-macros.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0390",
@@ -152,7 +188,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0390-noncopyable-structs-and-enums.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0390-noncopyable-structs-and-enums.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0391",
@@ -160,7 +198,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0391-package-registry-publish.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0391-package-registry-publish.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0392",
@@ -168,7 +208,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0392-custom-actor-executors.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0392-custom-actor-executors.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0393",
@@ -176,7 +218,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0393-parameter-packs.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0393-parameter-packs.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0394",
@@ -184,7 +228,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0394-swiftpm-expression-macros.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0394-swiftpm-expression-macros.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0395",
@@ -192,7 +238,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0395-observability.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0395-observability.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0396",
@@ -200,7 +248,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0396-never-codable.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0396-never-codable.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0397",
@@ -208,7 +258,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0397-freestanding-declaration-macros.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0397-freestanding-declaration-macros.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0398",
@@ -216,7 +268,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0398-variadic-types.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0398-variadic-types.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0399",
@@ -224,7 +278,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0399-tuple-of-value-pack-expansion.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0399-tuple-of-value-pack-expansion.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0400",
@@ -232,7 +288,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0400-init-accessors.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0400-init-accessors.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0401",
@@ -240,7 +298,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0401-remove-property-wrapper-isolation.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0401-remove-property-wrapper-isolation.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0402",
@@ -248,7 +308,9 @@
       "implementedIn": [
         "5.9"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0402-extension-macros.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0402-extension-macros.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0404",
@@ -256,7 +318,9 @@
       "implementedIn": [
         "5.10"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0404-nested-protocols.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0404-nested-protocols.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0405",
@@ -264,7 +328,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0405-string-validating-initializers.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0405-string-validating-initializers.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0407",
@@ -272,7 +338,9 @@
       "implementedIn": [
         "5.9.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0407-member-macro-conformances.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0407-member-macro-conformances.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0408",
@@ -280,7 +348,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0408-pack-iteration.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0408-pack-iteration.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0409",
@@ -288,7 +358,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0409-access-level-on-imports.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0409-access-level-on-imports.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0410",
@@ -296,7 +368,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0410-atomics.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0410-atomics.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0411",
@@ -304,7 +378,9 @@
       "implementedIn": [
         "5.10"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0411-isolated-default-values.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0411-isolated-default-values.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0412",
@@ -312,7 +388,9 @@
       "implementedIn": [
         "5.10"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0412-strict-concurrency-for-global-variables.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0412-strict-concurrency-for-global-variables.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0413",
@@ -320,7 +398,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0413-typed-throws.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0413-typed-throws.md",
+      "fragment": "swift-atlas/probes/se0413-typed-throws.swift",
+      "fragment_status": "verified-passed"
     },
     {
       "id": "SE-0414",
@@ -328,7 +408,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0414-region-based-isolation.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0414-region-based-isolation.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0415",
@@ -336,7 +418,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0415-function-body-macros.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0415-function-body-macros.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0416",
@@ -344,7 +428,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0416-keypath-function-subtyping.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0416-keypath-function-subtyping.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0417",
@@ -352,7 +438,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0417-task-executor-preference.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0417-task-executor-preference.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0418",
@@ -360,7 +448,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0418-inferring-sendable-for-methods.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0418-inferring-sendable-for-methods.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0419",
@@ -368,7 +458,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0419-backtrace-api.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0419-backtrace-api.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0420",
@@ -376,7 +468,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0420-inheritance-of-actor-isolation.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0420-inheritance-of-actor-isolation.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0421",
@@ -384,7 +478,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0421-generalize-async-sequence.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0421-generalize-async-sequence.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0422",
@@ -392,7 +488,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0422-caller-side-default-argument-macro-expression.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0422-caller-side-default-argument-macro-expression.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0423",
@@ -400,7 +498,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0423-dynamic-actor-isolation.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0423-dynamic-actor-isolation.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0424",
@@ -408,7 +508,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0424-custom-isolation-checking-for-serialexecutor.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0424-custom-isolation-checking-for-serialexecutor.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0425",
@@ -416,7 +518,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0425-int128.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0425-int128.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0426",
@@ -424,7 +528,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0426-bitwise-copyable.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0426-bitwise-copyable.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0427",
@@ -432,7 +538,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0427-noncopyable-generics.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0427-noncopyable-generics.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0428",
@@ -440,7 +548,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0428-resolve-distributed-actor-protocols.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0428-resolve-distributed-actor-protocols.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0429",
@@ -448,7 +558,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0429-partial-consumption.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0429-partial-consumption.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0430",
@@ -456,7 +568,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0430-transferring-parameters-and-results.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0430-transferring-parameters-and-results.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0431",
@@ -464,7 +578,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0431-isolated-any-functions.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0431-isolated-any-functions.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0432",
@@ -472,7 +588,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0432-noncopyable-switch.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0432-noncopyable-switch.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0433",
@@ -480,7 +598,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0433-mutex.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0433-mutex.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0434",
@@ -488,7 +608,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0434-global-actor-isolated-types-usability.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0434-global-actor-isolated-types-usability.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0435",
@@ -496,7 +618,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0435-swiftpm-per-target-swift-language-version-setting.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0435-swiftpm-per-target-swift-language-version-setting.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0436",
@@ -504,7 +628,9 @@
       "implementedIn": [
         "6.1"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0436-objc-implementation.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0436-objc-implementation.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0437",
@@ -512,7 +638,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0437-noncopyable-stdlib-primitives.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0437-noncopyable-stdlib-primitives.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0438",
@@ -520,7 +648,9 @@
       "implementedIn": [
         "6.1"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0438-metatype-keypath.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0438-metatype-keypath.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0439",
@@ -528,7 +658,9 @@
       "implementedIn": [
         "6.1"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0439-trailing-comma-lists.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0439-trailing-comma-lists.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0440",
@@ -536,7 +668,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0440-debug-description-macro.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0440-debug-description-macro.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0441",
@@ -544,7 +678,9 @@
       "implementedIn": [
         "6.1"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0441-formalize-language-mode-terminology.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0441-formalize-language-mode-terminology.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0442",
@@ -552,7 +688,9 @@
       "implementedIn": [
         "6.1"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0442-allow-taskgroup-childtaskresult-type-to-be-inferred.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0442-allow-taskgroup-childtaskresult-type-to-be-inferred.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0443",
@@ -560,7 +698,9 @@
       "implementedIn": [
         "6.1"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0443-warning-control-flags.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0443-warning-control-flags.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0444",
@@ -568,7 +708,9 @@
       "implementedIn": [
         "6.1"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0444-member-import-visibility.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0444-member-import-visibility.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0445",
@@ -576,7 +718,9 @@
       "implementedIn": [
         "6.1"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0445-string-index-printing.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0445-string-index-printing.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0446",
@@ -584,7 +728,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0446-non-escapable.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0446-non-escapable.md",
+      "fragment": "swift-atlas/probes/se0446-nonescapable.swift",
+      "fragment_status": "verified-failed"
     },
     {
       "id": "SE-0447",
@@ -592,7 +738,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0447-span-access-shared-contiguous-storage.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0447-span-access-shared-contiguous-storage.md",
+      "fragment": "swift-atlas/probes/se0447-span.swift",
+      "fragment_status": "verified-passed"
     },
     {
       "id": "SE-0449",
@@ -600,7 +748,9 @@
       "implementedIn": [
         "6.1"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0449-nonisolated-for-global-actor-cutoff.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0449-nonisolated-for-global-actor-cutoff.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0450",
@@ -608,7 +758,9 @@
       "implementedIn": [
         "6.1"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0450-swiftpm-package-traits.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0450-swiftpm-package-traits.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0451",
@@ -616,7 +768,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0451-escaped-identifiers.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0451-escaped-identifiers.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0452",
@@ -624,7 +778,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0452-integer-generic-parameters.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0452-integer-generic-parameters.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0453",
@@ -632,7 +788,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0453-vector.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0453-vector.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0456",
@@ -640,7 +798,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0456-stdlib-span-properties.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0456-stdlib-span-properties.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0457",
@@ -648,7 +808,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0457-duration-attosecond-represenation.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0457-duration-attosecond-represenation.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0458",
@@ -656,7 +818,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0458-strict-memory-safety.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0458-strict-memory-safety.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0459",
@@ -664,7 +828,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0459-enumerated-collection.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0459-enumerated-collection.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0460",
@@ -672,7 +838,9 @@
       "implementedIn": [
         "6.3"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0460-specialized.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0460-specialized.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0461",
@@ -680,7 +848,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0461-async-function-isolation.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0461-async-function-isolation.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0462",
@@ -688,7 +858,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0462-task-priority-escalation-apis.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0462-task-priority-escalation-apis.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0463",
@@ -696,7 +868,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0463-sendable-completion-handlers.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0463-sendable-completion-handlers.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0464",
@@ -704,7 +878,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0464-utf8span-safe-utf8-processing.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0464-utf8span-safe-utf8-processing.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0465",
@@ -712,7 +888,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0465-nonescapable-stdlib-primitives.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0465-nonescapable-stdlib-primitives.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0466",
@@ -720,7 +898,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0466-control-default-actor-isolation.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0466-control-default-actor-isolation.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0467",
@@ -728,7 +908,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0467-MutableSpan.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0467-MutableSpan.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0468",
@@ -736,7 +918,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0468-async-stream-continuation-hashable-conformance.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0468-async-stream-continuation-hashable-conformance.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0469",
@@ -744,7 +928,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0469-task-names.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0469-task-names.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0470",
@@ -752,7 +938,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0470-isolated-conformances.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0470-isolated-conformances.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0471",
@@ -760,7 +948,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0471-SerialExecutor-isIsolated.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0471-SerialExecutor-isIsolated.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0472",
@@ -768,7 +958,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0472-task-start-synchronously-on-caller-context.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0472-task-start-synchronously-on-caller-context.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0473",
@@ -776,7 +968,9 @@
       "implementedIn": [
         "6.3"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0473-clock-epochs.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0473-clock-epochs.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0475",
@@ -784,7 +978,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0475-observed.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0475-observed.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0476",
@@ -792,7 +988,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0476-abi-attr.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0476-abi-attr.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0477",
@@ -800,7 +998,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0477-default-interpolation-values.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0477-default-interpolation-values.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0480",
@@ -808,7 +1008,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0480-swiftpm-warning-control.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0480-swiftpm-warning-control.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0481",
@@ -816,7 +1018,9 @@
       "implementedIn": [
         "6.3"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0481-weak-let.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0481-weak-let.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0482",
@@ -824,7 +1028,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0482-swiftpm-static-library-binary-target-non-apple-platforms.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0482-swiftpm-static-library-binary-target-non-apple-platforms.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0483",
@@ -832,7 +1038,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0483-inline-array-sugar.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0483-inline-array-sugar.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0484",
@@ -840,7 +1048,9 @@
       "implementedIn": [
         "6.5"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0484-allow-additional-args-to-dynamicmemberlookup-subscripts.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0484-allow-additional-args-to-dynamicmemberlookup-subscripts.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0485",
@@ -848,7 +1058,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0485-outputspan.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0485-outputspan.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0486",
@@ -856,7 +1068,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0486-adoption-tooling-for-swift-features.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0486-adoption-tooling-for-swift-features.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0487",
@@ -864,7 +1078,9 @@
       "implementedIn": [
         "6.2.3"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0487-extensible-enums.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0487-extensible-enums.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0488",
@@ -872,7 +1088,9 @@
       "implementedIn": [
         "6.2"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0488-extracting.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0488-extracting.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0489",
@@ -880,7 +1098,9 @@
       "implementedIn": [
         "6.3"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0489-codable-error-printing.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0489-codable-error-printing.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0491",
@@ -888,7 +1108,9 @@
       "implementedIn": [
         "6.3"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0491-module-selectors.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0491-module-selectors.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0492",
@@ -896,7 +1118,9 @@
       "implementedIn": [
         "6.3"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0492-section-control.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0492-section-control.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0493",
@@ -904,7 +1128,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0493-defer-async.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0493-defer-async.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0494",
@@ -912,7 +1138,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0494-add-is-identical-methods.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0494-add-is-identical-methods.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0495",
@@ -920,7 +1148,9 @@
       "implementedIn": [
         "6.3"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0495-cdecl.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0495-cdecl.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0496",
@@ -928,7 +1158,9 @@
       "implementedIn": [
         "6.3"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0496-inline-always.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0496-inline-always.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0497",
@@ -936,7 +1168,9 @@
       "implementedIn": [
         "6.3"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0497-definition-visibility.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0497-definition-visibility.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0498",
@@ -944,7 +1178,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0498-runtime-demangle.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0498-runtime-demangle.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0499",
@@ -952,7 +1188,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0499-support-non-copyable-simple-protocols.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0499-support-non-copyable-simple-protocols.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0501",
@@ -960,7 +1198,9 @@
       "implementedIn": [
         "6.5"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0501-swiftpm-html-coverage-report.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0501-swiftpm-html-coverage-report.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0502",
@@ -968,7 +1208,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0502-exclude-private-from-memberwise-init.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0502-exclude-private-from-memberwise-init.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0503",
@@ -976,7 +1218,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0503-suppressed-associated-types.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0503-suppressed-associated-types.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0504",
@@ -984,7 +1228,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0504-task-cancellation-shields.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0504-task-cancellation-shields.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0506",
@@ -992,7 +1238,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0506-advanced-observation-tracking.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0506-advanced-observation-tracking.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0507",
@@ -1000,7 +1248,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0507-borrow-accessors.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0507-borrow-accessors.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0508",
@@ -1008,7 +1258,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0508-array-expression-trailing-closures.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0508-array-expression-trailing-closures.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0509",
@@ -1016,7 +1268,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0509-swift-sboms-via-swiftpm.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0509-swift-sboms-via-swiftpm.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0511",
@@ -1024,7 +1278,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0511-swiftpm-add-target-plugin.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0511-swiftpm-add-target-plugin.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0512",
@@ -1032,7 +1288,9 @@
       "implementedIn": [
         "6.0"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0512-withlockifavailable-cannot-spuriously-fail.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0512-withlockifavailable-cannot-spuriously-fail.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0514",
@@ -1040,7 +1298,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0514-hashable-conformance-for-dictionarykeys-collectionofone-emptycollection.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0514-hashable-conformance-for-dictionarykeys-collectionofone-emptycollection.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0516",
@@ -1048,7 +1308,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0516-borrowing-sequence.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0516-borrowing-sequence.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0517",
@@ -1056,7 +1318,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0517-uniquebox.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0517-uniquebox.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0518",
@@ -1064,7 +1328,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0518-tilde-sendable.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0518-tilde-sendable.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0519",
@@ -1072,7 +1338,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0519-ref-mutableref-types.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0519-ref-mutableref-types.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0520",
@@ -1080,7 +1348,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0520-discardableresult-task-initializers.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0520-discardableresult-task-initializers.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0521",
@@ -1088,7 +1358,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0521-improved-optional-opaque-and-any.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0521-improved-optional-opaque-and-any.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0522",
@@ -1096,7 +1368,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0522-source-warning-control.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0522-source-warning-control.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0523",
@@ -1104,7 +1378,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0523-hashable-unownedtask-executor.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0523-hashable-unownedtask-executor.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0524",
@@ -1112,7 +1388,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0524-span-temporary-allocation.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0524-span-temporary-allocation.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0525",
@@ -1120,7 +1398,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0525-rawspan-safe-loading-api.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0525-rawspan-safe-loading-api.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0527",
@@ -1128,7 +1408,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0527-rigidarray-uniquearray.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0527-rigidarray-uniquearray.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0528",
@@ -1136,7 +1418,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0528-noncopyable-continuation.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0528-noncopyable-continuation.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0530",
@@ -1144,7 +1428,9 @@
       "implementedIn": [
         "6.4"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0530-async-result-support.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0530-async-result-support.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0535",
@@ -1152,7 +1438,9 @@
       "implementedIn": [
         "6.5"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0535-global-mirrors-configuration-cli.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0535-global-mirrors-configuration-cli.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0536",
@@ -1160,7 +1448,9 @@
       "implementedIn": [
         "6.5"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0536-registry-search.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0536-registry-search.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0537",
@@ -1168,7 +1458,9 @@
       "implementedIn": [
         "6.5"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0537-function-sections.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0537-function-sections.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0540",
@@ -1176,7 +1468,9 @@
       "implementedIn": [
         "6.5"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0540-default-target-settings.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0540-default-target-settings.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0541",
@@ -1184,7 +1478,9 @@
       "implementedIn": [
         "6.5"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0541-flexible-swift-c-interoperability-for-packages.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0541-flexible-swift-c-interoperability-for-packages.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0543",
@@ -1192,7 +1488,9 @@
       "implementedIn": [
         "6.5"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0543-inline-array-hashable.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0543-inline-array-hashable.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0545",
@@ -1200,7 +1498,9 @@
       "implementedIn": [
         "6.5"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0545-build-debugging-options.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0545-build-debugging-options.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0547",
@@ -1208,7 +1508,9 @@
       "implementedIn": [
         "6.5"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0547-swiftpm-compilation-caching.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0547-swiftpm-compilation-caching.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0548",
@@ -1216,7 +1518,9 @@
       "implementedIn": [
         "6.5"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0548-resign-remote-id.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0548-resign-remote-id.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0551",
@@ -1224,7 +1528,9 @@
       "implementedIn": [
         "6.5"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0551-span-of-one.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0551-span-of-one.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     },
     {
       "id": "SE-0552",
@@ -1232,7 +1538,9 @@
       "implementedIn": [
         "6.5"
       ],
-      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0552-float-pi-rounding.md"
+      "source_url": "https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals/0552-float-pi-rounding.md",
+      "fragment": null,
+      "fragment_status": "no-snippet-or-toolchain"
     }
   ]
 }

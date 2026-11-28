@@ -24,7 +24,17 @@
     "proposed_solution",
     "source_url",
     "source_urls",
-    "source"
+    "source",
+    "upcomingFeatureFlag",
+    "experimentalFlag",
+    "featuresDefEntry",
+    "stdlibAvailability",
+    "supersedes",
+    "supersededBy",
+    "dependsOn",
+    "reviewThreads",
+    "decisionNotes",
+    "sources"
   ],
   "properties": {
     "id": {
@@ -111,18 +121,46 @@
     "area": {
       "type": "string",
       "enum": [
-        "systems-frameworks",
-        "standard-library",
-        "language-compiler",
-        "swiftpm-tooling",
-        "interop-platform",
+        "ownership",
+        "nonescapable",
+        "span",
+        "concurrency",
+        "memory-safety",
+        "interop-c",
+        "interop-cxx",
+        "generics",
+        "macros",
+        "typed-throws",
+        "syntax",
+        "stdlib",
+        "package-manager",
+        "testing",
+        "embedded",
         "other"
       ]
     },
     "areas": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "enum": [
+          "ownership",
+          "nonescapable",
+          "span",
+          "concurrency",
+          "memory-safety",
+          "interop-c",
+          "interop-cxx",
+          "generics",
+          "macros",
+          "typed-throws",
+          "syntax",
+          "stdlib",
+          "package-manager",
+          "testing",
+          "embedded",
+          "other"
+        ]
       }
     },
     "relations": {
@@ -151,6 +189,70 @@
             "type": "string"
           }
         }
+      }
+    },
+    "upcomingFeatureFlag": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "experimentalFlag": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "featuresDefEntry": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "stdlibAvailability": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "supersededBy": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dependsOn": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reviewThreads": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "decisionNotes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
       }
     },
     "authors": {

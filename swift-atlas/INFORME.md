@@ -14,8 +14,9 @@ El corpus fuente quedó fijado al SHA principal [`58a97fabc7233f58af6b8a1e8d3d5a
 - Estados normalizados con valores con guiones: accepted=24, active-review=9, expired=2, implemented=466, previewing=1, rejected=37, returned-for-revision=23, withdrawn=7.
 - Campos nuevos validados: `id`, `implementedIn`, `flags`, `area`, `areas`, `relations`, `source_url` y `source_urls`.
 - Propuestas implementadas desde Swift 5.9: **154**. El manifest contiene una entrada por cada una.
-- Entradas de probe totales: **157** (154 elegibles más 3 probes generales adicionales). Ejecuciones Swift 6.4.2: **6**; pasan 5 y falla 1.
-- Entradas sin compilación verificable: **151**. Estas quedan como limitaciones explícitas por ausencia de snippet reproducible o toolchain de la rama; no se registran como exitosas.
+- Entradas de probe elegibles: **154**. Solo **3** contienen fragmentos Swift ejecutados: SE-0413 pasa, SE-0447 pasa y SE-0446 falla. Las otras **151** no tienen fragmento verificable ni toolchain correspondiente y quedan como limitaciones explícitas, no como probes ejecutados.
+- Campos solicitados incorporados: `upcomingFeatureFlag`, `experimentalFlag`, `featuresDefEntry`, `stdlibAvailability`, `supersedes`, `supersededBy`, `dependsOn`, `reviewThreads`, `decisionNotes` y `sources`.
+- Enum exacto de área incorporado: ownership, nonescapable, span, concurrency, memory-safety, interop-c, interop-cxx, generics, macros, typed-throws, syntax, stdlib, package-manager, testing, embedded y other.
 
 ## Incertidumbres
 

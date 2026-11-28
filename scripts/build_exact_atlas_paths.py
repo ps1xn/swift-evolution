@@ -64,11 +64,21 @@ def normalize_status(status: str | None) -> str:
 def classify_area(title: str, filename: str, summary: str | None) -> tuple[str, list[str]]:
     haystack = " ".join((title, filename, summary or "")).lower()
     rules = [
-        ("systems-frameworks", ("concurr", "actor", "sendable", "memory", "unsafe", "pointer", "span", "nonescapable", "noncopyable", "embedded", "cinterop", "cdecl", "atomic", "mutex", "runtime")),
-        ("standard-library", ("stdlib", "collection", "sequence", "array", "dictionary", "string", "character", "integer", "floating", "result", "codable", "range", "hashable", "regex", "duration", "clock")),
-        ("language-compiler", ("compiler", "syntax", "generic", "macro", "opaque", "existential", "property", "subscript", "closure", "parameter", "enum", "attribute", "availability")),
-        ("swiftpm-tooling", ("package", "swiftpm", "build", "plugin", "registry", "dependency", "target", "compilation", "manifest", "command")),
-        ("interop-platform", ("objective-c", "foundation", "c++", "interop", "import", "platform", "deployment", "cross-compilation", "linux", "apple")),
+        ("ownership", ("owning", "consuming", "borrowing", "inout", "ownership", "consume")),
+        ("nonescapable", ("nonescapable", "~escapable", "escape", "lifetime")),
+        ("span", ("span", "contiguous storage", "rawspan", "outputspan")),
+        ("concurrency", ("concurr", "async", "actor", "task", "sendable", "isolation", "executor")),
+        ("memory-safety", ("memory safety", "unsafe", "pointer", "strictmemorysafety", "exclusive access")),
+        ("interop-c", ("objective-c", " c interop", "cinterop", "cdecl")),
+        ("interop-cxx", ("c++", "cxx", "swift/c++")),
+        ("generics", ("generic", "parameter pack", "constrained existential", "primary associated")),
+        ("macros", ("macro", "metaprogramming")),
+        ("typed-throws", ("typed throws", "throws(", "throws type")),
+        ("syntax", ("syntax", "keyword", "expression", "initializer", "subscript", "attribute")),
+        ("stdlib", ("stdlib", "standard library", "collection", "sequence", "array", "dictionary", "string", "character", "integer", "floating", "result", "codable", "range", "hashable", "regex", "duration", "clock")),
+        ("package-manager", ("package", "swiftpm", "registry", "dependency", "target", "manifest", "plugin")),
+        ("testing", ("testing", "test", "swift-testing")),
+        ("embedded", ("embedded", "embedded swift")),
     ]
     matches = [name for name, terms in rules if any(term in haystack for term in terms)]
     if not matches:
@@ -86,6 +96,23 @@ def extract_flags(text: str) -> list[str]:
     for pattern in patterns:
         flags.update(re.findall(pattern, text))
     return sorted(flags)
+
+
+def upcoming_feature_flag(text: str) -> str | None:
+    match = re.search(r"`(-enable-upcoming-feature[^`]*)`|UpcomingFeature\(([^)]+)\)", text)
+    if not match:
+        return None
+    return match.group(1) or match.group(2)
+
+
+def experimental_flag(text: str) -> str | None:
+    match = re.search(r"`(-enable-experimental-[^`]*)`", text)
+    return match.group(1) if match else None
+
+
+def features_def_entry(text: str) -> str | None:
+    match = re.search(r"(?:Feature|features)\.json[^`\n]*|`([A-Za-z][A-Za-z0-9_-]*Feature)`", text, re.I)
+    return match.group(0) if match else None
 
 
 def write(path: Path, payload) -> None:
@@ -132,6 +159,10 @@ def parse(path: Path, commit: str) -> dict:
     source_url = f"https://github.com/swiftlang/swift-evolution/blob/{commit}/proposals/{path.name}"
     raw_flags = extract_flags(text)
     status_normalized = normalize_status(status)
+    review_urls = re.findall(r"https://forums\.swift\.org/[^\s)\]]+", review_match.group(1) if review_match else "")
+    previous_revision = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", text[text.lower().find("previous revision"):text.lower().find("previous revision")+500]) if "previous revision" in text.lower() else []
+    supersedes = [url for name, url in previous_revision]
+    stdlib_availability = versions if ("standard library" in text.lower() or "stdlib" in text.lower()) else None
     return {
         "id": f"SE-{number:04d}",
         "number": number,
@@ -146,6 +177,16 @@ def parse(path: Path, commit: str) -> dict:
         "flags": raw_flags,
         "area": primary_area,
         "areas": areas,
+        "upcomingFeatureFlag": upcoming_feature_flag(text),
+        "experimentalFlag": experimental_flag(text),
+        "featuresDefEntry": features_def_entry(text),
+        "stdlibAvailability": stdlib_availability,
+        "supersedes": supersedes,
+        "supersededBy": [],
+        "dependsOn": [],
+        "reviewThreads": sorted(set(review_urls)),
+        "decisionNotes": [status] if status else [],
+        "sources": [source_url],
         "relations": {
             "supersedes": [],
             "supersededBy": [],
@@ -243,7 +284,9 @@ def main() -> None:
             "status_normalized", "implementedIn", "swift_versions", "flags",
             "area", "areas", "relations", "authors", "review_manager",
             "summary", "motivation", "proposed_solution", "source_url",
-            "source_urls", "source",
+            "source_urls", "source", "upcomingFeatureFlag", "experimentalFlag",
+            "featuresDefEntry", "stdlibAvailability", "supersedes",
+            "supersededBy", "dependsOn", "reviewThreads", "decisionNotes", "sources",
         ],
         "properties": {
             "id": {"type": "string", "pattern": "^SE-[0-9]{4}$"},
@@ -263,8 +306,8 @@ def main() -> None:
             "implementedIn": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]+(?:\\.[0-9]+)*$"}},
             "swift_versions": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]+(?:\\.[0-9]+)*$"}},
             "flags": {"type": "array", "items": {"type": "string"}},
-            "area": {"type": "string", "enum": ["systems-frameworks", "standard-library", "language-compiler", "swiftpm-tooling", "interop-platform", "other"]},
-            "areas": {"type": "array", "items": {"type": "string"}},
+            "area": {"type": "string", "enum": ["ownership", "nonescapable", "span", "concurrency", "memory-safety", "interop-c", "interop-cxx", "generics", "macros", "typed-throws", "syntax", "stdlib", "package-manager", "testing", "embedded", "other"]},
+            "areas": {"type": "array", "items": {"type": "string", "enum": ["ownership", "nonescapable", "span", "concurrency", "memory-safety", "interop-c", "interop-cxx", "generics", "macros", "typed-throws", "syntax", "stdlib", "package-manager", "testing", "embedded", "other"]}},
             "relations": {
                 "type": "object",
                 "required": ["supersedes", "supersededBy", "related"],
@@ -274,6 +317,16 @@ def main() -> None:
                     "related": {"type": "array", "items": {"type": "string"}},
                 },
             },
+            "upcomingFeatureFlag": {"type": ["string", "null"]},
+            "experimentalFlag": {"type": ["string", "null"]},
+            "featuresDefEntry": {"type": ["string", "null"]},
+            "stdlibAvailability": {"type": ["array", "null"], "items": {"type": "string"}},
+            "supersedes": {"type": "array", "items": {"type": "string"}},
+            "supersededBy": {"type": "array", "items": {"type": "string"}},
+            "dependsOn": {"type": "array", "items": {"type": "string"}},
+            "reviewThreads": {"type": "array", "items": {"type": "string"}},
+            "decisionNotes": {"type": "array", "items": {"type": "string"}},
+            "sources": {"type": "array", "items": {"type": "string", "format": "uri"}},
             "authors": {"type": "array", "items": {"type": "object", "required": ["name", "url"]}},
             "review_manager": {"type": "array", "items": {"type": "object", "required": ["name", "url"]}},
             "implementation": {"type": ["string", "null"]},
@@ -351,11 +404,22 @@ def main() -> None:
     write(ATLAS / "timeline" / "5.x-resumen.md", "\n".join(lines))
 
     area_rules = {
-        "systems-frameworks": ("concurr", "actor", "sendable", "memory", "unsafe", "pointer", "span", "nonescapable", "noncopyable", "embedded", "cinterop", "cdecl", "atomic", "mutex", "runtime"),
-        "standard-library": ("stdlib", "collection", "sequence", "array", "dictionary", "string", "character", "integer", "floating", "result", "codable", "range", "hashable", "regex", "duration", "clock"),
-        "language-compiler": ("compiler", "syntax", "generic", "macro", "opaque", "existential", "property", "subscript", "closure", "parameter", "enum", "attribute", "availability"),
-        "swiftpm-tooling": ("package", "swiftpm", "build", "plugin", "registry", "dependency", "target", "compilation", "manifest", "command"),
-        "interop-platform": ("objective-c", "foundation", "c++", "interop", "import", "platform", "deployment", "cross-compilation", "linux", "apple"),
+        "ownership": ("owning", "consuming", "borrowing", "inout", "ownership", "consume"),
+        "nonescapable": ("nonescapable", "~escapable", "escape", "lifetime"),
+        "span": ("span", "contiguous storage", "rawspan", "outputspan"),
+        "concurrency": ("concurr", "async", "actor", "task", "sendable", "isolation", "executor"),
+        "memory-safety": ("memory safety", "unsafe", "pointer", "strictmemorysafety", "exclusive access"),
+        "interop-c": ("objective-c", "c interop", "cinterop", "cdecl"),
+        "interop-cxx": ("c++", "cxx", "swift/c++"),
+        "generics": ("generic", "parameter pack", "constrained existential", "primary associated"),
+        "macros": ("macro", "metaprogramming"),
+        "typed-throws": ("typed throws", "throws(", "throws type"),
+        "syntax": ("syntax", "keyword", "expression", "initializer", "subscript", "attribute"),
+        "stdlib": ("stdlib", "standard library", "collection", "sequence", "array", "dictionary", "string", "character", "integer", "floating", "result", "codable", "range", "hashable", "regex", "duration", "clock"),
+        "package-manager": ("package", "swiftpm", "registry", "dependency", "target", "manifest", "plugin"),
+        "testing": ("testing", "test", "swift-testing"),
+        "embedded": ("embedded", "embedded swift"),
+        "other": (),
     }
     (ATLAS / "areas").mkdir(parents=True, exist_ok=True)
     for area, terms in area_rules.items():
@@ -364,6 +428,9 @@ def main() -> None:
             for term in terms
         )]
         content = [f"# {area}", "", f"Clasificación reproducible por palabras clave: **{len(matches)} propuestas**.", ""]
+        if area == "other" or not matches:
+            content.append("**No confirmado:** no hay evidencia textual suficiente en el corpus extraído para afirmar una cobertura independiente.")
+            content.append("")
         for record in sorted(matches, key=lambda item: item["number"], reverse=True):
             content.append(f"- [SE-{record['number']:04d}: {record['title']}]({record['source']['url']}#L1)")
         write(ATLAS / "areas" / f"{area}.md", "\n".join(content))
@@ -408,25 +475,6 @@ def main() -> None:
     probes_dir = ATLAS / "probes"
     probes_dir.mkdir(parents=True, exist_ok=True)
     probe_sources = {
-        "se0296-async-await.swift": (
-            "// SE-0296",
-            "func load() async -> Int { 1 }",
-            "func mainProbe() async { let value = await load(); _ = value }",
-        ),
-        "se0304-concurrency.swift": (
-            "// SE-0304",
-            "func probeTasks() async throws {",
-            "  await withTaskGroup(of: Int.self) { group in",
-            "    group.addTask { 1 }",
-            "    _ = await group.next()",
-            "  }",
-            "}",
-        ),
-        "se0335-existential-any.swift": (
-            "// SE-0335",
-            "protocol ProbeProtocol {}",
-            "func useAny(_ value: any ProbeProtocol) {}",
-        ),
         "se0413-typed-throws.swift": (
             "// SE-0413",
             "enum ProbeError: Error {}",
@@ -454,13 +502,16 @@ def main() -> None:
         record = next((item for item in records if item["number"] == se_number), None)
         command = ["swiftc", "-swift-version", "6", "-typecheck", str(probes_dir / filename)]
         result = subprocess.run(command, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+        compile_status = "passed" if result.returncode == 0 else "failed"
         probe_manifest.append({
             "name": filename,
             "proposal": f"SE-{se_number:04d}" if se_number else None,
             "source": record["source"]["url"] if record else None,
             "source_commit": commit,
             "toolchain": "Swift 6.4.2",
-            "compile_status": "passed" if result.returncode == 0 else "failed",
+            "compile_status": compile_status,
+            "fragment": f"swift-atlas/probes/{filename}",
+            "fragment_status": f"verified-{compile_status}",
             "exit_code": result.returncode,
             "output": result.stdout.strip() if result.stdout.strip() else None,
             "command": f"swiftc -swift-version 6 -typecheck swift-atlas/probes/{filename}",
@@ -484,6 +535,8 @@ def main() -> None:
                     "source_commit": commit,
                     "toolchain": "none",
                     "compile_status": "limitation-no-reproducible-snippet-or-toolchain",
+                    "fragment": None,
+                    "fragment_status": "no-snippet-or-toolchain",
                     "exit_code": None,
                     "output": "No probe executable was generated: the proposal source does not provide a single reproducible standalone snippet, or a matching Swift 5.9-6.5 toolchain is unavailable.",
                     "command": None,
@@ -497,6 +550,8 @@ def main() -> None:
                 "title": record["title"],
                 "implementedIn": record["implementedIn"],
                 "source_url": record["source_url"],
+                "fragment": next((entry["fragment"] for entry in probe_manifest if entry["proposal"] == f"SE-{record['number']:04d}" and entry["fragment"] is not None), None),
+                "fragment_status": next((entry["fragment_status"] for entry in probe_manifest if entry["proposal"] == f"SE-{record['number']:04d}" and "fragment_status" in entry), "no-snippet-or-toolchain"),
             }
             for record in qualifying
         ],
@@ -505,8 +560,8 @@ def main() -> None:
         "toolchain": "Swift 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
         "source_commit": commit,
         "qualifying_count": len(qualifying),
-        "executed_probe_count": 6,
-        "limitations": "Qualifying implementations from Swift 5.9 onward are represented individually. Only standalone snippets with a verified Swift 6.4.2 execution receive passed/failed; unmatched toolchains and proposals without reproducible standalone snippets remain explicit limitations.",
+        "executed_probe_count": 3,
+        "limitations": "Only SE-0413, SE-0446 and SE-0447 have verified Swift fragments in this snapshot. The remaining qualifying entries have no standalone fragment or matching toolchain and are explicit limitations, not verified probes.",
         "probes": probe_manifest,
     })
 
