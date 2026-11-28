@@ -1,0 +1,72 @@
+{
+  "toolchain": "Swift 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
+  "source_commit": "93b3304009fd31e4919faada4289bec11a67095d",
+  "probes": [
+    {
+      "name": "se0296-async-await.swift",
+      "proposal": "SE-0296",
+      "source": "https://github.com/swiftlang/swift-evolution/blob/93b3304009fd31e4919faada4289bec11a67095d/proposals/0296-async-await.md",
+      "source_commit": "93b3304009fd31e4919faada4289bec11a67095d",
+      "toolchain": "Swift 6.4.2",
+      "compile_status": "passed",
+      "exit_code": 0,
+      "output": null,
+      "command": "swiftc -swift-version 6 -typecheck swift-atlas/probes/se0296-async-await.swift"
+    },
+    {
+      "name": "se0304-concurrency.swift",
+      "proposal": "SE-0304",
+      "source": "https://github.com/swiftlang/swift-evolution/blob/93b3304009fd31e4919faada4289bec11a67095d/proposals/0304-structured-concurrency.md",
+      "source_commit": "93b3304009fd31e4919faada4289bec11a67095d",
+      "toolchain": "Swift 6.4.2",
+      "compile_status": "passed",
+      "exit_code": 0,
+      "output": null,
+      "command": "swiftc -swift-version 6 -typecheck swift-atlas/probes/se0304-concurrency.swift"
+    },
+    {
+      "name": "se0335-existential-any.swift",
+      "proposal": "SE-0335",
+      "source": "https://github.com/swiftlang/swift-evolution/blob/93b3304009fd31e4919faada4289bec11a67095d/proposals/0335-existential-any.md",
+      "source_commit": "93b3304009fd31e4919faada4289bec11a67095d",
+      "toolchain": "Swift 6.4.2",
+      "compile_status": "passed",
+      "exit_code": 0,
+      "output": null,
+      "command": "swiftc -swift-version 6 -typecheck swift-atlas/probes/se0335-existential-any.swift"
+    },
+    {
+      "name": "se0413-typed-throws.swift",
+      "proposal": "SE-0413",
+      "source": "https://github.com/swiftlang/swift-evolution/blob/93b3304009fd31e4919faada4289bec11a67095d/proposals/0413-typed-throws.md",
+      "source_commit": "93b3304009fd31e4919faada4289bec11a67095d",
+      "toolchain": "Swift 6.4.2",
+      "compile_status": "passed",
+      "exit_code": 0,
+      "output": null,
+      "command": "swiftc -swift-version 6 -typecheck swift-atlas/probes/se0413-typed-throws.swift"
+    },
+    {
+      "name": "se0446-nonescapable.swift",
+      "proposal": "SE-0446",
+      "source": "https://github.com/swiftlang/swift-evolution/blob/93b3304009fd31e4919faada4289bec11a67095d/proposals/0446-non-escapable.md",
+      "source_commit": "93b3304009fd31e4919faada4289bec11a67095d",
+      "toolchain": "Swift 6.4.2",
+      "compile_status": "failed",
+      "exit_code": 1,
+      "output": "/Users/juanpablosalgadoortega/Developer/Android/copilot-worktrees/swift-evolution/ps1xn-crispy-pancake/swift-atlas/probes/se0446-nonescapable.swift:2:8: error: an implicit initializer cannot return a ~Escapable result\n1 | // SE-0446\n2 | struct NotEscapable: ~Escapable {}\n  |        `- error: an implicit initializer cannot return a ~Escapable result\n3 |",
+      "command": "swiftc -swift-version 6 -typecheck swift-atlas/probes/se0446-nonescapable.swift"
+    },
+    {
+      "name": "se0447-span.swift",
+      "proposal": "SE-0447",
+      "source": "https://github.com/swiftlang/swift-evolution/blob/93b3304009fd31e4919faada4289bec11a67095d/proposals/0447-span-access-shared-contiguous-storage.md",
+      "source_commit": "93b3304009fd31e4919faada4289bec11a67095d",
+      "toolchain": "Swift 6.4.2",
+      "compile_status": "passed",
+      "exit_code": 0,
+      "output": null,
+      "command": "swiftc -swift-version 6 -typecheck swift-atlas/probes/se0447-span.swift"
+    }
+  ]
+}

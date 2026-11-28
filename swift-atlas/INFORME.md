@@ -2,15 +2,15 @@
 
 ## Resultado
 
-El atlas cubre **570 propuestas** del directorio fuente y las organiza en **12 lotes** de 50, salvo el último lote que contiene 20 registros.
+El atlas cubre **569 propuestas canónicas** y las organiza en **12 lotes** de 50 registros, salvo el último lote que contiene 19 registros.
 
-El corpus fue fijado al SHA completo [`58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060`](https://github.com/swiftlang/swift-evolution/commit/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060). Cada registro conserva una URL de blob y anclas de título, estado y secciones cuando existen.
+El corpus fuente quedó fijado al SHA [`93b3304009fd31e4919faada4289bec11a67095d`](https://github.com/swiftlang/swift-evolution/commit/93b3304009fd31e4919faada4289bec11a67095d). Cada registro conserva URL de blob, SHA, anclas de línea y estado textual original.
 
 ## Cobertura
 
-- Propuestas con resumen extraído: **553**.
-- Propuestas con motivación extraída: **534**.
-- Propuestas sin estado declarable por el extractor: **1**.
+- Propuestas con resumen extraído: **552**.
+- Propuestas con motivación extraída: **520**.
+- Propuestas sin estado declarable por el extractor: **0**.
 - Estados normalizados: accepted=24, active_review=9, expired=2, implemented=466, metadata_missing=1, previewing=1, rejected=37, returned_for_revision=23, withdrawn=7.
 
 ## Incertidumbres
@@ -24,13 +24,16 @@ El corpus fue fijado al SHA completo [`58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060`
 
 - Algunas propuestas muestran variantes de estado parcialmente implementado o notas posteriores al estado principal.
 - Varias propuestas carecen de una sección equivalente a `Summary of changes` o `Introduction`; no se inventó contenido para esos casos.
-- El corpus contiene una excepción de identificación: los archivos `0519-borrow-inout-types.md` y `0519-ref-mutableref-types.md` producen el mismo prefijo SE-0519. Ambos son registros distintos y conservan sus nombres de archivo originales; no se descartó uno del corpus.
+- `0519-borrow-inout-types.md` es una página de redirección que remite a `0519-ref-mutableref-types.md`, no una propuesta independiente. Se excluyó del conjunto canónico. No se creó ningún objeto SE-0519 duplicado ni se inventó un número alternativo.
+- El probe SE-0446 falla con Swift 6.4.2 al construir un struct vacío `~Escapable`, aunque la sintaxis proviene del documento fuente; el resultado se registra como `failed`, no como compatibilidad probada.
+- Los probes SE-0296, SE-0304, SE-0335, SE-0413 y SE-0447 pasan en el Swift 6.4.2 instalado.
 
 ## SHAs y fuentes
 
-- Snapshot del repositorio: [`58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060`](https://github.com/swiftlang/swift-evolution/commit/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060)
-- Proceso de Evolution: [`process.md`](https://github.com/swiftlang/swift-evolution/blob/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/process.md#L1)
-- Propuestas: [`proposals/`](https://github.com/swiftlang/swift-evolution/tree/58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060/proposals)
+- Snapshot de Swift Evolution: [`93b3304009fd31e4919faada4289bec11a67095d`](https://github.com/swiftlang/swift-evolution/commit/93b3304009fd31e4919faada4289bec11a67095d)
+- SHAs de ramas 6.0–6.5/main: [`data/source-shas.json`](data/source-shas.json)
+- Proceso de Evolution: [`process.md`](https://github.com/swiftlang/swift-evolution/blob/93b3304009fd31e4919faada4289bec11a67095d/process.md#L1)
+- Propuestas: [`proposals/`](https://github.com/swiftlang/swift-evolution/tree/93b3304009fd31e4919faada4289bec11a67095d/proposals)
 
 ## Entregables destacados
 
@@ -41,4 +44,4 @@ El corpus fue fijado al SHA completo [`58a97fabc7233f58af6b8a1e8d3d5a25fb4f7060`
 
 ## Limitaciones del toolchain
 
-La validez de los datos no presupone que Swift o SwiftPM estén instalados. Los probes ejecutables incluidos validan estructura JSON y cobertura; no afirma que se hayan compilado snippets Swift a menos que el probe imprima esa ejecución.
+Solo está instalado Swift 6.4.2. No se afirma compatibilidad de ramas 6.0–6.3 o 6.5 sin toolchains disponibles; sus SHAs remotos se fijaron desde `git ls-remote` del repositorio primario `swiftlang/swift`.

@@ -18,7 +18,18 @@ python3 swift-atlas/tools/validate_atlas.py
 python3 swift-atlas/tools/probe_batches.py
 ```
 
-## Entradas principales
+## Rutas exactas principales
+
+- `data/proposals.json`
+- `data/proposals.schema.json`
+- `timeline/6.0.md` a `timeline/6.5.md`
+- `timeline/5.x-resumen.md`
+- `areas/*.md`
+- `flags.md`
+- `process/*.md`
+- `probes/manifest.json`
+
+## Entradas complementarias
 
 - [Informe](INFORME.md)
 - [Progreso](PROGRESO.md)

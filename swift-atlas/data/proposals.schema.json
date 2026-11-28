@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://swift.org/swift-evolution/atlas/data/proposals.schema.json",
+  "title": "Swift Evolution proposal object",
+  "type": "object",
+  "required": [
+    "number",
+    "title",
+    "filename",
+    "status",
+    "status_normalized",
+    "swift_versions",
+    "authors",
+    "review_manager",
+    "summary",
+    "motivation",
+    "proposed_solution",
+    "source"
+  ],
+  "properties": {
+    "number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 569
+    },
+    "se": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 569
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "filename": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-.*\\.md$",
+      "not": {
+        "const": "0519-borrow-inout-types.md"
+      }
+    },
+    "status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status_normalized": {
+      "type": "string",
+      "enum": [
+        "implemented",
+        "accepted",
+        "active_review",
+        "rejected",
+        "withdrawn",
+        "returned_for_revision",
+        "expired",
+        "previewing",
+        "other",
+        "metadata_missing"
+      ]
+    },
+    "swift_versions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9]+(?:\\.[0-9]+)*$"
+      }
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "url"
+        ]
+      }
+    },
+    "review_manager": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "url"
+        ]
+      }
+    },
+    "implementation": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "review": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "summary": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "motivation": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "proposed_solution": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "detailed_design": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "repository",
+        "commit",
+        "url",
+        "line_anchors"
+      ],
+      "properties": {
+        "repository": {
+          "const": "https://github.com/swiftlang/swift-evolution"
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

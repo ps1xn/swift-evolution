@@ -1,0 +1,52 @@
+{
+  "swift_evolution": {
+    "repository": "https://github.com/swiftlang/swift-evolution",
+    "branch": "main",
+    "commit": "93b3304009fd31e4919faada4289bec11a67095d",
+    "url": "https://github.com/swiftlang/swift-evolution/commit/93b3304009fd31e4919faada4289bec11a67095d"
+  },
+  "swift_compiler": {
+    "main": {
+      "repository": "https://github.com/swiftlang/swift",
+      "ref": "refs/heads/main",
+      "commit": "74ac303d372046efba953941bb251df024cbaa55",
+      "url": "https://github.com/swiftlang/swift/commit/74ac303d372046efba953941bb251df024cbaa55"
+    },
+    "6.0": {
+      "repository": "https://github.com/swiftlang/swift",
+      "ref": "refs/heads/release/6.0",
+      "commit": "9090bb315e01277a5791bc2a9ccfa505da2d9cd5",
+      "url": "https://github.com/swiftlang/swift/commit/9090bb315e01277a5791bc2a9ccfa505da2d9cd5"
+    },
+    "6.1": {
+      "repository": "https://github.com/swiftlang/swift",
+      "ref": "refs/heads/release/6.1",
+      "commit": "bff9b533214262dbd36fefb8b8b0bb6fa6736317",
+      "url": "https://github.com/swiftlang/swift/commit/bff9b533214262dbd36fefb8b8b0bb6fa6736317"
+    },
+    "6.2": {
+      "repository": "https://github.com/swiftlang/swift",
+      "ref": "refs/heads/release/6.2",
+      "commit": "635acfac65e866455abe016b2083b90a34f2d2e3",
+      "url": "https://github.com/swiftlang/swift/commit/635acfac65e866455abe016b2083b90a34f2d2e3"
+    },
+    "6.3": {
+      "repository": "https://github.com/swiftlang/swift",
+      "ref": "refs/heads/release/6.3",
+      "commit": "6bb593c2d91fdd65082b6dea7d58dfcf15e84cae",
+      "url": "https://github.com/swiftlang/swift/commit/6bb593c2d91fdd65082b6dea7d58dfcf15e84cae"
+    },
+    "6.4": {
+      "repository": "https://github.com/swiftlang/swift",
+      "ref": "refs/heads/release/6.4.x",
+      "commit": "e83053dc1c33df92b07306cf570b746d108ab73e",
+      "url": "https://github.com/swiftlang/swift/commit/e83053dc1c33df92b07306cf570b746d108ab73e"
+    },
+    "6.5": {
+      "repository": "https://github.com/swiftlang/swift",
+      "ref": "refs/heads/release/6.5.x",
+      "commit": "a35c862a4480381f4cfa6bdf26e748e3b03369df",
+      "url": "https://github.com/swiftlang/swift/commit/a35c862a4480381f4cfa6bdf26e748e3b03369df"
+    }
+  }
+}
